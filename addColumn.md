@@ -1,0 +1,14 @@
+Adds a column or column data to a spreadsheet object.
+
+## Required arguments
+
+- `workbook`: _spreadsheet object_.
+- `data` _string_: a delimited list of cell values, one list item per row being added to the column.
+
+## Optional arguments
+
+- `startRow` _numeric_: the number of the row at which to start adding the column data. If `insert=true` all cells above the start row will be empty. If you omit this argument the column is inserted at the first row after the current last column.
+- `startColumn` _numeric_: the number of the column in which to add the data.
+- `insert` _boolean_, _default=true_: whether to insert the new data or replace existing values.
+- `delimiter` _string_, _default=","_: the character separating column values in your `data`. If your values contain commas, use an alternative delimiter not contained in your data, e.g. |
+- `autosize` _boolean_, _default=false_: whether to adjust the width of columns automatically to fit the data added.
