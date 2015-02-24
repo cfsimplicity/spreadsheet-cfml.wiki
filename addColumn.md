@@ -3,7 +3,7 @@ Adds a column or column data to a spreadsheet object.
 ## Required arguments
 
 - `workbook` _spreadsheet object_
-- `data` _string_: a delimited list of cell values, one list item per row being added to the column.
+- `data` _string_: a delimited list of cell values, one list item per row being added to the column. The default delimiter is a comma, but you can specify a different delimiter.
 
 ## Optional arguments
 
