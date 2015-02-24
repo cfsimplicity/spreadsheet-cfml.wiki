@@ -1,4 +1,4 @@
-* addColumn
+* [addColumn](/cfsimplicity/lucee-spreadsheet/wiki/addColumn)
 * addFreezePane
 * addImage
 * addInfo
