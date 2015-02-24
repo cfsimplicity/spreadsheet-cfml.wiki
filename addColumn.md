@@ -1,4 +1,7 @@
 Adds a column or column data to a spreadsheet object.
+```
+addColumn( workbook, data, [startRow, startColumn, insert, delimiter, autosize ] );
+```
 
 ## Required arguments
 
