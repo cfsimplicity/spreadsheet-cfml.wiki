@@ -2,7 +2,7 @@ Adds a column or column data to a spreadsheet object.
 
 ## Required arguments
 
-- `workbook`: _spreadsheet object_.
+- `workbook` _spreadsheet object_
 - `data` _string_: a delimited list of cell values, one list item per row being added to the column.
 
 ## Optional arguments
