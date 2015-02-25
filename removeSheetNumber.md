@@ -2,3 +2,14 @@ Removes a sheet specified by number from a spreadsheet workbook.
 ```
 removeSheetNumber
 ```
+##Required arguments
+- `workbook` _spreadsheet object_
+- `sheetNumber` _numeric_: the number of the sheet to remove
+
+##Example
+```
+spreadsheet = New spreadsheet();
+workbook = spreadsheet.new(); //creates "sheet1" by default
+spreadsheet.createSheet( workbook,"sheet2" );
+spreadsheet.removeSheet( workbook,2 );
+```
