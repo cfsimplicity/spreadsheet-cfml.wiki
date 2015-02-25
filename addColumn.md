@@ -22,5 +22,5 @@ spreadsheet = New spreadsheet();
 workbook = spreadsheet.new();
 spreadsheet.addColumn( workbook,"a,b" );
 // If your data contains commas, use a different delimiter
-spreadsheet.addColumn( workbook=workbook,data="Champion, the wonder horse|Bagpuss,delimiter="|" );
+spreadsheet.addColumn( workbook=workbook,data="Champion, the wonder horse|Bagpuss",delimiter="|" );
 ```
