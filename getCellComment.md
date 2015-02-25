@@ -11,7 +11,7 @@ getCellComment( workbook )
 
 ##Optional arguments
 - `row` _numeric_: required if `column` is specified.
-- `column` _numeric_required if `row` is specified.
+- `column` _numeric_: required if `row` is specified.
 
 ##Comment properties
 - `Author`
