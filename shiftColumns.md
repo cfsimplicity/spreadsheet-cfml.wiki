@@ -14,7 +14,7 @@ shiftColumns( workbook, start[, end, offset ] )
 ```
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.new();
-spreadsheet .addColumn( workbook,"a,b" );
-spreadsheet .addColumn( workbook,"c,d" );
-spreadsheet .shiftColumns( workbook,1,1,1 );
+spreadsheet.addColumn( workbook,"a,b" );
+spreadsheet.addColumn( workbook,"c,d" );
+spreadsheet.shiftColumns( workbook,1,1,1 );
 ```
