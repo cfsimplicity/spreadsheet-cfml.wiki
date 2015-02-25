@@ -13,7 +13,7 @@ getCellComment( workbook )
 - `row` _numeric_: required if `column` is specified.
 - `column` _numeric_: required if `row` is specified.
 
-##Comment properties
+##Returned comment properties
 - `Author`
 - `Column` (number)
 - `Comment`
