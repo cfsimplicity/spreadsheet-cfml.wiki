@@ -14,7 +14,7 @@ addColumn( workbook, data, [startRow, startColumn, insert, delimiter, autosize ]
 - `startColumn` _numeric_: the number of the column in which to add the data.
 - `insert` _boolean_, _default=true_: whether to insert the new data or replace existing values.
 - `delimiter` _string_, _default=","_: the character separating column values in your `data`. If your values contain commas, use an alternative delimiter not contained in your data, e.g. |
-- `autosize` _boolean_, _default=false_: whether to adjust the width of columns automatically to fit the data added.
+- `autosize` _boolean_, _default=false_: whether to adjust the width of the column automatically to fit the data added.
 
 ##Examples
 ```
