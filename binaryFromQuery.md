@@ -1,4 +1,4 @@
-Returns a byte array of a spreadsheet object from a query.
+Returns a byte array of a spreadsheet object from a query. The query column names are included by default as a bold header row.
 ```
 binaryFromQuery( data[, addHeaderRow, boldHeaderRow, xmlFormat ] )
 ```
