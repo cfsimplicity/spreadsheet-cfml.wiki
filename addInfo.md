@@ -10,7 +10,7 @@ addInfo( workbook, info )
  - comments
  - company
  - keywords 
- - lastauthor
+ - lastAuthor
  - manager
  - subject
  - title
