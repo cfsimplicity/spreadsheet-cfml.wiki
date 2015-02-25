@@ -1,4 +1,4 @@
-Returns if a workbook is a binary "xls" spreadsheet (as opposed to the Excel 2007 "xlsx" format).
+Returns a boolean value: whether a workbook is a binary "xls" spreadsheet (as opposed to the Excel 2007 "xlsx" format).
 ```
 isBinaryFormat( workbook )
 ```
