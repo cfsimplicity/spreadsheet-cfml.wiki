@@ -1,4 +1,18 @@
-Returns a byte array of a spreadsheet object from a query
+Returns a byte array of a spreadsheet object from a query.
 ```
-binaryFromQuery( query[, addHeaderRow, boldHeaderRow, xmlFormat ] )
+binaryFromQuery( data[, addHeaderRow, boldHeaderRow, xmlFormat ] )
+```
+##Required arguments
+- `data` _query_: the data you want to download
+
+##Optional arguments
+- `addHeaderRow` _boolean default=true_: whether to include the query column names as a header row
+- `boldHeaderRow` _boolean default=true_: whether to make the header row bold
+- `xmlFormat` _boolean default=false_: whether to create an XML spreadsheet (.xlsx)
+
+##Examples
+```
+data = QueryNew( "First,Last","VarChar,VarChar",[ [ "Susi","Sorglos" ],[ "Frumpo","McNugget" ] ] );
+spreadsheet = New spreadsheet();
+binary = spreadsheet.binaryFromQuery( data );
 ```
