@@ -8,7 +8,7 @@ shiftColumns( workbook, start[, end, offset ] )
 
 ##Optional arguments
 - `end` _numeric_: The number of the last column to shift. If omitted the function shifts a single column.
-- `offset` _numeric default=1_: The positive (right) or negative (left) number of columns by which to shift the columns. If omitted the function shifts the column right by one.
+- `offset` _numeric default=1_: The positive (right) or negative (left) number of columns to shift by. If omitted the function shifts the column right by one.
 
 ##Example
 ```
