@@ -15,3 +15,12 @@ addColumn( workbook, data, [startRow, startColumn, insert, delimiter, autosize ]
 - `insert` _boolean_, _default=true_: whether to insert the new data or replace existing values.
 - `delimiter` _string_, _default=","_: the character separating column values in your `data`. If your values contain commas, use an alternative delimiter not contained in your data, e.g. |
 - `autosize` _boolean_, _default=false_: whether to adjust the width of columns automatically to fit the data added.
+
+##Examples
+```
+spreadsheet = New spreadsheet();
+workbook = spreadsheet.new();
+spreadsheet.addColumn( workbook,"a,b" );
+// If your data contains commas, use a different delimiter
+spreadsheet.addColumn( workbook=workbook,data="Champion, the wonder horse|Bagpuss,delimiter="|" );
+```
