@@ -16,4 +16,3 @@ spreadsheet = New spreadsheet();
 workbook = spreadsheet.new();
 spreadsheet.setFooter( workbook=workbook,centerFooter="ACME Ltd" );
 ```
-```
