@@ -6,3 +6,28 @@ or
 ```
 getCellComment( workbook )
 ```
+##Required arguments
+- `workbook` _spreadsheet object_
+
+##Optional arguments
+- `row` _numeric_: required if `column` is specified.
+- `column` _numeric_required if `row` is specified.
+
+##Comment properties
+- `Author`
+- `Column` (number)
+- `Comment`
+- `Row` (number)
+
+##Example
+```
+spreadsheet = New spreadsheet();
+workbook = spreadsheet.new();
+spreadsheet.addColumn( workbook,"a" );
+theComment = {
+ author="cfsimplicity"
+ ,comment="This is the comment in row 1 column 1"
+};
+spreadsheet.setCellComment( workbook,theComment,1,1 );
+spreadsheet.getCellComment( workbook,1,1 );
+```
