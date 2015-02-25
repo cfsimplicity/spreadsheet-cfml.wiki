@@ -2,3 +2,5 @@ Returns if a workbook is a binary "xls" spreadsheet (as opposed to the Excel 200
 ```
 isBinaryFormat( workbook )
 ```
+##Required arguments
+- `workbook` _spreadsheet object_
