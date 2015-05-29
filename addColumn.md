@@ -12,9 +12,9 @@ addColumn( workbook, data, [startRow, startColumn, insert, delimiter, autosize ]
 
 - `startRow` _numeric_: the number of the row at which to start adding the column data. If `insert=true` all cells above the start row will be empty. If you omit this argument the column is inserted at the first row after the current last column.
 - `startColumn` _numeric_: the number of the column in which to add the data.
-- `insert` _boolean_, _default=true_: whether to insert the new data or replace existing values.
-- `delimiter` _string_, _default=","_: the character separating column values in your `data`. If your values contain commas, use an alternative delimiter not contained in your data, e.g. |
-- `autosize` _boolean_, _default=false_: whether to adjust the column width automatically to fit the data added.
+- `insert` _boolean default=true_: whether to insert the new data or replace existing values.
+- `delimiter` _string default=","_: the character separating column values in your `data`. If your values contain commas, use an alternative delimiter not contained in your data, e.g. |
+- `autosize` _boolean default=false_: whether to adjust the column width automatically to fit the data added.
 
 ##Examples
 ```
