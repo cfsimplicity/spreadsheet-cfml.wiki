@@ -1,4 +1,4 @@
-Sets the value for a cell.
+Sets the value for a cell. If the cell doesn't exist it will be created.
 ```
 setCellValue( workbook, value, row, column )
 ```
