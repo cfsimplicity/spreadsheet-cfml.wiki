@@ -1,24 +1,25 @@
 Reads a spreadsheet file into a spreadsheet object or a query.
 ```
-read( src[, format, columns, columnNames, headerRow, rows, sheetName, includeHeaderRow, includeBlankRows ] )
+read( src[, format, columns, columnNames, headerRow, rows, sheetName, includeHeaderRow, includeBlankRows, fillMergedCellsWithVisibleValue ] )
 ```
 or
 ```
-read( src[, format, columns, columnNames, headerRow, rows, sheetNumber, includeHeaderRow, includeBlankRows ] )
+read( src[, format, columns, columnNames, headerRow, rows, sheetNumber, includeHeaderRow, includeBlankRows, fillMergedCellsWithVisibleValue ] )
 ```
 (Note: `columns`, `columnNames` and `rows` have no effect at the moment.)
 
 ##Required arguments
-- `src` string: full path to the file to read
+- `src` _string_: full path to the file to read
 
 ##Optional arguments
-- `format` string: currently only "query" supported. If omitted, returns a spreadsheet object
-- `headerRow` numeric: specify which row is the header to be used for the query column names
-- `sheetName` string: name of the sheet to read
+- `format` _string_: currently only "query" supported. If omitted, returns a spreadsheet object
+- `headerRow` _numeric_: specify which row is the header to be used for the query column names
+- `sheetName` _string_: name of the sheet to read
  OR
-- `sheetNumber` numeric default=1: number of the sheet to read (1 based, not zero-based)
-- `includeHeaderRow` boolean default=false: whether to include the header row from the spreadsheet (NB: the default is the opposite to Adobe ColdFusion 9, which is `excludeHeaderRow=false`). 
-- `includeBlankRows` boolean default=false: whether to include blank rows from the spreadsheet in the query data set. By default blank rows are suppressed.
+- `sheetNumber` _numeric default=1_: number of the sheet to read (1 based, not zero-based)
+- `includeHeaderRow` _boolean default=false_: whether to include the header row from the spreadsheet (NB: the default is the opposite to Adobe ColdFusion 9, which is `excludeHeaderRow=false`). 
+- `includeBlankRows` _boolean default=false_: whether to include blank rows from the spreadsheet in the query data set. By default blank rows are suppressed.
+- `fillMergedCellsWithVisibleValue` _boolean default=false_: if the source sheet contains merged cells, set the value of each cell in the merged region to the visible value stored in the top/left-most cell
 
 ##Examples
 ###Read a spreadsheet file into a query
