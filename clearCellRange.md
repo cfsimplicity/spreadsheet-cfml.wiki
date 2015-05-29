@@ -4,10 +4,10 @@ clearCellRange( workbook, startRow, startColumn, endRow, endColumn )
 ```
 ##Required arguments
 - `workbook` _spreadsheet object_
-- `startRow` _numeric
-- `startColumn` _numeric
-- `endRow` _numeric
-- `endColumn` _numeric
+- `startRow` _numeric_
+- `startColumn` _numeric_
+- `endRow` _numeric_
+- `endColumn` _numeric_
 
 ##Example
 ```
