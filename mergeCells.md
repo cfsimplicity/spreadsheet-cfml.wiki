@@ -8,9 +8,12 @@ mergeCells( workbook, startRow, endrow, startColumn, endColumn )
 - `endRow` _numeric_
 - `startColumn` _numeric_
 - `endColumn` _numeric_
+- `emptyInvisibleCells` _boolean default=false_: Whether to set the invisible merged cells to an empty string instead of keeping the original value.
 
 ##Note
-If you merge two cells using this function, the merged cell by default displays the value in the cell that is on the left-hand side of the spreadsheet. For example, if you merge the cell (20,3) and cell (20,4), then the value in the cell (20, 3) is displayed. If the cell (20, 3) is blank, then after merging, the cell displays blank.
+The merged cell by default displays the value in the cell that is on the left-most and top-most side of the spreadsheet. For example, if you merge the cell (20,3) and cell (20,4), then the value in the cell (20,3) is displayed. If the cell (20,3) is blank, then after merging, the cell displays blank.
+
+The other merged cells will retain their original values in the underlying workbook, unless you use the `emptyInvisibleCells` option.
 
 ##Example
 ```
