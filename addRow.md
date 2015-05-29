@@ -12,7 +12,7 @@ addRow( workbook, data[ row, column, insert, delimiter, handleEmbeddedCommas, au
 - `insert` _boolean default=true_: whether to insert the new data or replace existing values. If replacing (`insert=false`), you will need to specify the `row` to replace.
 - `delimiter` _string default=","_: the character separating cell values in your row. If your values contain commas, use an alternative delimiter not contained in your data, e.g. |
 - `handleEmbeddedCommas` _boolean default=true_: whether to treat values enclosed in single quotes as a single element (to match ColdFusion). This only applies if the delimiter is a comma.
-- `autoSizeColumns` _boolean_, _default=false_: whether to adjust the column widths automatically to fit the data added.
+- `autoSizeColumns` _boolean default=false_: whether to adjust the column widths automatically to fit the data added.
 
 ##Examples
 ```
