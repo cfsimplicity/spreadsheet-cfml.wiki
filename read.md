@@ -6,14 +6,16 @@ or
 ```
 read( src[, format, columns, columnNames, headerRow, rows, sheetNumber, includeHeaderRow, includeBlankRows, fillMergedCellsWithVisibleValue ] )
 ```
-(Note: `columns`, `columnNames` and `rows` have no effect at the moment.)
 
 ##Required arguments
 - `src` _string_: full path to the file to read
 
 ##Optional arguments
 - `format` _string_: currently only "query" supported. If omitted, returns a spreadsheet object
+- `columns` _string_: specify the columns you want to read as a comma-delimited list of ranges. Each value can be either a single number or a range of numbers with a hyphen, e.g. "1,2-5"
+- `columnNames` _string_: a comma-delimited list of the names to use for the query columns in the order the columns appear in the spreadsheet. If you specify fewer names than the total number of columns, the remaining column names will be in the form _columnX_. Note that specifying `columnNames` overrides use of a `headerRow` for column names.
 - `headerRow` _numeric_: specify which row is the header to be used for the query column names
+- `rows` _string_: specify the rows you want to read as a comma-delimited list of ranges. Each value can be either a single number or a range of numbers with a hyphen, e.g. "1,2-5"
 - `sheetName` _string_: name of the sheet to read
  OR
 - `sheetNumber` _numeric default=1_: number of the sheet to read (1 based, not zero-based)
