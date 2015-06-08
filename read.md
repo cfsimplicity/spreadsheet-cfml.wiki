@@ -1,4 +1,9 @@
-Reads a spreadsheet file into a spreadsheet object or a query.
+Reads a spreadsheet file into one of the following:
+
+* a spreadsheet object;
+* a CFML query object;
+* a HTML string;
+* a CSV string.
 ```
 read( src[, format, columns, columnNames, headerRow, rows, sheetName, includeHeaderRow, includeBlankRows, fillMergedCellsWithVisibleValue ] )
 ```
@@ -11,7 +16,9 @@ read( src[, format, columns, columnNames, headerRow, rows, sheetNumber, includeH
 - `src` _string_: full path to the file to read
 
 ##Optional arguments
-- `format` _string_: "query" or "html". If omitted, returns a spreadsheet object. "html" returns the sheet data as a set of HTML table rows/columns, including the `<thead>`/`<tbody>` tags, but excluding the `<table>` start/end tags.
+- `format` _string_: "query", "html" or "csv". If omitted, returns a spreadsheet object.
+ - "html" returns the sheet data as a string containing a set of HTML table rows/columns, including the `<thead>`/`<tbody>` tags, but excluding the `<table>` start/end tags.
+ - "csv" returns the sheet data as a CSV string with values delimited by commas and qualified by double-quotes. Rows are separated by new lines (CRLF).
 - `columns` _string_: specify the columns you want to read as a comma-delimited list of ranges. Each value can be either a single number or a range of numbers with a hyphen, e.g. "1,2-5"
 - `columnNames` _string_: a comma-delimited list of the names to use for the query columns in the order the columns appear in the spreadsheet. If you specify fewer names than the total number of columns, the remaining column names will be in the form _columnX_. Note that specifying `columnNames` overrides use of a `headerRow` for column names.
 - `headerRow` _numeric_: specify which row is the header to be used for the query column names
