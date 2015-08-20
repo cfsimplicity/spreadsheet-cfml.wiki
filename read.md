@@ -5,11 +5,11 @@ Reads a spreadsheet file into one of the following:
 * a HTML string;
 * a CSV string.
 ```
-read( src[, format, columns, columnNames, headerRow, rows, sheetName, includeHeaderRow, includeBlankRows, fillMergedCellsWithVisibleValue, includeHiddenColumns ] )
+read( src[, format, columns, columnNames, headerRow, rows, sheetName, includeHeaderRow, includeBlankRows, fillMergedCellsWithVisibleValue, includeHiddenColumns,includeRichTextFormatting ] )
 ```
 or
 ```
-read( src[, format, columns, columnNames, headerRow, rows, sheetNumber, includeHeaderRow, includeBlankRows, fillMergedCellsWithVisibleValue, includeHiddenColumns ] )
+read( src[, format, columns, columnNames, headerRow, rows, sheetNumber, includeHeaderRow, includeBlankRows, fillMergedCellsWithVisibleValue, includeHiddenColumns,includeRichTextFormatting ] )
 ```
 
 ##Required arguments
@@ -30,6 +30,12 @@ read( src[, format, columns, columnNames, headerRow, rows, sheetNumber, includeH
 - `includeBlankRows` _boolean default=false_: whether to include blank rows from the spreadsheet in the query data set. By default blank rows are suppressed.
 - `fillMergedCellsWithVisibleValue` _boolean default=false_: if the source sheet contains merged cells, set the value of each cell in the merged region to the visible value stored in the top/left-most cell
 - `includeHiddenColumns` _boolean default=true_: if set to false, columns formatted as "hidden" will not be included when reading into a query
+- `includeRichTextFormatting` _boolean default=false_: if set to true, basic font formatting of text within cells will be converted to HTML using `<span>` tags with inline CSS styles. Only the following formats are supported:
+ - bold
+ - color
+ - italic
+ - strikethrough
+ - underline
 
 ##Examples
 ###Read a spreadsheet file into a query
