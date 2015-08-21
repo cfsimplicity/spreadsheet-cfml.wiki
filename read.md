@@ -33,9 +33,13 @@ read( src[, format, columns, columnNames, headerRow, rows, sheetNumber, includeH
 - `includeRichTextFormatting` _boolean default=false_: if set to true, basic font formatting of text within cells will be converted to HTML using `<span>` tags with inline CSS styles. Only the following formats are supported:
  - bold
  - color
+ - font-family*
+ - font-size*
  - italic
  - strikethrough
  - underline
+
+* Only applies to text within a cell that has a different font/size to the main cell style.
 
 ##Examples
 ###Read a spreadsheet file into a query
