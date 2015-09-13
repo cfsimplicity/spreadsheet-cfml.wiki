@@ -1,6 +1,10 @@
 Provides a quick way of downloading a CSV file generated from an Excel spreadsheet file.
 ```
-downloadCsvFromFile( src, filename )
+downloadCsvFromFile( src, filename[, columns, columnNames, headerRow, rows, sheetName, includeHeaderRow, includeBlankRows, fillMergedCellsWithVisibleValue, includeHiddenColumns] )
+```
+or
+```
+downloadCsvFromFile( src, filename, [columns, columnNames, headerRow, rows, sheetNumber, includeHeaderRow, includeBlankRows, fillMergedCellsWithVisibleValue, includeHiddenColumns] )
 ```
 ##Required arguments
 - `src` _string_: full path to the file to read
@@ -17,6 +21,7 @@ downloadCsvFromFile( src, filename )
 - `includeHeaderRow` _boolean default=false_: whether to include the header row from the spreadsheet (NB: the default is the opposite to Adobe ColdFusion 9, which is `excludeHeaderRow=false`). 
 - `includeBlankRows` _boolean default=false_: whether to include blank rows from the spreadsheet in the query data set. By default blank rows are suppressed.
 - `fillMergedCellsWithVisibleValue` _boolean default=false_: if the source sheet contains merged cells, set the value of each cell in the merged region to the visible value stored in the top/left-most cell
+- `includeHiddenColumns` _boolean default=true_: if set to false, columns formatted as "hidden" will not be included when reading into a query
 
 ##Example
 ```
