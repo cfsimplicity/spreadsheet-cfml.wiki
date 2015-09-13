@@ -1,12 +1,7 @@
 Provides a quick way of downloading a CSV file generated from an Excel spreadsheet file.
 ```
-read( src, filename[, contentType, columns, columnNames, headerRow, rows, sheetName, includeHeaderRow, includeBlankRows, fillMergedCellsWithVisibleValue ] )
+downloadCsvFromFile( src, filename )
 ```
-or
-```
-read( src, filename[, contentType, columns, columnNames, headerRow, rows, sheetNumber, includeHeaderRow, includeBlankRows, fillMergedCellsWithVisibleValue ] )
-```
-
 ##Required arguments
 - `src` _string_: full path to the file to read
 - `filename` _string_: name of the file to download, without the file extension
