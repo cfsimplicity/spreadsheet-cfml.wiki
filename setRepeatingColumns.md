@@ -1,6 +1,6 @@
 Specifies columns that should appear on every page when the current sheet is printed.
 ```
-mergeCells( workbook, columnRange )
+setRepeatingColumns( workbook, columnRange )
 ```
 ##Required arguments
 - `workbook` _spreadsheet object_
