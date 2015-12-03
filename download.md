@@ -1,6 +1,6 @@
 Download an existing workbook object.
 ```
-downloadFileFromQuery( workbook, filename[, contentType ] )
+download( workbook, filename[, contentType ] )
 ```
 ##Required arguments
 - `workbook` _spreadsheet object_: the workbook you want to download
