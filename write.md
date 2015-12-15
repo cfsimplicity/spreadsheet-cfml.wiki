@@ -8,7 +8,7 @@ write( workbook, filepath[, overwrite, password ] )
 
 ##Optional arguments
 - `overwrite` _boolean default=false_: whether to overwrite an existing file
-- `password` _string_: if supplied the file will be encrypted and require the password to be opened. **Only works with XML format (.xlsx) spreadsheets**
+- `password` _string_: if supplied the file will be encrypted and require the password to be opened. **Only works with XML format (.xlsx) spreadsheets. Also not all spreadsheet programs support the encryption used. **
 
 ##Example
 ```
