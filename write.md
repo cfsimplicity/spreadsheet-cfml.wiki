@@ -1,6 +1,6 @@
 Write a spreadsheet object to a file.
 ```
-write( workbook, filepath[, overwrite ] )
+write( workbook, filepath[, overwrite, password ] )
 ```
 ##Required arguments
 - `workbook` _spreadsheet object_
@@ -8,6 +8,7 @@ write( workbook, filepath[, overwrite ] )
 
 ##Optional arguments
 - `overwrite` _boolean default=false_: whether to overwrite an existing file
+- `password` _string_: if supplied the file will be encrypted and require the password to be opened. **Only works with XML format (.xlsx) spreadsheets**
 
 ##Example
 ```
