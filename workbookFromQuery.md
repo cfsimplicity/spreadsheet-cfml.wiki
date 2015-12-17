@@ -1,6 +1,6 @@
 Returns a workbook object from a query. The query column names are included by default as a bold header row.
 ```
-workbookFromQuery( query[, addHeaderRow, boldHeaderRow, xmlFormat )
+workbookFromQuery( data[, addHeaderRow, boldHeaderRow, xmlFormat )
 ```
 ##Required arguments
 - `data` query: the data you want to download
