@@ -5,11 +5,11 @@ Reads a spreadsheet file into one of the following:
 * a HTML string;
 * a CSV string.
 ```
-read( src[, format, columns, columnNames, headerRow, rows, sheetName, includeHeaderRow, includeBlankRows, fillMergedCellsWithVisibleValue, includeHiddenColumns,includeRichTextFormatting ] )
+read( src[, format, columns, columnNames, headerRow, rows, sheetName, includeHeaderRow, includeBlankRows, fillMergedCellsWithVisibleValue, includeHiddenColumns, includeRichTextFormatting, password ] )
 ```
 or
 ```
-read( src[, format, columns, columnNames, headerRow, rows, sheetNumber, includeHeaderRow, includeBlankRows, fillMergedCellsWithVisibleValue, includeHiddenColumns,includeRichTextFormatting ] )
+read( src[, format, columns, columnNames, headerRow, rows, sheetNumber, includeHeaderRow, includeBlankRows, fillMergedCellsWithVisibleValue, includeHiddenColumns,includeRichTextFormatting, password ] )
 ```
 
 ##Required arguments
@@ -36,6 +36,8 @@ read( src[, format, columns, columnNames, headerRow, rows, sheetNumber, includeH
  - italic
  - strikethrough
  - underline
+- `password` _string_: if supplied the file will be treated as encrypted and the password used to try and open it.
+ - The library only supports opening encrypted **XML format (.xlsx)** spreadsheets.
 
 ##Examples
 ###Read a spreadsheet file into a query
