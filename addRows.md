@@ -13,6 +13,9 @@ addRows( workbook, data[, row, column, insert, autoSizeColumns, includeQueryColu
 - `autoSizeColumns` _boolean default=false_: whether to adjust the column widths automatically to fit the data added.
 - `includeQueryColumnNames` _boolean default=false_: whether to include the query column names as the first of the rows being added.
 
+##Notes
+- Binary (.xls) spreadsheets only allow a maximum of 65535 rows. For XML (.xlsx) files the limit is much higher. See [the POI documentation](https://poi.apache.org/apidocs/org/apache/poi/ss/SpreadsheetVersion.html) for more details.
+
 ##Example
 ```
 data = QueryNew( "First,Last","VarChar,VarChar",[ [ "Susi","Sorglos" ],[ "Frumpo","McNugget" ] ] );
