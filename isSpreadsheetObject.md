@@ -5,7 +5,7 @@ isSpreadsheetObject( object )
 ```
 
 ##Required arguments
-- `object ` _variable_
+- `object` _any_: the variable to test.
 
 ##Example
 ```
