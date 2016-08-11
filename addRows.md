@@ -1,6 +1,6 @@
 Adds multiple rows from a query to a spreadsheet.
 ```
-addRows( workbook, data [, row] [, column] [, insert] [, autoSizeColumns] [, includeQueryColumnNames] )
+addRows( workbook, data[, row, column, insert, autoSizeColumns, includeQueryColumnNames ] )
 ```
 ##Required arguments
 - `workbook` _spreadsheet object_
