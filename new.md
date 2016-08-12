@@ -1,6 +1,6 @@
 Returns a new spreadsheet workbook object in binary or XML format.
 ```
-new( [sheetName, xmlFormat] )
+new( [sheetName[ , xmlFormat] ] )
 ```
 ##Optional arguments
 - `sheetName` _string_: name to give the default sheet in the new workbook.
