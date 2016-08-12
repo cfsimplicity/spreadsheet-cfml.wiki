@@ -1,6 +1,6 @@
 Provides a quick way of downloading a spreadsheet to the browser by passing in a query and a filename. The query column names are included by default as a bold header row.
 ```
-downloadFileFromQuery( data, filename[, addHeaderRow, boldHeaderRow, xmlFormat, contentType ] )
+downloadFileFromQuery( data, filename[, addHeaderRow [, boldHeaderRow [, xmlFormat [, contentType ] ] ] ] )
 ```
 ##Required arguments
 - `data` _query_: the data you want to download
