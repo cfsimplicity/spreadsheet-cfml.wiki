@@ -1,10 +1,10 @@
 Provides a quick way of downloading a CSV file generated from an Excel spreadsheet file.
 ```
-downloadCsvFromFile( src, filename[, columns, columnNames, headerRow, rows, sheetName, includeHeaderRow, includeBlankRows, fillMergedCellsWithVisibleValue, includeHiddenColumns] )
+downloadCsvFromFile( src, filename[, columns [, columnNames [, headerRow [, rows [, sheetName [, includeHeaderRow [, includeBlankRows [, fillMergedCellsWithVisibleValue [, includeHiddenColumns] ] ] ] ] ] ] ] ] )
 ```
 or
 ```
-downloadCsvFromFile( src, filename, [columns, columnNames, headerRow, rows, sheetNumber, includeHeaderRow, includeBlankRows, fillMergedCellsWithVisibleValue, includeHiddenColumns] )
+downloadCsvFromFile( src, filename, [columns [, columnNames [, headerRow [, rows [, sheetNumber [, includeHeaderRow [, includeBlankRows [, fillMergedCellsWithVisibleValue [, includeHiddenColumns] ] ] ] ] ] ] ] ] )
 ```
 ##Required arguments
 - `src` _string_: full path to the file to read
