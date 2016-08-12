@@ -1,6 +1,6 @@
 Creates a new sheet within a spreadsheet workbook.
 ```
-createSheet( workbook[, sheetName, overwrite ] )
+createSheet( workbook[, sheetName [, overwrite ] ] )
 ```
 ##Required arguments
 - `workbook` _spreadsheet object_
