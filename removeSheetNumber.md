@@ -1,6 +1,6 @@
 Removes a sheet specified by number from a spreadsheet workbook.
 ```
-removeSheetNumber
+removeSheetNumber( workbook, sheetNumber )
 ```
 ##Required arguments
 - `workbook` _spreadsheet object_
