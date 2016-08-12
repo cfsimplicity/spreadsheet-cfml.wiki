@@ -1,6 +1,6 @@
 Shifts one or more rows up or down.
 ```
-shiftRows( workbook, start[, end, offset ] )
+shiftRows( workbook, start [, end [, offset ] ] )
 ```
 ##Required arguments
 - `workbook` _spreadsheet object_
