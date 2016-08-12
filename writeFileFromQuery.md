@@ -1,6 +1,6 @@
 Write a spreadsheet file to disk from a query. The query column names are included by default as a bold header row.
 ```
-writeFileFromQuery( data, filepath[, overwrite, addHeaderRow, boldHeaderRow, xmlFormat ] )
+writeFileFromQuery( data, filepath [, overwrite [, addHeaderRow [, boldHeaderRow [, xmlFormat ] ] ] ] )
 ```
 ##Required arguments
 - `data` _query_: the data you want to download
