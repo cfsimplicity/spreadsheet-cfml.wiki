@@ -1,6 +1,6 @@
 Write a spreadsheet object to a file.
 ```
-write( workbook, filepath[, overwrite, password, algorithm ] )
+write( workbook, filepath [, overwrite [, password [, algorithm ] ] ] )
 ```
 ##Required arguments
 - `workbook` _spreadsheet object_
