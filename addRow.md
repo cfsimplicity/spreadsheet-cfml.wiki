@@ -1,6 +1,6 @@
 Adds a row to a spreadsheet.
 ```
-addRow( workbook, data [, row] [, column] [, insert] [, delimiter] [, handleEmbeddedCommas] [, autoSizeColumns])
+addRow( workbook, data [, row [ , column  [, insert  [, delimiter  [, handleEmbeddedCommas [, autoSizeColumns ] ] ] ] ] ] )
 ```
 ##Required arguments
 - `workbook` _spreadsheet object_
