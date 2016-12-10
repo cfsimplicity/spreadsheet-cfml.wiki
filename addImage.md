@@ -22,5 +22,5 @@ The first anchor format specifies only the row and column numbers, the second al
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.new();
 path = "c:/temp/picture.png";
-spreadsheet.addImage( =workbookworkbook, filepath=path, anchor="5,5,10,12" );
+spreadsheet.addImage( workbook=workbook, filepath=path, anchor="5,5,10,12" );
 ```
