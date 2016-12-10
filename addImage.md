@@ -1,7 +1,7 @@
 Adds an image to a spreadsheet.
 ```
-addImage( workbook, filepath, anchor );
-addImage( workbook, imageData, imageType, anchor );
+addImage( workbook=workbook, filepath=filepath, anchor=anchor  );
+addImage( workbook=workbook, imageData=imageData, imageType=imageType, anchor=anchor  );
 ```
 ##Required arguments
 - `workbook` _spreadsheet object_
@@ -22,5 +22,5 @@ The first anchor format specifies only the row and column numbers, the second al
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.new();
 path = "c:/temp/picture.png";
-spreadsheet.addImage( workbook,path,"5,5,10,12" );
+spreadsheet.addImage( =workbookworkbook, filepath=path, anchor="5,5,10,12" );
 ```
