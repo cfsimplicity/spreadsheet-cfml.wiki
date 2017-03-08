@@ -40,6 +40,10 @@ The methods `formatCell`, `formatCellRange`, `formatColumn`, `formatColumns`, `f
 
 `strikeout` (boolean)
 
+`topborder` (string): One of the [POI Border Styles](https://poi.apache.org/apidocs/org/apache/poi/ss/usermodel/BorderStyle.html)
+
+`topbordercolor` (string): See `color` for possible values
+
 `textwrap` (boolean) whether the text should be wrapped
 
 `underline` (boolean)
