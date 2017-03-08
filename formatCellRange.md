@@ -4,7 +4,7 @@ formatCellRange( workbook, format, startRow, endRow, startColumn, endColumn )
 ```
 ##Required arguments
 - `workbook` _spreadsheet object_
-- `format` _struct_: Refer to the [ColdFusion 9 SpreadsheetFormatCell docs](http://help.adobe.com/en_US/ColdFusion/9.0/CFMLRef/WSc3ff6d0ea77859461172e0811cbec22c24-6747.html) for details.
+- `format` _struct_: See [Formatting options](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/Formatting-options) for details.
 - `startRow` _numeric_
 - `endRow` _numeric_
 - `startColumn` _numeric_
