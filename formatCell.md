@@ -4,7 +4,7 @@ formatCell( workbook, format, row, column[, cellStyle] )
 ```
 ##Required arguments
 - `workbook` _spreadsheet object_
-- `format` _struct_: Refer to the [ColdFusion 9 SpreadsheetFormatCell docs](http://help.adobe.com/en_US/ColdFusion/9.0/CFMLRef/WSc3ff6d0ea77859461172e0811cbec22c24-6747.html) for details.
+- `format` _struct_: See [Formatting options](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/Formatting-options) for details.
 - `row` _numeric_
 - `column` _numeric_
 
