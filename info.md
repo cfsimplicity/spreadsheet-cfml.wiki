@@ -1,9 +1,9 @@
 Returns properties of a spreadsheet as a struct.
 ```
-info( workbook )
+info( workbook OR path )
 ```
 ##Required arguments
-- `workbook` _spreadsheet object_
+- a workbook object or the full path to a spreadsheet file
 
 ##Properties returned
 * Author
