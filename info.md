@@ -1,6 +1,6 @@
 Returns properties of a spreadsheet as a struct.
 ```
-info( workbook OR path )
+info( workbookOrPath )
 ```
 ##Required arguments
 - a workbook object or the full path to a spreadsheet file
