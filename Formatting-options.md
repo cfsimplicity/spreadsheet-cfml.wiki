@@ -1,5 +1,7 @@
 The methods `formatCell`, `formatCellRange`, `formatColumn`, `formatColumns`, `formatRow` and `formatRows` all take a `format` structure as an argument which can contain the following keys and values.
 
+***
+
 `alignment` (string): One of the [POI horizonal alignment values](https://poi.apache.org/apidocs/org/apache/poi/ss/usermodel/HorizontalAlignment.html)
 
 `bold` (boolean)
