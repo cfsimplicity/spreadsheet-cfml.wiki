@@ -12,6 +12,12 @@ To avoid this, [JavaLoader](https://github.com/markmandel/JavaLoader) will be us
 
 If you are using the latest version of Lucee, POI will be loaded directly without the need for JavaLoader. POI jars no longer ship as part of the core, and the new OSGi architecture allows this to be done simply with no conflicts.
 
+If for some reason you would prefer to use JavaLoader, you can override the default behaviour by adding the following parameter to the `init()` method:
+
+```
+spreadsheet = New spreadsheetLibrary.spreadsheet( requiresJavaLoader=true );
+```
+
 ## Adobe ColdFusion (any version)
 
 ACF also includes older versions of POI and is not OSGi based. JavaLoader will therefore be used by default to load the correct version.
