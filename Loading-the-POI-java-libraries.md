@@ -1,3 +1,5 @@
+_(Applies to v1.0.0+)_
+
 This library is essentially a wrapper for the spreadsheet functionality available in the [Apache POI Java API](http://poi.apache.org/) and needs the POI java libraries ("jars") to be "loaded" so that they can be invoked. How this is done, however, will depend on the CFML engine and version you are using and whether or not you have customised it.
 
 ## Lucee 4.5
