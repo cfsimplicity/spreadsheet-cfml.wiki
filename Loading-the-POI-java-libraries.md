@@ -33,3 +33,13 @@ If you are using Lucee 4.5 or ColdFusion and would prefer not to use JavaLoader 
 ```
 spreadsheet = New spreadsheetLibrary.spreadsheet( requiresJavaLoader=false );
 ```
+
+## Using an existing copy of JavaLoader
+
+If JavaLoader is required for your environment but you already have a copy available on your server, you can configure the library to use that instead of the bundled version. Simply specify the dot path of the `JavaLoader.cfc` component as the `javaLoaderDotPath` init argument. For example:
+
+```
+<cfscript>
+spreadsheet = New spreadsheetLibrary.spreadsheet( javaLoaderDotPath="myLibrary.javaloader.JavaLoader" );
+</cfscript>
+```
