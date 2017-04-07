@@ -10,9 +10,9 @@ To avoid this, [JavaLoader](https://github.com/markmandel/JavaLoader) will be us
 
 ## Lucee 5+
 
-If you are using the latest version of Lucee, POI will be loaded directly without the need for JavaLoader. POI jars no longer ship as part of the core, and the new OSGi architecture allows this to be done simply with no conflicts.
+If you are using the latest version of Lucee, POI will be loaded directly without the need for JavaLoader. POI jars no longer ship as part of the core, which is loaded separately via OSGi, meaning conflicts are avoided.
 
-If for some reason you would prefer to use JavaLoader, you can override the default behaviour by adding the following parameter to the `init()` method:
+Be aware though that once loaded via this direct method the POI objects _cannot be updated without restarting the engine_. Normally this shouldn't be a problem since the POI jars are rarely updated. However, if you wish you can override the default behaviour and revert to using Javaloader by adding the following parameter to the `init()` method:
 
 ```
 spreadsheet = New spreadsheetLibrary.spreadsheet( requiresJavaLoader=true );
