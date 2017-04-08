@@ -2,19 +2,19 @@ Shifts one or more columns to the left or right.
 ```
 shiftColumns( workbook, start [, end [, offset ] ] )
 ```
-##Required arguments
+## Required arguments
 - `workbook` _spreadsheet object_
 - `start` _numeric_: The number of the first, or only, column to shift.
 
-##Optional arguments
+## Optional arguments
 - `end` _numeric_: The number of the last column to shift. If omitted the function shifts a single column.
 - `offset` _numeric default=1_: The positive (right) or negative (left) number of columns to shift by. If omitted the function shifts the column right by one.
 
-##Example
+## Example
 ```
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.new();
 spreadsheet.addColumn( workbook,"a,b" );
-spreadsheet.addColumn( workbook,"c,d" );
-spreadsheet.shiftColumns( workbook,1,1,1 );
+spreadsheet.addColumn( workbook, "c,d" );
+spreadsheet.shiftColumns( workbook, 1, 1, 1 );
 ```
