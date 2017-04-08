@@ -16,7 +16,7 @@ addColumn( workbook, data [, startRow [, startColumn [, insert [, delimiter [, a
 - `delimiter` _string default=","_: the character separating column values in your `data`. If your values contain commas, use an alternative delimiter not contained in your data, e.g. |
 - `autosize` _boolean default=false_: whether to adjust the column width automatically to fit the data added.
 
-##Examples
+## Examples
 ```
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.new();
