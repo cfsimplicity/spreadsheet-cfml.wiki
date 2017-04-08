@@ -6,14 +6,14 @@ or
 ```
 getCellFormula( workbook )
 ```
-##Required arguments
+## Required arguments
 - `workbook` _spreadsheet object_
 
-##Optional arguments
+## Optional arguments
 - `row` _numeric_: required if `column` is specified.
 - `column` _numeric_required if `row` is specified.
 
-##Example
+## Example
 ```
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.new();
