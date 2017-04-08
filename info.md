@@ -2,10 +2,10 @@ Returns properties of a spreadsheet as a struct.
 ```
 info( workbookOrPath )
 ```
-##Required arguments
+## Required arguments
 - a workbook object or the full path to a spreadsheet file
 
-##Properties returned
+## Properties returned
 * Author
 * Category
 * Comments
