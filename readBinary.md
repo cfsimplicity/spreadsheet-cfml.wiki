@@ -2,10 +2,10 @@ Returns the contents of a spreadsheet object as a byte array.
 ```
 readBinary( workbook )
 ```
-##Required arguments
+## Required arguments
 - `workbook` _spreadsheet object_
 
-##Example
+## Example
 ```
 data = QueryNew( "First,Last","VarChar,VarChar",[ [ "Susi","Sorglos" ],[ "Frumpo","McNugget" ] ] );
 spreadsheet = New spreadsheet();
