@@ -6,20 +6,20 @@ or
 ```
 getCellComment( workbook )
 ```
-##Required arguments
+## Required arguments
 - `workbook` _spreadsheet object_
 
-##Optional arguments
+## Optional arguments
 - `row` _numeric_: required if `column` is specified.
 - `column` _numeric_: required if `row` is specified.
 
-##Returned comment properties
+## Returned comment properties
 - `Author`
 - `Column` (number)
 - `Comment`
 - `Row` (number)
 
-##Example
+## Example
 ```
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.new();
