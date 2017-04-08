@@ -16,17 +16,17 @@ write( workbook, filepath [, overwrite [, password [, algorithm ] ] ] )
 
 ## Examples
 ```
-data = QueryNew( "First,Last","VarChar,VarChar",[ [ "Susi","Sorglos" ],[ "Frumpo","McNugget" ] ] );
+data = QueryNew( "First,Last", "VarChar,VarChar", [ [ "Susi","Sorglos" ], [ "Frumpo","McNugget" ] ] );
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.workbookFromQuery( data );
 path = "C:/temp/test.xls";
-spreadsheet.write( workbook,path );
+spreadsheet.write( workbook, path );
 ```
 ### Write a password protected file
 ```
-data = QueryNew( "First,Last","VarChar,VarChar",[ [ "Susi","Sorglos" ],[ "Frumpo","McNugget" ] ] );
+data = QueryNew( "First,Last", "VarChar,VarChar", [ [ "Susi","Sorglos" ], [ "Frumpo","McNugget" ] ] );
 spreadsheet = New spreadsheet();
-workbook = spreadsheet.workbookFromQuery( data=data,xmlFormat=true);
+workbook = spreadsheet.workbookFromQuery( data=data, xmlFormat=true);
 path = "C:/temp/test.xlsx";
-spreadsheet.write( workbook,path,"secret" );
+spreadsheet.write( workbook, path, "secret" );
 ```
