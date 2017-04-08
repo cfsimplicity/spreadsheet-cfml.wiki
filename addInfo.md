@@ -2,7 +2,7 @@ Sets document properties for a new spreadsheet or modifies properties for an exi
 ```
 addInfo( workbook, info )
 ```
-##Required arguments
+## Required arguments
 - `workbook` _spreadsheet object_
 - `info` _struct_: valid keys are:
  - author
@@ -15,7 +15,7 @@ addInfo( workbook, info )
  - subject
  - title
 
-##Example
+## Example
 ```
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.new();
