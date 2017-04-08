@@ -2,18 +2,18 @@ Shifts one or more rows up or down.
 ```
 shiftRows( workbook, start [, end [, offset ] ] )
 ```
-##Required arguments
+## Required arguments
 - `workbook` _spreadsheet object_
 - `start` _numeric_: The number of the first, or only, row to shift.
 
-##Optional arguments
+## Optional arguments
 - `end` _numeric_: The number of the last row to shift. If omitted the function shifts a single row.
 - `offset` _numeric default=1_: The positive (down) or negative (up) number of rows to shift by. If omitted the function shifts the row down by one.
 
-##Example
+## Example
 ```
-data = QueryNew( "First,Last","VarChar,VarChar",[ [ "Susi","Sorglos" ],[ "Frumpo","McNugget" ] ] );
+data = QueryNew( "First,Last", "VarChar,VarChar", [ [ "Susi","Sorglos" ], [ "Frumpo","McNugget" ] ] );
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.workbookFromQuery( data );
-spreadsheet.shiftRows( workbook,1,1,1 );
+spreadsheet.shiftRows( workbook, 1, 1, 1 );
 ```
