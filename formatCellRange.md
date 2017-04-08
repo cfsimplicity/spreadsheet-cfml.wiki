@@ -2,7 +2,7 @@ Formats/styles the contents of multiple cells.
 ```
 formatCellRange( workbook, format, startRow, endRow, startColumn, endColumn )
 ```
-##Required arguments
+## Required arguments
 - `workbook` _spreadsheet object_
 - `format` _struct_: See [Formatting options](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/Formatting-options) for details.
 - `startRow` _numeric_
@@ -10,7 +10,7 @@ formatCellRange( workbook, format, startRow, endRow, startColumn, endColumn )
 - `startColumn` _numeric_
 - `endColumn` _numeric_
 
-##Example
+## Example
 ```
 data = QueryNew( "First,Last","VarChar,VarChar",[ [ "Susi","Sorglos" ],[ "Frumpo","McNugget" ] ] );
 spreadsheet = New spreadsheet();
