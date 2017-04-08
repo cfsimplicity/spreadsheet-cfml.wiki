@@ -4,11 +4,11 @@ Determines whether or not a variable is a binary or xml workbook object.
 isSpreadsheetObject( object )
 ```
 
-##Required arguments
+## Required arguments
 - `object` _any_: the variable to test.
 
-##Example
+## Example
 ```
-spreadsheet=New Spreadsheet();
-result=spreadsheet.isSpreadsheetObject( myVariable );
+spreadsheet = New Spreadsheet();
+result = spreadsheet.isSpreadsheetObject( myVariable );
 ```
