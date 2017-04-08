@@ -2,5 +2,5 @@ Returns a boolean value: whether the spreadsheet is in the Excel 2007 "xlsx" for
 ```
 isXmlFormat( workbook )
 ```
-##Required arguments
+## Required arguments
 - `workbook` _spreadsheet object_
