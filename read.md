@@ -12,10 +12,10 @@ or
 read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetNumber [, includeHeaderRow [, includeBlankRows [, fillMergedCellsWithVisibleValue [, includeHiddenColumns [, includeRichTextFormatting [, password ] ] ] ] ] ] ] ] ] ] ] ] )
 ```
 
-##Required arguments
+## Required arguments
 - `src` _string_: full path to the file to read
 
-##Optional arguments
+## Optional arguments
 - `format` _string_: "query", "html" or "csv". If omitted, returns a spreadsheet object.
  - "html" returns the sheet data as a string containing a set of HTML table rows/columns, including the `<thead>`/`<tbody>` tags, but excluding the `<table>` start/end tags.
  - "csv" returns the sheet data as a CSV string with values delimited by commas and qualified by double-quotes. Rows are separated by new lines (CRLF).
@@ -39,14 +39,14 @@ read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetNumbe
 - `password` _string_: if supplied the file will be treated as encrypted and the password used to try and open it.
  - The library only supports opening encrypted **XML format (.xlsx)** spreadsheets.
 
-##Examples
-###Read a spreadsheet file into a query
+## Examples
+### Read a spreadsheet file into a query
 ```
 spreadsheet = New spreadsheet();
 filepath = ExpandPath( "report.xls" );
 myQuery = spreadsheet.read( src=filepath,format="query" );
 ```
-###Read a spreadsheet file into a spreadsheet object
+### Read a spreadsheet file into a spreadsheet object
 ```
 spreadsheet = New spreadsheet();
 filepath = ExpandPath( "report.xls" );
