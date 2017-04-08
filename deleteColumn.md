@@ -2,11 +2,11 @@ Deletes the **data** from a column (without deleting the column itself).
 ```
 deleteColumn( workbook, column )
 ```
-##Required arguments
+## Required arguments
 - `workbook` _spreadsheet object_
 - `column` _numeric_
 
-##Example
+## Example
 ```
 data = QueryNew( "First,Last","VarChar,VarChar",[ [ "Susi","Sorglos" ],[ "Frumpo","McNugget" ] ] );
 spreadsheet = New spreadsheet();
