@@ -2,12 +2,12 @@ Clears the specified cell of all styles and values.
 ```
 clearCell( workbook, row, column )
 ```
-##Required arguments
+## Required arguments
 - `workbook` _spreadsheet object_
 - `row` _numeric_
 - `column` _numeric_
 
-##Example
+## Example
 ```
 data = QueryNew( "First,Last","VarChar,VarChar",[ [ "Susi","Sorglos" ],[ "Frumpo","McNugget" ] ] );
 spreadsheet = New spreadsheet();
