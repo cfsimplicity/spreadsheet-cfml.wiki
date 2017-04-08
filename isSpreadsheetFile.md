@@ -4,10 +4,10 @@ Determines whether or not a file is a binary or xml spreadsheet.
 isSpreadsheetFile( path )
 ```
 
-##Required arguments
+## Required arguments
 - `path` _string_: full path to the file to check
 
-##Example
+## Example
 ```
 spreadsheet=New Spreadsheet();
 filepath=ExpandPath( "report.xls" );
