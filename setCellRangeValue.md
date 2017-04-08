@@ -2,7 +2,7 @@ Sets the same value to a range of cells. If the cells don't exist they will be c
 ```
 setCellRangeValue( workbook, value, startRow, endRow, startColumn, endColumn )
 ```
-##Required arguments
+## Required arguments
 - `workbook` _spreadsheet object_
 - `value` _any_: value to set
 - `startRow` _numeric_
@@ -10,9 +10,9 @@ setCellRangeValue( workbook, value, startRow, endRow, startColumn, endColumn )
 - `startColumn` _numeric_
 - `endColumn` _numeric_
 
-##Example
+## Example
 ```
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.new();
-spreadsheet.setCellRangeValue( workbook,"The same in all cells",1,2,1,1 );
+spreadsheet.setCellRangeValue( workbook, "The same in all cells", 1, 2, 1, 1 );
 ```
