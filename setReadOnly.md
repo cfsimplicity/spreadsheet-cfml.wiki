@@ -2,16 +2,16 @@ Prevent a workbook from being edited without a password. **Only works with binar
 ```
 setReadOnly( workbook, password )
 ```
-##Required arguments
+## Required arguments
 - `workbook` _spreadsheet object_
 - `password ` _string_
 
-##Example
+## Example
 ```
-data = QueryNew( "First,Last","VarChar,VarChar",[ [ "Susi","Sorglos" ],[ "Frumpo","McNugget" ] ] );
+data = QueryNew( "First,Last", "VarChar,VarChar", [ [ "Susi","Sorglos" ], [ "Frumpo","McNugget" ] ] );
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.workbookFromQuery( data );
-spreadsheet.setReadOnly( workbook,"secret" );
+spreadsheet.setReadOnly( workbook, "secret" );
 path = "C:/temp/test.xls";
-spreadsheet.write( workbook,path );
+spreadsheet.write( workbook, path );
 ```
