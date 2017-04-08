@@ -2,13 +2,13 @@ Sets the formula for a cell.
 ```
 setCellFormula( workbook, formula, row, column )
 ```
-##Required arguments
+## Required arguments
 - `workbook` _spreadsheet object_
 - `formula` _string_
 - `row` _numeric_
 - `column` _numeric_
 
-##Example
+## Example
 ```
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.new();
