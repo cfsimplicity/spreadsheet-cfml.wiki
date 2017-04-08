@@ -12,6 +12,6 @@ setCellFormula( workbook, formula, row, column )
 ```
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.new();
-spreadsheet.addColumn( workbook,"1,1" );
-spreadsheet.setCellFormula( workbook,"SUM(A1:A2)",3,1 );
+spreadsheet.addColumn( workbook, "1, 1" );
+spreadsheet.setCellFormula( workbook, "SUM(A1:A2)", 3, 1 );
 ```
