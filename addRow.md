@@ -18,7 +18,7 @@ addRow( workbook, data [, row [ , column  [, insert  [, delimiter  [, handleEmbe
 ```
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.new();
-spreadsheet.addRow( workbook,"a,b" );
+spreadsheet.addRow( workbook, "a,b" );
 // If your data contains commas, use a different delimiter
-spreadsheet.addRow( workbook=workbook,data="Champion, the wonder horse|Bagpuss",delimiter="|" );
+spreadsheet.addRow( workbook=workbook, data="Champion, the wonder horse|Bagpuss", delimiter="|" );
 ```
