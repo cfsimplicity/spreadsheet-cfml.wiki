@@ -3,7 +3,7 @@ Adds an image to a spreadsheet.
 addImage( workbook=workbook, filepath=filepath, anchor=anchor  );
 addImage( workbook=workbook, imageData=imageData, imageType=imageType, anchor=anchor  );
 ```
-##Required arguments
+## Required arguments
 - `workbook` _spreadsheet object_
 - `filepath` _string_: absolute path to the image file
 OR
@@ -14,10 +14,10 @@ AND
  - [startRow],[startColumn],[endRow],[endColumn]
  - [startXPosition],[startYPosition],[endXPosition],[endYPosition],[startRow],[startColumn],[endRow],[endColumn]
 
-##Notes
+## Notes
 The first anchor format specifies only the row and column numbers, the second also specifies the positions in the cell using pixel X and Y coordinates relative to the upper left corner of the cell. If you use the first format the image corner positions within the top left and bottom right cell are 0,0 and ,0,255.
 
-##Example
+## Example
 ```
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.new();
