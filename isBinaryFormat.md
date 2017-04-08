@@ -2,5 +2,5 @@ Returns a boolean value: whether a workbook is a binary "xls" spreadsheet (as op
 ```
 isBinaryFormat( workbook )
 ```
-##Required arguments
+## Required arguments
 - `workbook` _spreadsheet object_
