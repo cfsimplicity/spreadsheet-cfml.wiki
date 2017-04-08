@@ -6,11 +6,11 @@ or
 ```
 downloadCsvFromFile( src, filename, [columns [, columnNames [, headerRow [, rows [, sheetNumber [, includeHeaderRow [, includeBlankRows [, fillMergedCellsWithVisibleValue [, includeHiddenColumns] ] ] ] ] ] ] ] ] )
 ```
-##Required arguments
+## Required arguments
 - `src` _string_: full path to the file to read
 - `filename` _string_: name of the file to download, without the file extension
 
-##Optional arguments
+## Optional arguments
 - `columns` _string_: specify the columns you want to read as a comma-delimited list of ranges. Each value can be either a single number or a range of numbers with a hyphen, e.g. "1,2-5"
 - `columnNames` _string_: a comma-delimited list of the names to use for the query columns in the order the columns appear in the spreadsheet. If you specify fewer names than the total number of columns, the remaining column names will be in the form _columnX_. Note that specifying `columnNames` overrides use of a `headerRow` for column names.
 - `headerRow` _numeric_: specify which row is the header to be used for the query column names
@@ -23,7 +23,7 @@ downloadCsvFromFile( src, filename, [columns [, columnNames [, headerRow [, rows
 - `fillMergedCellsWithVisibleValue` _boolean default=false_: if the source sheet contains merged cells, set the value of each cell in the merged region to the visible value stored in the top/left-most cell
 - `includeHiddenColumns` _boolean default=true_: if set to false, columns formatted as "hidden" will not be included when reading into a query
 
-##Example
+## Example
 ```
 spreadsheet = New spreadsheet();
 filepath = ExpandPath( "report.xls" );
