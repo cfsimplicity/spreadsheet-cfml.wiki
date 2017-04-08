@@ -2,14 +2,14 @@ Adjusts the width of the specified column to fit the contents.
 ```
 autoSizeColumn( workbook, column[, useMergedCells ] )
 ```
-##Required arguments
+## Required arguments
 - `workbook` _spreadsheet object_
 - `column` _numeric_
 
-##Optional arguments
+## Optional arguments
 - `useMergedCells` _boolean default=false_: whether to use the contents of merged cells when calculating the width of the column.
 
-##Example
+## Example
 ```
 data = QueryNew( "First,Last","VarChar,VarChar",[ [ "a","abracadabraabracadabra" ] ] );
 spreadsheet = New spreadsheet();
