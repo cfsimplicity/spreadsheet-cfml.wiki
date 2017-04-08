@@ -2,10 +2,10 @@ Returns a new XML spreadsheet workbook object.
 ```
 newXlsx( [sheetName] );
 ```
-##Optional arguments
+## Optional arguments
 - `sheetName` _string_: name to give the default sheet in the new workbook.
 
-##Example
+## Example
 ```
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.newXlsx();
