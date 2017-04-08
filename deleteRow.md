@@ -2,11 +2,11 @@ Deletes **data** from a row, but not the row itself.
 ```
 deleteRow( workbook, row )
 ```
-##Required arguments
+## Required arguments
 - `workbook` _spreadsheet object_
 - `row` _numeric_
 
-##Example
+## Example
 ```
 data = QueryNew( "First,Last","VarChar,VarChar",[ [ "Susi","Sorglos" ],[ "Frumpo","McNugget" ] ] );
 spreadsheet = New spreadsheet();
