@@ -6,10 +6,10 @@ or
 ```
 setActiveSheet( workbook, sheetNumber )
 ```
-##Required arguments
+## Required arguments
 - `workbook` _spreadsheet object_
 
-##Example
+## Example
 ```
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.new(); // creates "sheet1" by default
