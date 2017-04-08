@@ -2,11 +2,11 @@ Removes the named sheet from a spreadsheet workbook.
 ```
 removeSheet( workbook, sheetName )
 ```
-##Required arguments
+## Required arguments
 - `workbook` _spreadsheet object_
 - `sheetName` _string_: the name of the sheet to remove
 
-##Example
+## Example
 ```
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.workbookFromQuery( data );
