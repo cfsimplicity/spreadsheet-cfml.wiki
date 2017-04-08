@@ -2,13 +2,13 @@ Returns the maximum number of columns in the currently active or specified sheet
 ```
 getColumnCount( workbook [, sheetNameOrNumber ] )
 ```
-##Required arguments
+## Required arguments
 - `workbook` _spreadsheet object_
 
 ##Optional arguments
 - `sheetNameOrNumber ` _string_ OR _numeric_: the name or number of the sheet within the workbook to operate on. If you omit this argument, the currently active sheet will be used.
 
-##Example
+## Example
 ```
 spreadsheet=New spreadsheet();
 workbook=spreadsheet.new();
