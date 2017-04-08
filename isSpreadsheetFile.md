@@ -9,7 +9,7 @@ isSpreadsheetFile( path )
 
 ## Example
 ```
-spreadsheet=New Spreadsheet();
-filepath=ExpandPath( "report.xls" );
-result=spreadsheet.isSpreadsheetFile( filepath );
+spreadsheet = New Spreadsheet();
+filepath = ExpandPath( "report.xls" );
+result = spreadsheet.isSpreadsheetFile( filepath );
 ```
