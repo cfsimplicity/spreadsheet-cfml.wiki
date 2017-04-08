@@ -2,11 +2,11 @@ Sets the format of the specified column to hidden.
 ```
 hideColumn( workbook, column )
 ```
-##Required arguments
+## Required arguments
 - `workbook` _spreadsheet object_
 - `column` _numeric_
 
-##Example
+## Example
 ```
 data = QueryNew( "First,Last","VarChar,VarChar",[ [ "a","b" ] ] );
 spreadsheet = New spreadsheet();
