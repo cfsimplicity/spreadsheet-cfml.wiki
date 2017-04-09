@@ -17,8 +17,8 @@ read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetNumbe
 
 ## Optional arguments
 - `format` _string_: "query", "html" or "csv". If omitted, returns a spreadsheet object.
- - "html" returns the sheet data as a string containing a set of HTML table rows/columns, including the `<thead>`/`<tbody>` tags, but excluding the `<table>` start/end tags.
- - "csv" returns the sheet data as a CSV string with values delimited by commas and qualified by double-quotes. Rows are separated by new lines (CRLF).
+  - "html" returns the sheet data as a string containing a set of HTML table rows/columns, including the `<thead>`/`<tbody>` tags, but excluding the `<table>` start/end tags.
+  - "csv" returns the sheet data as a CSV string with values delimited by commas and qualified by double-quotes. Rows are separated by new lines (CRLF).
 - `columns` _string_: specify the columns you want to read as a comma-delimited list of ranges. Each value can be either a single number or a range of numbers with a hyphen, e.g. "1,2-5"
 - `columnNames` _string_: a comma-delimited list of the names to use for the query columns in the order the columns appear in the spreadsheet. If you specify fewer names than the total number of columns, the remaining column names will be in the form _columnX_. Note that specifying `columnNames` overrides use of a `headerRow` for column names.
 - `headerRow` _numeric_: specify which row is the header to be used for the query column names
@@ -31,13 +31,13 @@ read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetNumbe
 - `fillMergedCellsWithVisibleValue` _boolean default=false_: if the source sheet contains merged cells, set the value of each cell in the merged region to the visible value stored in the top/left-most cell
 - `includeHiddenColumns` _boolean default=true_: if set to false, columns formatted as "hidden" will not be included when reading into a query
 - `includeRichTextFormatting` _boolean default=false_: if set to true, basic font formatting of text within cells will be converted to HTML using `<span>` tags with inline CSS styles. Only the following formats are supported:
- - bold
- - color
- - italic
- - strikethrough
- - underline
+  - bold
+  - color
+  - italic
+  - strikethrough
+  - underline
 - `password` _string_: if supplied the file will be treated as encrypted and the password used to try and open it.
- - The library only supports opening encrypted **XML format (.xlsx)** spreadsheets.
+  - The library only supports opening encrypted **XML format (.xlsx)** spreadsheets.
 
 ## Examples
 ### Read a spreadsheet file into a query
