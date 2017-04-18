@@ -1,3 +1,5 @@
+_Please note: the docs assume you are using the latest release._
+
 Use the navigation links for documentation of public methods.
 
 Other guides available:
