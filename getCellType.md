@@ -7,6 +7,8 @@ Gets the Excel data type of a cell in the active sheet. Returns a string contain
 * NUMERIC
 * STRING
 
+(NOTE: Dates are stored as NUMERIC in Excel.)
+
 ```
 getCellType( workbook, row, column )
 ```
