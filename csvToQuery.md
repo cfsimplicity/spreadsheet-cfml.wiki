@@ -9,7 +9,7 @@ csvToQuery( csv, filepath[, firstRowIsHeader[, trim[, delimiter ] ] ] )
 ## Optional arguments
 - `firstRowIsHeader` _boolean default=false_: whether the first line of the CSV contains the column names to use in the query
 - `trim` _boolean default=true_: whether white space should be removed from the beginning and end of the CSV string (usually desirable to prevent blank rows being added to the end of the query)
-- `delimiter` _string default=","_: the _single_ used in the CSV to separate the fields
+- `delimiter` _string default=","_: the _single_ delimiter used in the CSV to separate the fields
 
 ## Example
 ```
