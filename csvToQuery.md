@@ -1,9 +1,6 @@
 Return a CFML query object from CSV data (either a string or a file containing CSV data).
 ```
-csvToQuery( csv[, firstRowIsHeader[, trim[, delimiter ] ] ] )
-```
-```
-csvToQuery( filepath[, firstRowIsHeader[, trim[, delimiter ] ] ] )
+csvToQuery( csv, filepath[, firstRowIsHeader[, trim[, delimiter ] ] ] )
 ```
 ## Required arguments
 - `csv` _string_: the data in CSV format **OR**
