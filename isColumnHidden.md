@@ -1,4 +1,4 @@
-Returns whether a column is hidden or not
+Returns a boolean value: whether a column is hidden or not
 ```
 isColumnHidden( workbook, column )
 ```
