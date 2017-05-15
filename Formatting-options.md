@@ -34,6 +34,8 @@ The methods `formatCell`, `formatCellRange`, `formatColumn`, `formatColumns`, `f
 
 `locked` (boolean): (This doesn't appear to work).
 
+`quoteprefixed` (boolean): Use to force a value to be added as a string (same effect as prefixing the value with a quote character)
+
 `rightborder` (string): One of the [POI Border Styles](https://poi.apache.org/apidocs/org/apache/poi/ss/usermodel/BorderStyle.html)
 
 `rightbordercolor` (string): See `color` for possible values
@@ -46,8 +48,8 @@ The methods `formatCell`, `formatCellRange`, `formatColumn`, `formatColumns`, `f
 
 `topbordercolor` (string): See `color` for possible values
 
-`textwrap` (boolean) whether the text should be wrapped
+`textwrap` (boolean): whether the text should be wrapped
 
-`underline` (boolean)
+`underline` (boolean OR string): Either true/false or one of the following: "none", "single, "double", "single accounting", "double accounting". The "accounting" types simply add a bit more space between the text and the underline in MS Excel.
 
 `verticalalignment` (string): One of the [POI vertical alignment values](https://poi.apache.org/apidocs/org/apache/poi/ss/usermodel/VerticalAlignment.html)
