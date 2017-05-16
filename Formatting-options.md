@@ -24,7 +24,7 @@ The methods `formatCell`, `formatCellRange`, `formatColumn`, `formatColumns`, `f
 
 `hidden` (boolean): (This doesn't appear to work).
 
-`indent` (integer):  (This doesn't appear to work).
+`indent` (integer):  the number of spaces to indent the text in the cell. For XLS files, the maximum value is **15**. _(NB: this format may only work in MS Excel.)_
 
 `italic` (boolean)
 
