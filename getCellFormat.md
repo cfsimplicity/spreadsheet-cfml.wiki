@@ -32,6 +32,8 @@ The method returns a struct with the following keys:
 
 `fontsize` (integer)
 
+`indent` (integer)
+
 `italic` (boolean)
 
 `leftborder` (string)
@@ -41,6 +43,7 @@ The method returns a struct with the following keys:
 `rightborder` (string)
 
 `rightbordercolor` (string): RGB Triplet, e.g. "255,0,0"
+
 `rotation` (integer)
 
 `strikeout` (boolean)
@@ -51,7 +54,7 @@ The method returns a struct with the following keys:
 
 `textwrap` (boolean)
 
-`underline` (integer): Currently the byte representing the underline type (to be improved)
+`underline` (string) e.g. "single" or "double"
 
 `verticalalignment`
 
