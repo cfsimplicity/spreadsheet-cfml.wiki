@@ -4,7 +4,7 @@ addPageBreaks( workbook, rowBreaks, columnBreaks )
 ```
 ## Required arguments
 - `workbook` _spreadsheet object_
-- `rowBreaks` _string_: A comma delimited list of the rows where page breaks should be added AND OR
+- `rowBreaks` _string_: A comma delimited list of the rows where page breaks should be added AND/OR
 - `columnBreaks` _string_: A comma delimited list of the columns where page breaks should be added
 
 ## Example
