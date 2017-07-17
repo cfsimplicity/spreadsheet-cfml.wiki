@@ -1,6 +1,6 @@
 Merges a block of cells.
 ```
-mergeCells( workbook, startRow, endrow, startColumn, endColumn )
+mergeCells( workbook, startRow, endrow, startColumn, endColumn[, emptyInvisibleCells ] )
 ```
 ## Required arguments
 - `workbook` _spreadsheet object_
@@ -8,6 +8,8 @@ mergeCells( workbook, startRow, endrow, startColumn, endColumn )
 - `endRow` _numeric_
 - `startColumn` _numeric_
 - `endColumn` _numeric_
+
+## Optional arguments
 - `emptyInvisibleCells` _boolean default=false_: Whether to set the invisible merged cells to an empty string instead of keeping the original value.
 
 ## Note
@@ -21,5 +23,5 @@ data = QueryNew( "First,Last","VarChar,VarChar",[ [ "Susi","Sorglos" ],[ "Frumpo
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.workbookFromQuery( data );
 // merge rows 2 and 3 of column 1
-spreadsheet.mergeCells( workbook,2,3,1,1 );
+spreadsheet.mergeCells( workbook, 2, 3, 1, 1 );
 ```
