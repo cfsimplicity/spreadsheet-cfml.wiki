@@ -1,4 +1,4 @@
-Shifts one or more rows up or down.
+Shifts one or more rows up or down. The contents of the shifted row or rows, including empty cells, overwrites data in the row or rows to which it is shifted.
 ```
 shiftRows( workbook, start [, end [, offset ] ] )
 ```
