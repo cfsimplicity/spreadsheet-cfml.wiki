@@ -1,4 +1,4 @@
-Shifts one or more columns to the left or right.
+Shifts one or more columns to the left or right. The contents of the shifted column or columns, including empty cells, overwrites data in the column or columns to which it is shifted.
 ```
 shiftColumns( workbook, start [, end [, offset ] ] )
 ```
