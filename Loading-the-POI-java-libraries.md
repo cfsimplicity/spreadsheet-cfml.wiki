@@ -4,6 +4,8 @@ However if your CFML engine already uses older versions of any of these librarie
 
 To avoid this, [JavaLoader](https://github.com/markmandel/JavaLoader) will be used by default to load the jars and ensure the correct versions are used.
 
+(Note: in version 1.x Lucee 5 defaulted to loading the jars directly via `createObject( "java" )` instead of using JavaLoader. This was based on a misunderstanding and only worked because there happened to be no conflict.)
+
 ## Avoiding JavaLoader by customising the contents of your Java Class Path
 
 If you would prefer not to use JavaLoader (perhaps for security reasons) you have the option of doing this as long as you are happy to customise your engine's installation to avoid version clashes. You will need to:
