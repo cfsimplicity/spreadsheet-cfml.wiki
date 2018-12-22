@@ -1,6 +1,6 @@
 Returns a byte array of a spreadsheet object from a query. The query column names are included by default as a bold header row.
 ```
-binaryFromQuery( data[, addHeaderRow [, boldHeaderRow [, xmlFormat ] ] ] )
+binaryFromQuery( data[, addHeaderRow [, boldHeaderRow [, xmlFormat [, streamingXml [, streamingWindowSize  ] ] ] ] ] )
 ```
 ## Required arguments
 - `data` _query_: the data you want to download
@@ -9,6 +9,8 @@ binaryFromQuery( data[, addHeaderRow [, boldHeaderRow [, xmlFormat ] ] ] )
 - `addHeaderRow` _boolean default=true_: whether to include the query column names as a header row
 - `boldHeaderRow` _boolean default=true_: whether to make the header row bold
 - `xmlFormat` _boolean default=false_: whether to create an XML spreadsheet (.xlsx)
+- _(Version 2+)_`streamingXml` _boolean default=false_: whether to create a memory-efficient streaming XML spreadsheet
+- _(Version 2+)_`streamingWindowSize` _integer default=100_: (positive integer greater than 0) the maximum number of rows that are kept in memory at once while populating the sheet, before being flushed to disk.
 
 ## Examples
 ```
