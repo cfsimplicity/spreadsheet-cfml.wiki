@@ -12,7 +12,7 @@ downloadFileFromQuery( data, filename[, addHeaderRow [, boldHeaderRow [, xmlForm
 - `xmlformat` _boolean default=false_: whether to create an XML spreadsheet (.xlsx)
 - `contentType` _string default="application/msexcel" OR "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"_: specify if you wish, otherwise an appropriate MIME type for the spreadsheet will be used
 - _(Version 2+)_`streamingXml` _boolean default=false_: whether to create a memory-efficient streaming XML spreadsheet
-- _(Version 2+)_`streamingWindowSize` _integer default=100_: (positive integer greater than 0) the maximum number of rows that are kept in memory at once while populating the sheet, before being flushed to disk.
+- _(Version 2+)_`streamingWindowSize` _integer default=100_: (positive integer greater than 0) the maximum number of rows that are kept in memory at once while populating a streaming spreadsheet, before being flushed to disk.
 
 ## Example
 ```
