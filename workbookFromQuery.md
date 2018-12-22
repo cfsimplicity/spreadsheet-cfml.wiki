@@ -1,6 +1,6 @@
 Returns a workbook object from a query. The query column names are included by default as a bold header row.
 ```
-workbookFromQuery( data [, addHeaderRow [, boldHeaderRow [, xmlFormat ] ] ] )
+workbookFromQuery( data [, addHeaderRow [, boldHeaderRow [, xmlFormat [, streamingXml [, streamingWindowSize  ] ] ] ] ] )
 ```
 ## Required arguments
 - `data` query: the data you want to download
@@ -9,6 +9,8 @@ workbookFromQuery( data [, addHeaderRow [, boldHeaderRow [, xmlFormat ] ] ] )
 - `addHeaderRow` boolean default=true: whether to include the query column names as a header row
 - `boldHeaderRow` boolean default=true: whether to make the header row bold
 - `xmlformat` boolean default=false: whether to create an XML spreadsheet (.xlsx)
+- _(Version 2+)_`streamingXml` _boolean default=false_: whether to create a memory-efficient streaming XML spreadsheet
+- _(Version 2+)_`streamingWindowSize` _integer default=100_: (positive integer greater than 0) the maximum number of rows that are kept in memory at once while populating the sheet, before being flushed to disk.
 
 ## Example
 ```
