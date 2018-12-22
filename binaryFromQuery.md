@@ -10,7 +10,7 @@ binaryFromQuery( data[, addHeaderRow [, boldHeaderRow [, xmlFormat [, streamingX
 - `boldHeaderRow` _boolean default=true_: whether to make the header row bold
 - `xmlFormat` _boolean default=false_: whether to create an XML spreadsheet (.xlsx)
 - _(Version 2+)_`streamingXml` _boolean default=false_: whether to create a memory-efficient streaming XML spreadsheet
-- _(Version 2+)_`streamingWindowSize` _integer default=100_: (positive integer greater than 0) the maximum number of rows that are kept in memory at once while populating the sheet, before being flushed to disk.
+- _(Version 2+)_`streamingWindowSize` _integer default=100_: (positive integer greater than 0) the maximum number of rows that are kept in memory at once while populating a streaming spreadsheet, before being flushed to disk.
 
 ## Examples
 ```
