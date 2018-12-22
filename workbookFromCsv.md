@@ -11,7 +11,7 @@ workbookFromCsv( csv, filepath[, firstRowIsHeader[, boldHeaderRow[, trim [, xmlF
 - `boldHeaderRow` _boolean default=true_: whether to make the header row bold
 - `trim` _boolean default=true_: whether white space should be removed from the beginning and end of the CSV string 
 - `xmlformat` _boolean default=false_: whether to create an XML spreadsheet (.xlsx)
-- `delimiter` _string_: default=","_: the _single_ used in the CSV to separate the fields
+- `delimiter` _string default=","_: the _single_ used in the CSV to separate the fields
 
 ## Example
 ```
