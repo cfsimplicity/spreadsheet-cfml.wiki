@@ -2,7 +2,7 @@ _(Version 2+)_
 
 Returns a new XML spreadsheet workbook object which uses memory-efficient streaming while being populated.
 ```
-newStreamingXlsx( [sheetName, streamingWindowSize] );
+newStreamingXlsx( [sheetName [, streamingWindowSize] ] );
 ```
 ## Optional arguments
 - `sheetName` _string_: name to give the default sheet in the new workbook.
