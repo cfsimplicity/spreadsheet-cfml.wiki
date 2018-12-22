@@ -6,9 +6,9 @@ workbookFromQuery( data [, addHeaderRow [, boldHeaderRow [, xmlFormat [, streami
 - `data` query: the data you want to download
 
 ## Optional arguments
-- `addHeaderRow` boolean default=true: whether to include the query column names as a header row
-- `boldHeaderRow` boolean default=true: whether to make the header row bold
-- `xmlformat` boolean default=false: whether to create an XML spreadsheet (.xlsx)
+- `addHeaderRow` _boolean default=true_: whether to include the query column names as a header row
+- `boldHeaderRow` _boolean default=true_: whether to make the header row bold
+- `xmlformat` _boolean default=false_: whether to create an XML spreadsheet (.xlsx)
 - _(Version 2+)_`streamingXml` _boolean default=false_: whether to create a memory-efficient streaming XML spreadsheet
 - _(Version 2+)_`streamingWindowSize` _integer default=100_: (positive integer greater than 0) the maximum number of rows that are kept in memory at once while populating a streaming spreadsheet, before being flushed to disk.
 
