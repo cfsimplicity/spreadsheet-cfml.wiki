@@ -4,7 +4,7 @@ addRows( workbook, data [, row [, column [, insert [, autoSizeColumns [, include
 ```
 ## Required arguments
 - `workbook` _spreadsheet object_
-- `data` _query_ OR _array of arrays_: _(Version 2.1+)_ The data can be an array of arrays instead of a query.
+- `data` _query_ OR _(Version 2.1+)_ _array of arrays_ 
 
 ## Optional arguments
 - `row` _numeric_: Row number at which to insert or replace the data. When inserting, existing rows below will be shifted down. If you omit this value, the rows are inserted after the last row in the sheet.
