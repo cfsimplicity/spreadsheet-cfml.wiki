@@ -4,7 +4,7 @@ addRows( workbook, data [, row [, column [, insert [, autoSizeColumns [, include
 ```
 ## Required arguments
 - `workbook` _spreadsheet object_
-- `data` _query_
+- `data` _query_ OR _array of arrays_: _(Version 2.1+)_ The data can be an array of arrays instead of a query.
 
 ## Optional arguments
 - `row` _numeric_: Row number at which to insert or replace the data. When inserting, existing rows below will be shifted down. If you omit this value, the rows are inserted after the last row in the sheet.
@@ -16,9 +16,18 @@ addRows( workbook, data [, row [, column [, insert [, autoSizeColumns [, include
 ## Notes
 - Binary (.xls) spreadsheets only allow a maximum of 65535 rows. For XML (.xlsx) files the limit is much higher. See [the POI documentation](https://poi.apache.org/apidocs/org/apache/poi/ss/SpreadsheetVersion.html) for more details.
 
-## Example
+## Example 1
 ```
 data = QueryNew( "First,Last", "VarChar,VarChar", [ [ "Susi","Sorglos" ], [ "Frumpo","McNugget" ] ] );
+spreadsheet = New spreadsheet();
+workbook = spreadsheet.new();
+spreadsheet.addRows( workbook, data );
+```
+
+
+## Example 2: passing data as an array of arrays
+```
+data = [ [ "Susi","Sorglos" ], [ "Frumpo","McNugget" ] ];
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.new();
 spreadsheet.addRows( workbook, data );
