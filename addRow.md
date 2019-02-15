@@ -4,7 +4,7 @@ addRow( workbook, data [, row [ , column  [, insert  [, delimiter  [, handleEmbe
 ```
 ## Required arguments
 - `workbook` _spreadsheet object_
-- `data` _string_: Delimited list of data, one list item per column being added to the row. The default delimiter is a comma, but you can specify a different delimiter.
+- `data` _string_ OR _array_: Delimited list of data, one list item per column being added to the row. The default delimiter is a comma, but you can specify a different delimiter. _(Version 2.1+)_ The data can be an array of values instead of a list.
 
 ## Optional arguments
 - `row` _numeric_: Row number at which to insert or replace the data. When inserting, existing rows below will be shifted down. If you omit this value, the row is inserted after the last row in the sheet.
