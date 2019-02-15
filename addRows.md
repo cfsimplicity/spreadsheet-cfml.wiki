@@ -16,14 +16,13 @@ addRows( workbook, data [, row [, column [, insert [, autoSizeColumns [, include
 ## Notes
 - Binary (.xls) spreadsheets only allow a maximum of 65535 rows. For XML (.xlsx) files the limit is much higher. See [the POI documentation](https://poi.apache.org/apidocs/org/apache/poi/ss/SpreadsheetVersion.html) for more details.
 
-## Example 1
+## Example 1: passing data as a query
 ```
 data = QueryNew( "First,Last", "VarChar,VarChar", [ [ "Susi","Sorglos" ], [ "Frumpo","McNugget" ] ] );
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.new();
 spreadsheet.addRows( workbook, data );
 ```
-
 
 ## Example 2: passing data as an array of arrays
 ```
