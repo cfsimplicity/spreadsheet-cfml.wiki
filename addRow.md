@@ -21,4 +21,6 @@ workbook = spreadsheet.new();
 spreadsheet.addRow( workbook, "a,b" );
 // If your data contains commas, use a different delimiter
 spreadsheet.addRow( workbook=workbook, data="Champion, the wonder horse|Bagpuss", delimiter="|" );
+// Add data as an array
+spreadsheet.addRow( workbook, [ "Champion, the wonder horse", "Bagpuss" ] );
 ```
