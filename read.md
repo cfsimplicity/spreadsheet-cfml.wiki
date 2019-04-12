@@ -37,7 +37,6 @@ read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetNumbe
   - strikethrough
   - underline
 - `password` _string_: if supplied the file will be treated as encrypted and the password used to try and open it.
-  - The library only supports opening encrypted **XML format (.xlsx)** spreadsheets.
 
 ## Examples
 ### Read a spreadsheet file into a query
