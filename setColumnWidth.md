@@ -5,7 +5,7 @@ setColumnWidth( workbook, column, width )
 ## Required arguments
 - `workbook` _spreadsheet object_
 - `column` _numeric_
-- `width` _numeric_: in points.
+- `width` _numeric_: desired number of characters wide (normally based on the character `0` in the default font).
 
 ## Example
 ```
