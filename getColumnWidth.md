@@ -1,4 +1,4 @@
-Gets the width of a column as the number of "character widths", where the reference character is normally `0` in the workbook's default font. NB: the default fonts may differ between XLS and XLSX formats.
+Gets the width of a column in the currently active sheet as the number of "character widths", where the reference character is normally `0` in the workbook's default font. NB: the default fonts may differ between XLS and XLSX formats.
 ```
 getColumnWidth( workbook, column )
 ```
