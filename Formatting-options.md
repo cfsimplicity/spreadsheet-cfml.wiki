@@ -10,7 +10,7 @@ The methods `formatCell`, `formatCellRange`, `formatColumn`, `formatColumns`, `f
 
 `bottombordercolor` (string): See `color` for possible values
 
-`color` (string): The name of a pre-set colour - [full list of available colours](https://poi.apache.org/apidocs/org/apache/poi/hssf/util/HSSFColor.HSSFColorPredefined.html) - or an RGB triplet, e.g. `255,255,255`. NB: **Only XLSX files can use exact RGB specified colours**. Binary XLS files will use the closest pre-defined colour.
+`color` (string): The name of a pre-set colour - [full list of available colours](https://poi.apache.org/apidocs/org/apache/poi/hssf/util/HSSFColor.HSSFColorPredefined.html), also available via the [`getPresetColorNames()`](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/getPresetColorNames) method - or an RGB triplet, e.g. `255,255,255`. NB: **Only XLSX files can use exact RGB specified colours**. Binary XLS files will use the closest pre-defined colour.
 
 `dataformat` (string): One of the POI [built-in formats](https://poi.apache.org/apidocs/org/apache/poi/ss/usermodel/BuiltinFormats.html)
 
