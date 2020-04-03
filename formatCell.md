@@ -9,7 +9,7 @@ formatCell( workbook, format, row, column[, cellStyle] )
 - `column` _numeric_
 
 ## Optional arguments
-- `cellStyle`: Existing cellStyle to re-use.
+- `overwriteCurrentStyle` _boolean default=true_: for performance/efficiency reasons all of the existing styles will be completely overwritten when using this method. To preserve existing formatting properties other than the ones being changed, set this flag to `false`, but please note that _this should only be used when formatting a limited number of cells_ (you may run into errors if applied to too many cells).
 
 ## Example
 ```
