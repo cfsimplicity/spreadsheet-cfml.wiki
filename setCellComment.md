@@ -14,19 +14,22 @@ The comment struct may contain the following keys:
 * `bold`
 * `color`
 * `comment`
-* `fillcolor`
 * `font`
-* `horizontalalignment`
 * `italic`
-* `linestyle`
-* `linestylecolor`
 * `size`
 * `strikeout`
 * `underline`
-* `verticalalignment`
 * `visible`
 
-Refer to the [ColdFusion SpreadsheetSetCellComment docs](http://help.adobe.com/en_US/ColdFusion/9.0/CFMLRef/WSc3ff6d0ea77859461172e0811cbec22c24-6733.html) for details
+The following keys are currently only supported with XLS (binary) workbooks - they will have no effect on XLSX workbooks:
+
+* `fillcolor`
+* `horizontalalignment`
+* `linestyle`
+* `linestylecolor`
+* `verticalalignment`
+
+Refer to the [ColdFusion SpreadsheetSetCellComment docs](https://helpx.adobe.com/coldfusion/cfml-reference/coldfusion-functions/functions-s/spreadsheetsetcellcomment.html) for details
 
 ## Example
 ```
@@ -36,7 +39,7 @@ spreadsheet.addColumn( workbook, "a" );
 theComment = {
  author="cfsimplicity"
  ,comment="This is the comment in row 1 column 1"
- ,linestyle="dashsys"
+ ,bold="true"
  ,color="blue"
 };
 spreadsheet.setCellComment( workbook, theComment, 1, 1 );
