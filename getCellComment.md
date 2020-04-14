@@ -29,5 +29,5 @@ theComment = {
  ,comment="This is the comment in row 1 column 1"
 };
 spreadsheet.setCellComment( workbook,theComment,1,1 );
-spreadsheet.getCellComment( workbook,1,1 );
+comment = spreadsheet.getCellComment( workbook,1,1 );
 ```
