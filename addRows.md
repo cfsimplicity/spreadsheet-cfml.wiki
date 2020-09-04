@@ -45,8 +45,8 @@ spreadsheet.addRows( workbook=workbook, data=data, datatypes=datatypes );
 
 ## Example 4: Overriding array data types using column numbers
 ```
-data = [ [ "01234", "alpha", "alpha", "alpha", "alpha" ] ];
-datatypes = { numeric: [ 1, 2 ], date: [ 3 ], time: [ 4 ], boolean: [ 5 ] };
+data = [ [ "01234", 1234567890123456 ] ];
+datatypes = { numeric: [ 1 ], string: [ 2 ] }
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.new();
 spreadsheet.addRows( workbook=workbook, data=data, datatypes=datatypes );
