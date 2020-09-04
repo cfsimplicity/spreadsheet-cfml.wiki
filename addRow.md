@@ -1,6 +1,6 @@
 Adds a row to a spreadsheet.
 ```
-addRow( workbook, data [, row [ , column  [, insert  [, delimiter  [, handleEmbeddedCommas [, autoSizeColumns ] ] ] ] ] ] )
+addRow( workbook, data [, row [ , column  [, insert  [, delimiter  [, handleEmbeddedCommas [, autoSizeColumns [, datatypes ] ] ] ] ] ] ] )
 ```
 ## Required arguments
 - `workbook` _spreadsheet object_
@@ -13,6 +13,7 @@ addRow( workbook, data [, row [ , column  [, insert  [, delimiter  [, handleEmbe
 - `delimiter` _string default=","_: the character separating cell values in your row. If your values contain commas, use an alternative delimiter not contained in your data, e.g. |
 - `handleEmbeddedCommas` _boolean default=true_: whether to treat values enclosed in single quotes as a single element (to match ColdFusion). This only applies if the delimiter is a comma.
 - `autoSizeColumns` _boolean default=false_: whether to adjust the column widths automatically to fit the data added.
+- `datatypes` _struct_: specify data types as keys and the columns they should apply to in your data as an array of column names or (positional) numbers. These types will override the query column types or auto-detection where possible. Possible data type keys are: `string`, `numeric`, `date`, `time`, `boolean`, `auto`. See [addRows()](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/addRows) for examples.
 
 ## Examples
 ```
