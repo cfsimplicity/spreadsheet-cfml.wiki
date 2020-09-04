@@ -1,6 +1,6 @@
 Adds multiple rows from a query to a spreadsheet.
 ```
-addRows( workbook, data [, row [, column [, insert [, autoSizeColumns [, includeQueryColumnNames ] ] ] ] ] )
+addRows( workbook, data [, row [, column [, insert [, autoSizeColumns [, includeQueryColumnNames [, ignoreQueryColumnDataTypes ] ] ] ] ] ] )
 ```
 ## Required arguments
 - `workbook` _spreadsheet object_
@@ -12,6 +12,7 @@ addRows( workbook, data [, row [, column [, insert [, autoSizeColumns [, include
 - `insert` _boolean default=true_: whether to insert the new data or replace existing values.
 - `autoSizeColumns` _boolean default=false_: whether to adjust the column widths automatically to fit the data added.
 - `includeQueryColumnNames` _boolean default=false_: whether to include the query column names as the first of the rows being added.
+- `ignoreQueryColumnDataTypes` _boolean default=false_: when passing data as a query, whether to ignore the query column data types (e.g. `VarChar`) and auto-detect each cell type from the value.
 
 ## Notes
 - Binary (.xls) spreadsheets only allow a maximum of 65535 rows. For XML (.xlsx) files the limit is much higher. See [the POI documentation](https://poi.apache.org/apidocs/org/apache/poi/ss/SpreadsheetVersion.html) for more details.
