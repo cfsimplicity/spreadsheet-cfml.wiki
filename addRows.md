@@ -1,6 +1,6 @@
 Adds multiple rows from a query to a spreadsheet.
 ```
-addRows( workbook, data [, row [, column [, insert [, autoSizeColumns [, includeQueryColumnNames [, ignoreQueryColumnDataTypes ] ] ] ] ] ] )
+addRows( workbook, data [, row [, column [, insert [, autoSizeColumns [, includeQueryColumnNames [, ignoreQueryColumnDataTypes [, datatypes ] ] ] ] ] ] ] )
 ```
 ## Required arguments
 - `workbook` _spreadsheet object_
@@ -13,6 +13,7 @@ addRows( workbook, data [, row [, column [, insert [, autoSizeColumns [, include
 - `autoSizeColumns` _boolean default=false_: whether to adjust the column widths automatically to fit the data added.
 - `includeQueryColumnNames` _boolean default=false_: whether to include the query column names as the first of the rows being added.
 - `ignoreQueryColumnDataTypes` _boolean default=false_: when passing data as a query, whether to ignore the query column data types (e.g. `VarChar`) and auto-detect each cell type from the value.
+- `datatypes` _struct_: specify data types as keys and the columns they should apply to in your data as an array of column names or (positional) numbers. These types will override the query column types or auto-detection where possible. Possible data type keys are: `string`, `numeric`, `date`, `time`, `boolean`, `auto`. See examples below.
 
 ## Notes
 - Binary (.xls) spreadsheets only allow a maximum of 65535 rows. For XML (.xlsx) files the limit is much higher. See [the POI documentation](https://poi.apache.org/apidocs/org/apache/poi/ss/SpreadsheetVersion.html) for more details.
@@ -31,4 +32,22 @@ data = [ [ "Susi","Sorglos" ], [ "Frumpo","McNugget" ] ];
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.new();
 spreadsheet.addRows( workbook, data );
+```
+
+## Example 3: Overriding query data types using column names
+```
+data = QueryNew( "Number,Date,String,Time,Boolean", "VarChar,VarChar,BigInt,VarChar,VarChar", [ [ "01234", "2020-08-24", 1234567890123456, "2020-08-24 09:15:00", "yes" ] ] );
+datatypes = { numeric: [ "Number" ], date: [ "Date" ], string: [ "String" ], time: [ "Time" ], boolean: [ "boolean" ] };
+spreadsheet = New spreadsheet();
+workbook = spreadsheet.new();
+spreadsheet.addRows( workbook=workbook, data=data, datatypes=datatypes );
+```
+
+## Example 4: Overriding array data types using column numbers
+```
+data = [ [ "01234", "alpha", "alpha", "alpha", "alpha" ] ];
+datatypes = { numeric: [ 1, 2 ], date: [ 3 ], time: [ 4 ], boolean: [ 5 ] };
+spreadsheet = New spreadsheet();
+workbook = spreadsheet.new();
+spreadsheet.addRows( workbook=workbook, data=data, datatypes=datatypes );
 ```
