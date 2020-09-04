@@ -11,8 +11,8 @@ downloadFileFromQuery( data, filename[, addHeaderRow [, boldHeaderRow [, xmlForm
 - `boldHeaderRow` _boolean default=true_: whether to make the header row bold
 - `xmlFormat` _boolean default=false_: whether to create an XML spreadsheet (.xlsx)
 - `contentType` _string default="application/msexcel" OR "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"_: specify if you wish, otherwise an appropriate MIME type for the spreadsheet will be used
-- _(Version 2+)_`streamingXml` _boolean default=false_: whether to create a memory-efficient streaming XML spreadsheet
-- _(Version 2+)_`streamingWindowSize` _integer default=100_: (positive integer greater than 0) the maximum number of rows that are kept in memory at once while populating a streaming spreadsheet, before being flushed to disk.
+- `streamingXml` _boolean default=false_: whether to create a memory-efficient streaming XML spreadsheet
+- `streamingWindowSize` _integer default=100_: (positive integer greater than 0) the maximum number of rows that are kept in memory at once while populating a streaming spreadsheet, before being flushed to disk.
 - `ignoreQueryColumnDataTypes` _boolean default=false_: whether to ignore the query column data types (e.g. `VarChar`) and auto-detect each cell type from the value.
 
 ## Example
