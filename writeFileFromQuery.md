@@ -1,6 +1,6 @@
 Write a spreadsheet file to disk from a query. The query column names are included by default as a bold header row.
 ```
-writeFileFromQuery( data, filepath [, overwrite [, addHeaderRow [, boldHeaderRow [, xmlFormat [, streamingXml [, streamingWindowSize  ] ] ] ] ] ] )
+writeFileFromQuery( data, filepath [, overwrite [, addHeaderRow [, boldHeaderRow [, xmlFormat [, streamingXml [, streamingWindowSize [, ignoreQueryColumnDataTypes ] ] ] ] ] ] ] )
 ```
 ## Required arguments
 - `data` _query_: the data you want to download
@@ -13,6 +13,7 @@ writeFileFromQuery( data, filepath [, overwrite [, addHeaderRow [, boldHeaderRow
 - `xmlformat` _boolean default=false_: whether to create an XML spreadsheet (.xlsx)
 - _(Version 2+)_`streamingXml` _boolean default=false_: whether to create a memory-efficient streaming XML spreadsheet
 - _(Version 2+)_`streamingWindowSize` _integer default=100_: (positive integer greater than 0) the maximum number of rows that are kept in memory at once while populating a streaming spreadsheet, before being flushed to disk.
+- `ignoreQueryColumnDataTypes` _boolean default=false_: whether to ignore the query column data types (e.g. `VarChar`) and auto-detect each cell type from the value.
 
 ## Example
 ```
