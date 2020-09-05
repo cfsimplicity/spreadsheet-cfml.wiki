@@ -1,4 +1,4 @@
-_Please note: the docs assume you are using the latest release._
+_Please note: the docs assume you are using the [latest release](https://github.com/cfsimplicity/lucee-spreadsheet/releases/latest)._
 
 Use the navigation links for documentation of public methods.
 
