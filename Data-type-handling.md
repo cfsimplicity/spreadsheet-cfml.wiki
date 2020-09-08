@@ -31,4 +31,12 @@ Another example: say your data is a query object and you are happy with most of 
 data = QueryNew( "Firstname,Lastname,LongNumber", "VarChar,VarChar,BigInt", [ [ "Frumpo", "McNugget", 1234567890123456 ] ];
 spreadsheet.addRows( workbook=workbook, data=data, datatypes={ string: [ "LongNumber" ] } );
 ```
-The `datatypes` argument is available to any method which allows data to be added in rows to a workbook.
+The `datatypes` argument is available to any method which allows data to be added in rows to a workbook. Columns can be specified against the following types:
+
+* `string`
+* `numeric`
+* `date`
+* `time`
+* `boolean`
+* `auto`
+
