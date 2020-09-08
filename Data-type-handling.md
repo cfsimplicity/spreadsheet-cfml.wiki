@@ -14,6 +14,8 @@ If you are passing in a query, but you do **not** want the cell types in each co
 data = QueryNew( "Number,Date", "VarChar,VarChar", [ [ "1234", "2020-08-24" ] ] );
 spreadsheet.addRows( workbook=workbook, data=data, ignoreQueryColumnDataTypes=true );
 ```
+In this case, the cell types will both be `NUMERIC` instead of `STRING`.
+
 `ignoreQueryColumnDataTypes` is available to any method which accepts data as a query object.
 
 ## Overriding data types
