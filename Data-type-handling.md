@@ -4,7 +4,7 @@ When adding data to workbooks using the Spreadsheet Library, the cell type is de
 
 1) If you are adding data as a **list** or an **array** the cell type will be _auto-detected_ from the individual value being set. So if the value of row 1 column 1 is `5`, the cell type will be set as `NUMERIC`. If row 2 column 1's value is "Frumpo McNugget", the cell type will be `STRING`.
 
-2) If you are adding data by passing in a **query** object, then the library will attempt to set the cell types based on the query's _column types_, such as `VarChar`, `Integer`, `Timestamp` etc.
+2) If you are adding data by passing in a **query** object, then the library will attempt to set the cell types in each column according to the query's _column types_, such as `VarChar`, `Integer`, `Timestamp` etc.
 
 ## Ignoring query column types
 
@@ -28,11 +28,14 @@ For example, say you have an array of data with a column containing numbers, som
 data = [ [ "01234" ], [ "05678" ] ];
 spreadsheet.addRows( workbook=workbook, data=data, datatypes={ numeric: [ 1 ] } );
 ```
-Another example: say your data is a query object and you are happy with most of the query column types, but there is a `BigInt` column called "LongNumber" that you don't want to fall victim to [Excel's 15 digit limit](https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3). You can force just that column's type to be overridden and be a string as follows:
+Another example: say your data is a query object and you are happy with most of the query column types, but there is a `BigInt` column called "LongNumber" that you don't want to fall victim to [Excel's 15 digit limit](https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3). You can force just that column's type to be overridden and set as a string as follows:
 ```
 data = QueryNew( "Firstname,Lastname,LongNumber", "VarChar,VarChar,BigInt", [ [ "Frumpo", "McNugget", 1234567890123456 ] ];
 spreadsheet.addRows( workbook=workbook, data=data, datatypes={ string: [ "LongNumber" ] } );
+
 ```
+Note though that if the columns you are overriding contain values which can't be cast to the specified type, then the type for those particular values will be auto-detected.
+
 The `datatypes` argument is available to any method which allows data to be added in rows to a workbook. Columns can be specified against the following types:
 
 * `string`
