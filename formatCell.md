@@ -1,6 +1,6 @@
 Formats/styles the contents of a cell.
 ```
-formatCell( workbook, [format,] row, column[, cellStyle] )
+formatCell( workbook, [format,] row, column[, cellStyle [, overwriteCurrentStyle ] ] )
 ```
 ## Required arguments
 - `workbook` _spreadsheet object_
