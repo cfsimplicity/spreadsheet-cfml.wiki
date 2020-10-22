@@ -4,7 +4,7 @@ formatCell( workbook, [format,] row, column[, overwriteCurrentStyle [, cellStyle
 ```
 ## Required arguments
 - `workbook` _spreadsheet object_
-- `format` _struct_: See [Formatting options](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/Formatting-options) for details. Optional if `cellStyle` supplied
+- `format` _struct_: See [Formatting options](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/Formatting-options) for details. Optional if `cellStyle` supplied...
 - `row` _numeric_
 - `column` _numeric_
 
