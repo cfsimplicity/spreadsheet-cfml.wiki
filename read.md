@@ -5,11 +5,11 @@ Reads a spreadsheet file into one of the following:
 * a HTML string;
 * a CSV string.
 ```
-read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetName [, includeHeaderRow [, includeBlankRows [, fillMergedCellsWithVisibleValue [, includeHiddenColumns [, includeRichTextFormatting [, password ] ] ] ] ] ] ] ] ] ] ] ] )
+read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetName [, includeHeaderRow [, includeBlankRows [, fillMergedCellsWithVisibleValue [, includeHiddenColumns [, includeRichTextFormatting [, password [, csvDelimiter ] ] ] ] ] ] ] ] ] ] ] ] ] )
 ```
 or
 ```
-read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetNumber [, includeHeaderRow [, includeBlankRows [, fillMergedCellsWithVisibleValue [, includeHiddenColumns [, includeRichTextFormatting [, password ] ] ] ] ] ] ] ] ] ] ] ] )
+read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetNumber [, includeHeaderRow [, includeBlankRows [, fillMergedCellsWithVisibleValue [, includeHiddenColumns [, includeRichTextFormatting [, password [, csvDelimiter ] ] ] ] ] ] ] ] ] ] ] ] ] )
 ```
 
 ## Required arguments
@@ -37,6 +37,7 @@ read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetNumbe
   - strikethrough
   - underline
 - `password` _string_: if supplied the file will be treated as encrypted and the password used to try and open it.
+- `csvDelimiter` _string default=","_: delimiter to use if reading the file into a CSV string.
 
 ## Examples
 ### Read a spreadsheet file into a query
