@@ -13,6 +13,12 @@ The bundle can be uninstalled by calling the following method on the library:
 spreadsheet = New spreadsheetLibrary.Spreadsheet();
 spreadsheet.flushOsgiBundle();
 ```
+Use of `lib-osgi.jar` in Lucee means that you do not need the `lib` or `javaloader` folders that come with the library. The only **required** files for Lucee are:
+```
+- lib-osgi.jar
+- osgiLoader.cfc
+- Spreadsheet.cfc
+```
 
 ## Adobe ColdFusion
 
