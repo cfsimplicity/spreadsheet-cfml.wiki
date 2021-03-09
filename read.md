@@ -5,11 +5,11 @@ Reads a spreadsheet file into one of the following:
 * a HTML string;
 * a CSV string.
 ```
-read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetName [, includeHeaderRow [, includeBlankRows [, fillMergedCellsWithVisibleValue [, includeHiddenColumns [, includeRichTextFormatting [, password [, csvDelimiter ] ] ] ] ] ] ] ] ] ] ] ] ] )
+read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetName [, includeHeaderRow [, includeBlankRows [, fillMergedCellsWithVisibleValue [, includeHiddenColumns [, includeRichTextFormatting [, password [, csvDelimiter [, queryColumnTypes ] ] ] ] ] ] ] ] ] ] ] ] ] ] )
 ```
 or
 ```
-read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetNumber [, includeHeaderRow [, includeBlankRows [, fillMergedCellsWithVisibleValue [, includeHiddenColumns [, includeRichTextFormatting [, password [, csvDelimiter ] ] ] ] ] ] ] ] ] ] ] ] ] )
+read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetNumber [, includeHeaderRow [, includeBlankRows [, fillMergedCellsWithVisibleValue [, includeHiddenColumns [, includeRichTextFormatting [, password [, csvDelimiter [, queryColumnTypes ] ] ] ] ] ] ] ] ] ] ] ] ] ] )
 ```
 
 ## Required arguments
@@ -38,17 +38,30 @@ read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetNumbe
   - underline
 - `password` _string_: if supplied the file will be treated as encrypted and the password used to try and open it.
 - `csvDelimiter` _string default=","_: delimiter to use if reading the file into a CSV string.
+- `queryColumnTypes` _string_ or _struct_: when reading a spreadsheet into a query, this allows you to specify the column types (see below for details).
+
+## Specifying query column types
+When you specify `query` as the format, by default _no column types_ are used because spreadsheets have no such concept (only _cells_ have types). If you wish to specify column types for the query you can use the optional `queryColumnTypes` argument in one of three ways:
+
+1. Pass the _list_ of types you want in exactly the same way as you would with the CFML function [QueryNew()](https://cfdocs.org/querynew)
+2. Specify `auto` to have the types auto-detected from the values in each spreadsheet column. If they are all one type, that will be used. If they are mixed, `VARCHAR` will be used. Blank cells are ignored. Note that auto-detection only supports the following types: `VARCHAR`, `DOUBLE` (numeric values) and `TIMESTAMP` (date or datetime values). Any other types will be set to `VARCHAR`. Be aware also that this option has a _performance overhead_ which may be significant on large sheets.
+3. Pass a _struct_ which maps each column name to the desired type. Use the column name as they key and the type as the value (see example below). The names/values don't have to be in the same order as they appear in the sheet. Note that you _must_ also either specify the `headerRow` in which to find the column names, or supply the `columnNames` argument (see above). If a header/column is not found in the struct its type will default to `VARCHAR`.
 
 ## Examples
 ### Read a spreadsheet file into a query
 ```
 spreadsheet = New spreadsheet();
 filepath = ExpandPath( "report.xls" );
-myQuery = spreadsheet.read( src=filepath,format="query" );
+myQuery = spreadsheet.read( src=filepath, format="query" );
 ```
 ### Read a spreadsheet file into a spreadsheet object
 ```
 spreadsheet = New spreadsheet();
 filepath = ExpandPath( "report.xls" );
 mySpreadSheetObject = spreadsheet.read( filepath );
+```
+### Read a spreadsheet file into a query and specify the column types as a struct
+```
+columnTypes = { "text column": "VARCHAR", dates: "DATE", times: "TIME" };
+query = spreadsheet.read( src=filepath, format="query", queryColumnTypes=columnTypes, headerRow=1 );
 ```
