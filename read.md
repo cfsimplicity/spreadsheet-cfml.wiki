@@ -20,7 +20,7 @@ read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetNumbe
   - "html" returns the sheet data as a string containing a set of HTML table rows/columns, including the `<thead>`/`<tbody>` tags, but excluding the `<table>` start/end tags.
   - "csv" returns the sheet data as a CSV string with values delimited by commas and qualified by double-quotes. Rows are separated by new lines (CRLF).
 - `columns` _string_: specify the columns you want to read as a comma-delimited list of ranges. Each value can be either a single number or a range of numbers with a hyphen, e.g. "1,2-5"
-- `columnNames` _string_: a comma-delimited list of the names to use for the query columns in the order the columns appear in the spreadsheet. If you specify fewer names than the total number of columns, the remaining column names will be in the form _columnX_. Note that specifying `columnNames` overrides use of a `headerRow` for column names.
+- `columnNames` _string_: a comma-delimited list of the names to use for the query columns in the order the columns appear in the spreadsheet. If you specify fewer names than the total number of columns, the remaining column names will be in the form _columnX_. Note that specifying `columnNames` overrides use of a `headerRow` for column names. Alias: `queryColumnNames`.
 - `headerRow` _numeric_: specify which row is the header to be used for the query column names
 - `rows` _string_: specify the rows you want to read as a comma-delimited list of ranges. Each value can be either a single number or a range of numbers with a hyphen, e.g. "1,2-5"
 - `sheetName` _string_: name of the sheet to read
@@ -41,11 +41,12 @@ read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetNumbe
 - `queryColumnTypes` _string_ or _struct_: when reading a spreadsheet into a query, this allows you to specify the column types (see below for details).
 
 ## Specifying query column types
-When you specify `query` as the format, by default _no column types_ are used because spreadsheets have no such concept (only _cells_ have types). If you wish to specify column types for the query you can use the optional `queryColumnTypes` argument in one of three ways:
+When you specify `query` as the format, by default _no column types_ are used because spreadsheets have no such concept (only _cells_ have types). If you wish to specify column types for the query you can use the optional `queryColumnTypes` argument in one of four ways:
 
 1. Pass the _list_ of types you want in exactly the same way as you would with the CFML function [QueryNew()](https://cfdocs.org/querynew)
-2. Specify `auto` to have the types auto-detected from the values in each spreadsheet column. If they are all one type, that will be used. If they are mixed, `VARCHAR` will be used. Blank cells are ignored. Note that auto-detection only supports the following types: `VARCHAR`, `DOUBLE` (numeric values) and `TIMESTAMP` (date or datetime values). Any other types will be set to `VARCHAR`. Be aware also that this option has a _performance overhead_ which may be significant on large sheets.
-3. Pass a _struct_ which maps each column name to the desired type. Use the column name as they key and the type as the value (see example below). The names/values don't have to be in the same order as they appear in the sheet. Note that you _must_ also either specify the `headerRow` in which to find the column names, or supply the `columnNames` argument (see above). If a header/column is not found in the struct its type will default to `VARCHAR`.
+2. Pass a _single_ type to apply to all columns. Normally you would specify `VARCHAR`.
+3. Specify `auto` to have the types auto-detected from the values in each spreadsheet column. If they are all one type, that will be used. If they are mixed, `VARCHAR` will be used. Blank cells are ignored. Note that auto-detection only supports the following types: `VARCHAR`, `DOUBLE` (numeric values) and `TIMESTAMP` (date or datetime values). Any other types will be set to `VARCHAR`. Be aware also that this option has a _performance overhead_ which may be significant on large sheets.
+4. Pass a _struct_ which maps each column name to the desired type. Use the column name as they key and the type as the value (see example below). The names/values don't have to be in the same order as they appear in the sheet. Note that you _must_ also either specify the `headerRow` in which to find the column names, or supply the `columnNames` argument (see above). If a header/column is not found in the struct its type will default to `VARCHAR`.
 
 ## Examples
 ### Read a spreadsheet file into a query
