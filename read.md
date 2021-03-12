@@ -20,7 +20,7 @@ read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetNumbe
   - "html" returns the sheet data as a string containing a set of HTML table rows/columns, including the `<thead>`/`<tbody>` tags, but excluding the `<table>` start/end tags.
   - "csv" returns the sheet data as a CSV string with values delimited by commas and qualified by double-quotes. Rows are separated by new lines (CRLF).
 - `columns` _string_: specify the columns you want to read as a comma-delimited list of ranges. Each value can be either a single number or a range of numbers with a hyphen, e.g. "1,2-5"
-- `columnNames` _string_: a comma-delimited list of the names to use for the query columns in the order the columns appear in the spreadsheet. Note that specifying `columnNames` overrides use of a `headerRow` for column names. Alias: `queryColumnNames`.
+- `columnNames` _string OR array_: a comma-delimited list or an array of the names to use for the query columns in the order the columns appear in the spreadsheet. Note that specifying `columnNames` overrides the use of a `headerRow` for column names. Alias: `queryColumnNames`.
 - `headerRow` _numeric_: specify which row is the header to be used for the query column names
 - `rows` _string_: specify the rows you want to read as a comma-delimited list of ranges. Each value can be either a single number or a range of numbers with a hyphen, e.g. "1,2-5"
 - `sheetName` _string_: name of the sheet to read
