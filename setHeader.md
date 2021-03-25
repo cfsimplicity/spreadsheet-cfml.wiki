@@ -10,9 +10,16 @@ setHeader( workbook [, leftHeader [, centerHeader [, rightHeader ] ] ] )
 - `centerHeader` _string_: text to place in the centre of the header.
 - `rightHeader` _string_: text to place on the right of the header.
 
-## Example
+## Note
+Headers can include [formatting codes](https://poi.apache.org/apidocs/dev/org/apache/poi/xssf/usermodel/extensions/XSSFHeaderFooter.html) allowing styles and dynamic values such as page numbers to be used in headers.
+
+## Example 1
 ```
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.new();
 spreadsheet.setHeader( workbook=workbook, centerHeader="ACME Ltd" );
+```
+## Example 2
+```
+spreadsheet.setHeader( workbook=workbook, rightHeader="Page &P of &N" ); // Page 1 of 1 will be printed in the right hand header
 ```
