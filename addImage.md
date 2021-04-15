@@ -1,7 +1,7 @@
 Adds an image to a spreadsheet.
 ```
-addImage( workbook=workbook, filepath=filepath, anchor=anchor  );
-addImage( workbook=workbook, imageData=imageData, imageType=imageType, anchor=anchor  );
+addImage( workbook, filepath, anchor  );
+addImage( workbook, imageData, imageType, anchor );
 ```
 ## Required arguments
 - `workbook` _spreadsheet object_
