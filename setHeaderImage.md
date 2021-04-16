@@ -18,13 +18,21 @@ setHeaderImage( workbook=workbook, position, image, imageType ); // object
 ```
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.newXlsx();
-path = "c:/temp/picture.png";
-spreadsheet.setHeaderImage( workbook, "centre", path );
+spreadsheet.addRow( workbook, [ "a", "b", "c", "d", "e" ] );
+imagePath = ExpandPath( "blue.jpg" );
+spreadsheet.setHeaderImage( workbook, "centre", imagePath );
+spreadsheet.setSheetTopMargin( workbook, 2 );
+spreadsheet.write( workbook, ExpandPath( "." ), true );
 ```
+![Excel print preview showing header image](https://user-images.githubusercontent.com/456718/115019267-ddf22a00-9eb0-11eb-9eb5-2902f682ee31.png)
+
 ## Example 2: Using an image object
 ```
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.newXlsx();
-imageObject = ImageNew( "", 10, 10, "rgb", "blue" );
-spreadsheet.setHeaderImage( workbook, "left", imageObject, "png" );
+spreadsheet.addRow( workbook, [ "a", "b", "c", "d", "e" ] );
+imageObject = ImageRead( "https://docs.lucee.org/assets/images/lucee-logo-bw.png" );
+spreadsheet.setHeaderImage( workbook, "left", imageObject , "png" );
+spreadsheet.setSheetTopMargin( workbook, 3 );
 ```
+![Excel print preview showing header image](https://user-images.githubusercontent.com/456718/115019780-8ef8c480-9eb1-11eb-8c57-ba9dd606626c.png)
