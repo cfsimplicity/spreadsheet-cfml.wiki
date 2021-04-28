@@ -23,7 +23,7 @@ theFormula = spreadsheet.getCellFormula( workbook,3,1 );
 // return all formulas in a sheet
 allFormulas = spreadsheet.getCellFormula( workbook );
 ```
-The array of all formulas will content a struct for each formula with the following keys:
+The array of all formulas will contain a struct for each formula with the following keys:
 - `formula`
 - `row` (number)
 - `column` (number)
