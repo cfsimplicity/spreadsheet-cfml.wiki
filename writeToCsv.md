@@ -1,6 +1,6 @@
 Write a spreadsheet object to a CSV file.
 ```
-write( workbook, filepath [, overwrite [, delimiter ] ] )
+writeToCsv( workbook, filepath [, overwrite [, delimiter ] ] )
 ```
 ## Required arguments
 - `workbook` _spreadsheet object_
