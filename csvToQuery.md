@@ -1,6 +1,6 @@
 Return a CFML query object from CSV data (either a string or a file containing CSV data).
 ```
-csvToQuery( csv, filepath[, firstRowIsHeader[, trim[, delimiter[, queryColumnNames[, queryColumnTypes ] ] ] ] ] )
+csvToQuery( csv, filepath[, firstRowIsHeader[, trim[, delimiter[, queryColumnNames[, queryColumnTypes[, makeColumnNamesSafe ] ] ] ] ] ] )
 ```
 ## Required arguments
 - `csv` _string_: the data in CSV format **OR**
@@ -12,6 +12,7 @@ csvToQuery( csv, filepath[, firstRowIsHeader[, trim[, delimiter[, queryColumnNam
 - `delimiter` _string default=","_: the _single_ delimiter used in the CSV to separate the fields. For tab delimited data, use `\t` or `tab` or `#Chr( 9 )#`.
 - `queryColumnNames` _array_: the names to use for the query columns in the order the columns appear in the spreadsheet. Note that specifying `queryColumnNames` overrides the use of `firstRowIsHeader`.
 - `queryColumnTypes` _string_ or _struct_: the column types to use in the generated query (see below for details).
+- `makeColumnNamesSafe ` _boolean default=false_: ensure that the CSV column names are safe for use in the resulting query (duplicate free and valid CFML variable names).
 
 ## Specifying query column types
 When you specify `query` as the format, by default _no column types_ are used because spreadsheets have no such concept (only _cells_ have types). If you wish to specify column types for the query you can use the optional `queryColumnTypes` argument in one of four ways:
