@@ -5,11 +5,11 @@ Reads a spreadsheet file into one of the following:
 * a HTML string;
 * a CSV string.
 ```
-read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetName [, includeHeaderRow [, includeBlankRows [, fillMergedCellsWithVisibleValue [, includeHiddenColumns [, includeRichTextFormatting [, password [, csvDelimiter [, queryColumnTypes ] ] ] ] ] ] ] ] ] ] ] ] ] ] )
+read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetName [, includeHeaderRow [, includeBlankRows [, fillMergedCellsWithVisibleValue [, includeHiddenColumns [, includeRichTextFormatting [, password [, csvDelimiter [, queryColumnTypes, [ `makeColumnNamesSafe ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] )
 ```
 or
 ```
-read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetNumber [, includeHeaderRow [, includeBlankRows [, fillMergedCellsWithVisibleValue [, includeHiddenColumns [, includeRichTextFormatting [, password [, csvDelimiter [, queryColumnTypes ] ] ] ] ] ] ] ] ] ] ] ] ] ] )
+read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetNumber [, includeHeaderRow [, includeBlankRows [, fillMergedCellsWithVisibleValue [, includeHiddenColumns [, includeRichTextFormatting [, password [, csvDelimiter [, queryColumnTypes, [ `makeColumnNamesSafe ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] )
 ```
 
 ## Required arguments
@@ -39,6 +39,7 @@ read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetNumbe
 - `password` _string_: if supplied the file will be treated as encrypted and the password used to try and open it.
 - `csvDelimiter` _string default=","_: delimiter to use if reading the file into a CSV string.
 - `queryColumnTypes` _string_ or _struct_: when reading a spreadsheet into a query, this allows you to specify the column types (see below for details).
+- `makeColumnNamesSafe ` _boolean default=false_: ensure that the CSV column names are safe for use in the resulting query (duplicate free and valid CFML variable names).
 
 ## Specifying query column types
 When you specify `query` as the format, by default _no column types_ are used because spreadsheets have no such concept (only _cells_ have types). If you wish to specify column types for the query you can use the optional `queryColumnTypes` argument in one of four ways:
