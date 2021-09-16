@@ -12,5 +12,5 @@ data = QueryNew( "ID,First,Last", "VarChar,VarChar", [ [ 1,"Susi","Sorglos" ], [
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.workbookFromQuery( data );
 // Make the first (header) row repeat on every page
-spreadsheet.setRepeatingRows( workbook, "1:3" );
+spreadsheet.setRepeatingRows( workbook, "1:1" );
 ```
