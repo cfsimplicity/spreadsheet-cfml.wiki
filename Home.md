@@ -5,6 +5,7 @@ Use the navigation links for documentation of public methods.
 Other guides available:
 
 * [Formatting options](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/Formatting-options)
+* [Chaining method calls](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining)
 * [Data type handling](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/Data-type-handling)
 * [Loading the POI java libraries](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/Loading-the-POI-java-libraries)
 * [How to populate multiple sheets from separate queries](https://blog.simplicityweb.co.uk/102/lucee-spreadsheet-library-how-to-populate-multiple-sheets-from-separate-queries) (External blog post)
