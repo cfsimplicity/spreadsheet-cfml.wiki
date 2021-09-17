@@ -26,7 +26,7 @@ spreadsheet
 ## 2. Create a chainable object
 While directly chaining methods simplifies things a bit by not having to reference the library for each call, it still requires you to pass in the workbook object you want to operate on to each function.
 
-To avoid having to do that, you can use the [`newChainable()`](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/newChainable) function to create an object which only requires the workbook to be specified once. Subsequent chained calls don't need to reference the workbook, which will be stored in the object.
+To avoid having to do that, you can use the [`newChainable()`](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/newChainable) function to create a chainable "wrapper" object for the library which only requires the workbook to be specified once. Subsequent chained calls don't need to reference the workbook, which will be stored in the object.
 ```
 spreadsheet.newChainable( "xlsx" )
   .addRows( data )
