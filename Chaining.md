@@ -51,14 +51,6 @@ spreadsheet.newChainable( "xlsx" )
 spreadsheet.newChainable( "streamingXlsx" )
   // more operations
 ```
-Or you can create the workbook directly from csv or query data.
-```
-spreadsheet.newChainable().fromCsv( csv=csv, firstRowIsHeader=true )
-  // more operations
-
-spreadsheet.newChainable().fromQuery( query )
-  // more operations
-```
 If you have already created a workbook object, you can just pass that into the chainable object.
 ```
 spreadsheet.newChainable( existingWorkbook )
@@ -67,6 +59,14 @@ spreadsheet.newChainable( existingWorkbook )
 If you want to operate on an existing spreadsheet file on disk, you can read the file into the chainable object.
 ```
 spreadsheet.newChainable().read( filepath )
+  // more operations
+```
+You can also create the workbook directly from csv or query data.
+```
+spreadsheet.newChainable().fromCsv( csv=csv, firstRowIsHeader=true )
+  // more operations
+
+spreadsheet.newChainable().fromQuery( query )
   // more operations
 ```
 Note: the `.read()`, `.fromCsv()`and `.fromQuery()`"member" methods allow all of the options available to the standard [`read()`](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/read), [`workbookFromCsv()`](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/workbookFromCsv) and [`workbookFromQuery()`](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/workbookFromQuery) library methods.
