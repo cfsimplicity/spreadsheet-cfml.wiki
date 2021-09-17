@@ -1,5 +1,5 @@
 
-From version 3 you can chain your method calls to make your code simpler and more expressive by avoiding repeated references to the library itself.
+From version 3 you can chain method calls to make your code simpler and more expressive by avoiding repeated references to the library itself.
 
 There are two ways of doing this.
 
