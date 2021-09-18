@@ -70,7 +70,7 @@ spreadsheet.newChainable().fromQuery( query )
 ```
 Note: the `.read()`, `.fromCsv()`and `.fromQuery()`"member" methods allow all of the options available to the standard [`read()`](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/read), [`workbookFromCsv()`](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/workbookFromCsv) and [`workbookFromQuery()`](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/workbookFromQuery) library methods.
 
-### Ending the chain
+## Ending the chain
 Note that if you add a library method to your chain that returns a result, such as a string or another type of object, then the chain will end. For example:
 ```
 cellFormat = spreadsheet.newChainable( wb )
