@@ -11,6 +11,8 @@ getCellComments( workbook )
 - `Comment`
 - `Row` (number)
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes but ends the chain.
+
 ## Example
 ```
 spreadsheet = New spreadsheet();
