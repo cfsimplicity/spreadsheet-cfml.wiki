@@ -8,6 +8,8 @@ setCellComment( workbook, comment, row, column )
 - `row` _numeric_
 - `column` _numeric_
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 The comment struct may contain the following keys:
 * `anchor`
 * `author`
