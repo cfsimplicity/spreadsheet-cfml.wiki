@@ -8,6 +8,8 @@ getCellFormat( workbook, row, column );
 - `row` _numeric_
 - `column` _numeric_
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes but ends the chain.
+
 ## Return value keys
 
 The method returns a struct with the following keys:
