@@ -1,4 +1,4 @@
-Returns the formula for a cell, or all formulas for the active sheet as an array of structs.
+Returns the formula for a cell as a string, or all formulas for the active sheet as an array of structs.
 ```
 getCellFormula( workbook, row, column )
 ```
@@ -12,6 +12,8 @@ getCellFormula( workbook )
 ## Optional arguments
 - `row` _numeric_: required if `column` is specified.
 - `column` _numeric_required if `row` is specified.
+
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes but ends the chain.
 
 ## Example
 ```
