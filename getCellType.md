@@ -17,6 +17,8 @@ getCellType( workbook, row, column )
 - `row` _numeric_
 - `column` _numeric_
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes but ends the chain.
+
 ## Example
 ```
 spreadsheet = New spreadsheet();
