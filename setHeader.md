@@ -10,6 +10,8 @@ setHeader( workbook [, leftHeader [, centerHeader [, rightHeader ] ] ] )
 - `centerHeader` _string_: text to place in the centre of the header.
 - `rightHeader` _string_: text to place on the right of the header.
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Note
 Headers can include [formatting codes](https://poi.apache.org/apidocs/dev/org/apache/poi/xssf/usermodel/extensions/XSSFHeaderFooter.html) allowing styles and dynamic values such as page numbers to be used in headers.
 
