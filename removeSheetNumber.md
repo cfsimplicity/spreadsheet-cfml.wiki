@@ -6,6 +6,8 @@ removeSheetNumber( workbook, sheetNumber )
 - `workbook` _spreadsheet object_
 - `sheetNumber` _numeric_: the number of the sheet to remove
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Example
 ```
 spreadsheet = New spreadsheet();
