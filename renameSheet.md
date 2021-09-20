@@ -7,6 +7,8 @@ renameSheet( workbook, sheetName, sheetNumber )
 - `sheetName` _string_: the new name to give the sheet. Must not be the name of an existing sheet.
 - `sheetNumber` _numeric_: the number of the sheet to rename
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Note
 Will throw an exception if you try to rename to an existing sheet name.
 
