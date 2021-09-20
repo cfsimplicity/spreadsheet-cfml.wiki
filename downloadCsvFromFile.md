@@ -24,6 +24,8 @@ downloadCsvFromFile( src, filename, [columns [, columnNames [, headerRow [, rows
 - `includeHiddenColumns` _boolean default=true_: if set to false, columns formatted as "hidden" will not be included when reading into a query
 - `delimiter` _string default=","_: delimiter to use.
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) No.
+
 ## Example
 ```
 spreadsheet = New spreadsheet();
