@@ -15,6 +15,7 @@ setCellHyperLink( workbook, link, row, column[, cellValue[, type,[ format,[ tool
 - `tooltip` _string_: Text to appear when hovering over the hyperlink (NB: _XLSX only and may not be supported by all spreadsheet software_)
 
 [Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Example 1 external URL
 ```
 spreadsheet = New spreadsheet();
