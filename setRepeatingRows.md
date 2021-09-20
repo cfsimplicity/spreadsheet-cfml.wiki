@@ -6,6 +6,8 @@ setRepeatingRows( workbook, rowRange )
 - `workbook` _spreadsheet object_
 - `rowRange ` _string_: range of rows to repeat on every printed page in the form "NUMBER:NUMBER" e.g. "1:2"
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Example
 ```
 data = QueryNew( "ID,First,Last", "VarChar,VarChar", [ [ 1,"Susi","Sorglos" ], [ 2,"Frumpo","McNugget" ] ] );
