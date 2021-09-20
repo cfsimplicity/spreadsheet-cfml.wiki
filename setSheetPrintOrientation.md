@@ -11,6 +11,8 @@ setSheetPrintOrientation( workbook, mode[, sheetName[, sheetNumber] ] )
 OR
 - `sheetNumber` _numeric_: the number (1 based, not zero-based) of the sheet to apply the orientation mode to
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Example
 ```
 spreadsheet = New spreadsheet();
