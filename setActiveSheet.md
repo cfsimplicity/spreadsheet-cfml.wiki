@@ -9,6 +9,8 @@ setActiveSheet( workbook, sheetNumber )
 ## Required arguments
 - `workbook` _spreadsheet object_
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Example
 ```
 spreadsheet = New spreadsheet();
