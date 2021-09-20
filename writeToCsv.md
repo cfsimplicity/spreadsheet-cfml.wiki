@@ -12,6 +12,8 @@ writeToCsv( workbook, filepath [, overwrite [, delimiter, [ includeHeaderRow, [ 
 - `includeHeaderRow` _boolean default=true_: whether to include the sheet header row in the CSV.
 - `headerRow` _numeric default=1_: the sheet's header row
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Examples
 ```
 data = QueryNew( "First,Last", "VarChar,VarChar", [ [ "Susi","Sorglos" ], [ "Frumpo","McNugget" ] ] );
