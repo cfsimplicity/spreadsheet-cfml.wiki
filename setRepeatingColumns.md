@@ -6,6 +6,8 @@ setRepeatingColumns( workbook, columnRange )
 - `workbook` _spreadsheet object_
 - `columnRange ` _string_: range of columns to repeat on every printed page in the form "LETTER:LETTER", e.g. "A:B"
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Example
 ```
 data = QueryNew( "ID,First,Last", "VarChar,VarChar", [ [ 1,"Susi","Sorglos" ], [ 2,"Frumpo","McNugget" ] ] );
