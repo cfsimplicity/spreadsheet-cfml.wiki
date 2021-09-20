@@ -24,7 +24,7 @@ info( workbookOrPath )
 * SheetNames (list of sheet names)
 * SpreadsheetType (Excel or Excel 2007)
 
-##Example
+## Example
 ```
 spreadsheet = New spreadsheet();
 workbook = spreadsheet.new();
