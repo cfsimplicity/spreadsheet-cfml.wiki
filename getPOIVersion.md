@@ -2,3 +2,4 @@ Returns the version of the [POI java library](https://poi.apache.org/) currently
 ```
 getPoiVersion()
 ```
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) No.
