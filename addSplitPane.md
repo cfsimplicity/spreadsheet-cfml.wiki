@@ -12,6 +12,8 @@ addSplitPane( workbook, xSplitPosition, ySplitPosition, leftmostColumn, topRow[,
 ## Optional arguments
 - `activePane` _string default="UPPER_LEFT"_:  Valid values are "LOWER_LEFT", "LOWER_RIGHT", "UPPER_LEFT", and "UPPER_RIGHT"
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Example
 ```
 data = QueryNew( "First,Last","VarChar,VarChar",[ [ "Susi","Sorglos" ],[ "Frumpo","McNugget" ] ] );
