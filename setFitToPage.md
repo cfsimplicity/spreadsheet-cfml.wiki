@@ -12,6 +12,8 @@ setFitToPage( workbook, state[, pagesWide[, pagesHigh] ] )
 - `pagesWide` _integer_: number of pages to fit the sheet's columns into: use 0 for no horizontal fit
 - `pagesHigh` _integer_: number of pages to fit the sheet's rows into: use 0 for no vertical fit
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Example
 ```
 spreadsheet = New spreadsheet();
