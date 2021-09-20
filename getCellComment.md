@@ -13,6 +13,8 @@ getCellComment( workbook )
 - `row` _numeric_: required if `column` is specified.
 - `column` _numeric_: required if `row` is specified.
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes but ends the chain.
+
 ## Returned comment properties
 - `Author`
 - `Column` (number)
