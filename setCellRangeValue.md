@@ -10,6 +10,8 @@ setCellRangeValue( workbook, value, startRow, endRow, startColumn, endColumn )
 - `startColumn` _numeric_
 - `endColumn` _numeric_
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Example
 ```
 spreadsheet = New spreadsheet();
