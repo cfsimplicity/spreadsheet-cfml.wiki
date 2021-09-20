@@ -6,6 +6,8 @@ setReadOnly( workbook, password )
 - `workbook` _spreadsheet object_
 - `password ` _string_
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Example
 ```
 data = QueryNew( "First,Last", "VarChar,VarChar", [ [ "Susi","Sorglos" ], [ "Frumpo","McNugget" ] ] );
