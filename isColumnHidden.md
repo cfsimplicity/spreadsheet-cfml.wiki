@@ -6,6 +6,8 @@ isColumnHidden( workbook, column )
 - `workbook` _spreadsheet object_
 - `column` _numeric_
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) No
+
 ## Example
 ```
 data = QueryNew( "First,Last", "VarChar,VarChar", [ [ "a","b" ] ] );
