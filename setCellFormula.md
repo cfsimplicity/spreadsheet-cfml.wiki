@@ -8,6 +8,8 @@ setCellFormula( workbook, formula, row, column )
 - `row` _numeric_
 - `column` _numeric_
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Example
 ```
 spreadsheet = New spreadsheet();
