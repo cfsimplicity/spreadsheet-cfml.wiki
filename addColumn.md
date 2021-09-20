@@ -16,6 +16,8 @@ addColumn( workbook, data [, startRow [, startColumn [, insert [, delimiter [, a
 - `delimiter` _string default=","_: the character separating column values in your `data` if passed as a list. If your values contain commas, use an alternative delimiter not contained in your data, e.g. |, or preferably pass the data as an array.
 - `autosize` _boolean default=false_: whether to adjust the column width automatically to fit the data added.
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Examples
 ```
 spreadsheet = New spreadsheet();
