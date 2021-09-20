@@ -9,6 +9,8 @@ setHeaderImage( workbook=workbook, position, image, imageType ); // object
 - `image` EITHER _string_: absolute path to the image file, OR _image object_: a CFML image object
 - `imageType` (only required if `image` is a CFML image object): _string_: Possible values: `dib`, `emf`, `jpeg`, `jpg`, `pict`, `png`, `wmf`
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Notes
 1. _You can only add header and footer images to XLSX files_ (i.e. Microsoft's XML format).
 2. You cannot add header/footer images to an _existing spreadsheet which already has one or more header/footer images_.
