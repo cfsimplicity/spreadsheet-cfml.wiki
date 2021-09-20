@@ -10,6 +10,8 @@ shiftColumns( workbook, start [, end [, offset ] ] )
 - `end` _numeric_: The number of the last column to shift. If omitted the function shifts a single column.
 - `offset` _numeric default=1_: The positive (right) or negative (left) number of columns to shift by. If omitted the function shifts the column right by one.
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Example
 ```
 spreadsheet = New spreadsheet();
