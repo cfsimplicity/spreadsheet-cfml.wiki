@@ -1,10 +1,12 @@
-Creates a new POI `CellStyle` object based on the [formatting properties](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/Formatting-options) passed in.
+Returns a new POI `CellStyle` object based on the [formatting properties](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/Formatting-options) passed in.
 ```
 createCellStyle( workbook, format )
 ```
 ## Required arguments
 - `workbook` _spreadsheet object_
 - `format` _struct_: See [Formatting options](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/Formatting-options) for details.
+
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes, but ends the chain.
 
 ## Notes
 
