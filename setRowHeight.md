@@ -7,6 +7,8 @@ setRowHeight( workbook, row, height )
 - `row` _numeric_
 - `height` _numeric_: in points.
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Example
 ```
 data = QueryNew( "First,Last", "VarChar,VarChar", [ [ "Susi","Sorglos" ], [ "Frumpo","McNugget" ] ] );
