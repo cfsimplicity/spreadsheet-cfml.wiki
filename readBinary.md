@@ -5,6 +5,8 @@ readBinary( workbook )
 ## Required arguments
 - `workbook` _spreadsheet object_
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes but ends the chain.
+
 ## Example
 ```
 data = QueryNew( "First,Last","VarChar,VarChar",[ [ "Susi","Sorglos" ],[ "Frumpo","McNugget" ] ] );
