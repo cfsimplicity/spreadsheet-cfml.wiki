@@ -15,6 +15,8 @@ addRow( workbook, data [, row [ , column  [, insert  [, delimiter  [, handleEmbe
 - `autoSizeColumns` _boolean default=false_: whether to adjust the column widths automatically to fit the data added.
 - `datatypes` _struct_: specify data types as keys and the columns they should apply to in your data as an array of column names or (positional) numbers. These types will override the query column types or auto-detection where possible. Possible data type keys are: `string`, `numeric`, `date`, `time`, `boolean`, `auto`. See [addRows()](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/addRows) for examples.
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Examples
 ```
 spreadsheet = New spreadsheet();
