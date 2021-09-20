@@ -8,6 +8,8 @@ setRecalculateFormulasOnNextOpen( workbook[, value ] )
 ## Optional arguments
 - `value` _boolean default=true_
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Notes
 Spreadsheets generally cache the results of formulas for performance reasons. If you use the library to modify cell values referenced by formulas, the results may therefore not change.
 
