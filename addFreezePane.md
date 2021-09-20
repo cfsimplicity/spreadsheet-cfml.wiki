@@ -11,6 +11,7 @@ addFreezePane( workbook, freezeColumn, freezeRow[, leftmostColumn [, topRow ] ] 
 - `leftmostColumn` _numeric_: left column to be visible in the right pane
 - `topRow` _numeric_: top row to be visible in the bottom pane
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
 ## Notes
 Use 0 for `freezeColumn` or `freezeRow` if you don't want a column or row to be locked.
 
