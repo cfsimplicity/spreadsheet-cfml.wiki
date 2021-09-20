@@ -6,6 +6,8 @@ removeSheet( workbook, sheetName )
 - `workbook` _spreadsheet object_
 - `sheetName` _string_: the name of the sheet to remove
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Example
 ```
 spreadsheet = New spreadsheet();
