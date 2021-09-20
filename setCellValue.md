@@ -16,6 +16,8 @@ setCellValue( workbook, value, row, column[, type ] )
   - "numeric"
   - "string"
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Example 1
 ```
 spreadsheet = New spreadsheet();
