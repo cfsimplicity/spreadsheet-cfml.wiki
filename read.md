@@ -41,6 +41,8 @@ read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetNumbe
 - `queryColumnTypes` _string_ or _struct_: when reading a spreadsheet into a query, this allows you to specify the column types (see below for details).
 - `makeColumnNamesSafe ` _boolean default=false_: ensure that the CSV column names are safe for use in the resulting query (duplicate free and valid CFML variable names).
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Specifying query column types
 When you specify `query` as the format, by default _no column types_ are used because spreadsheets have no such concept (only _cells_ have types). If you wish to specify column types for the query you can use the optional `queryColumnTypes` argument in one of four ways:
 
