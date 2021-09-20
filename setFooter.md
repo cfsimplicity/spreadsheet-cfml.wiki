@@ -10,6 +10,7 @@ setFooter( workbook [, leftFooter [, centerFooter [, rightFooter ] ] ] )
 - `centerFooter` _string_: text to place in the centre of the footer
 - `rightFooter` _string_: text to place on the right of the footer
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
 
 ## Note
 Footers can include [formatting codes](https://poi.apache.org/apidocs/dev/org/apache/poi/xssf/usermodel/extensions/XSSFHeaderFooter.html) allowing styles and dynamic values such as page numbers to be used in footers.
