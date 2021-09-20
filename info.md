@@ -5,6 +5,8 @@ info( workbookOrPath )
 ## Required arguments
 - a workbook object or the full path to a spreadsheet file
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes but ends the chain.
+
 ## Properties returned
 * Author
 * Category
