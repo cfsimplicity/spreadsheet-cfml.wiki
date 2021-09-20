@@ -13,6 +13,8 @@ workbookFromCsv( csv, filepath[, firstRowIsHeader[, boldHeaderRow[, trim [, xmlF
 - `xmlformat` _boolean default=false_: whether to create an XML spreadsheet (.xlsx)
 - `delimiter` _string default=","_: the _single_ delimiter used in the CSV to separate the fields. For tab delimited data, use `\t` or `tab` or `#Chr( 9 )#`.
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes, using `.fromCsv()`.
+
 ## Example
 ```
 spreadsheet = New spreadsheet();
