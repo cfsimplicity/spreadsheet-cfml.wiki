@@ -9,6 +9,8 @@ download( workbook, filename[, contentType ] )
 ## Optional arguments
 - `contentType` _string default="application/msexcel" OR "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"_: specify to override if you wish, otherwise an appropriate MIME type for the spreadsheet will be used
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes but ends the chain.
+
 ## Example
 ```
 spreadsheet = New spreadsheet();
