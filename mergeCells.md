@@ -12,6 +12,8 @@ mergeCells( workbook, startRow, endrow, startColumn, endColumn[, emptyInvisibleC
 ## Optional arguments
 - `emptyInvisibleCells` _boolean default=false_: Whether to set the invisible merged cells to an empty string instead of keeping the original value.
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Note
 The merged cell by default displays the value in the cell that is on the left-most and top-most side of the spreadsheet. For example, if you merge the cell (20,3) and cell (20,4), then the value in the cell (20,3) is displayed. If the cell (20,3) is blank, then after merging, the cell displays blank.
 
