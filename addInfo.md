@@ -15,6 +15,8 @@ addInfo( workbook, info )
  - subject
  - title
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Example
 ```
 spreadsheet = New spreadsheet();
