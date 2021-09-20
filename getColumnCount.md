@@ -8,6 +8,8 @@ getColumnCount( workbook [, sheetNameOrNumber ] )
 ## Optional arguments
 - `sheetNameOrNumber ` _string_ OR _numeric_: the name or number of the sheet within the workbook to operate on. If you omit this argument, the currently active sheet will be used.
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes but ends the chain.
+
 ## Example
 ```
 spreadsheet=New spreadsheet();
