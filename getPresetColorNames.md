@@ -8,6 +8,8 @@ array (of strings)
 ## Required arguments
 None
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) No.
+
 ## Example
 ```
 spreadsheet = New spreadsheet();
