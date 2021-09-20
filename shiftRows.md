@@ -10,6 +10,8 @@ shiftRows( workbook, start [, end [, offset ] ] )
 - `end` _numeric_: The number of the last row to shift. If omitted the function shifts a single row.
 - `offset` _numeric default=1_: The positive (down) or negative (up) number of rows to shift by. If omitted the function shifts the row down by one.
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Example
 ```
 data = QueryNew( "First,Last", "VarChar,VarChar", [ [ "Susi","Sorglos" ], [ "Frumpo","McNugget" ] ] );
