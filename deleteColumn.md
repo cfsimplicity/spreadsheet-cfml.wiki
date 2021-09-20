@@ -6,6 +6,8 @@ deleteColumn( workbook, column )
 - `workbook` _spreadsheet object_
 - `column` _numeric_
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Example
 ```
 data = QueryNew( "First,Last","VarChar,VarChar",[ [ "Susi","Sorglos" ],[ "Frumpo","McNugget" ] ] );
