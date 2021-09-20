@@ -15,6 +15,8 @@ addRows( workbook, data [, row [, column [, insert [, autoSizeColumns [, include
 - `ignoreQueryColumnDataTypes` _boolean default=false_: when passing data as a query, whether to ignore the query column data types (e.g. `VarChar`) and auto-detect each cell type from the value.
 - `datatypes` _struct_: specify data types as keys and the columns they should apply to in your data as an array of column names or (positional) numbers. These types will override the query column types or auto-detection where possible. Possible data type keys are: `string`, `numeric`, `date`, `time`, `boolean`, `auto`. See examples below. [More details about data type handling](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/Data-type-handling)
 
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
 ## Notes
 - Binary (.xls) spreadsheets only allow a maximum of 65535 rows. For XML (.xlsx) files the limit is much higher. See [the POI documentation](https://poi.apache.org/apidocs/org/apache/poi/ss/SpreadsheetVersion.html) for more details.
 
