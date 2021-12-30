@@ -1,5 +1,7 @@
 # Spreadsheet-CFML Documentation
 
+See the main ReadMe for [installation and basic usage](https://github.com/cfsimplicity/spreadsheet-cfml) instructions.
+
 _Please note: the docs assume you are using the [latest release](https://github.com/cfsimplicity/lucee-spreadsheet/releases/latest)._
 
 Use the navigation links for documentation of public methods.
