@@ -1,4 +1,4 @@
-# Documentation
+# Spreadsheet-CFML Documentation
 
 _Please note: the docs assume you are using the [latest release](https://github.com/cfsimplicity/lucee-spreadsheet/releases/latest)._
 
