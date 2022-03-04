@@ -1,0 +1,41 @@
+Returns properties of an individual sheet within a workbook as a struct.
+```
+sheetInfo( workbook[, sheetNumber ] )
+```
+## Required arguments
+- `workbook` _spreadsheet object_
+
+## Optional arguments
+- `sheetNumber` _numeric default=1_
+
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes but ends the chain.
+
+## Properties returned
+* displaysAutomaticPageBreaks (boolean)
+* displaysFormulas (boolean)
+* displaysGridlines (boolean)
+* displaysRowAndColumnHeadings (boolean)
+* displaysZeros (boolean)
+* hasComments (boolean)
+* hasMergedRegions (boolean)
+* isCurrentActiveSheet (boolean)
+* isHidden (boolean)
+* isRightToLeft (boolean)
+* name (string)
+* numberOfMergedRegions (integer)
+* printsFitToPage (boolean)
+* printsGridlines (boolean)
+* printsHorizontallyCentered (boolean)
+* printsRowAndColumnHeadings (boolean)
+* printsVerticallyCentered (boolean)
+* recalculateFormulasOnNextOpen (boolean)
+* visibility (string): one of "VISIBLE", "HIDDEN", "VERY_HIDDEN"
+
+## Example
+```
+spreadsheet = New spreadsheet();
+workbook = spreadsheet.new();
+firstSheetProperties = spreadsheet.sheetInfo( workbook );
+spreadsheet.createSheet( workbook, "second sheet" );
+secondSheetProperties = spreadsheet.sheetInfo( workbook, 2 );
+```
