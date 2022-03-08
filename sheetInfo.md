@@ -6,7 +6,7 @@ sheetInfo( workbook[, sheetNumber ] )
 - `workbook` _spreadsheet object_
 
 ## Optional arguments
-- `sheetNumber` _numeric_
+- `sheetNumber` _numeric_: specific sheet to return info about (default is the currently active sheet)
 
 [Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes but ends the chain.
 
