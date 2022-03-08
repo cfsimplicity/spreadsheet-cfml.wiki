@@ -6,7 +6,7 @@ sheetInfo( workbook[, sheetNumber ] )
 - `workbook` _spreadsheet object_
 
 ## Optional arguments
-- `sheetNumber` _numeric=_
+- `sheetNumber` _numeric_
 
 [Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes but ends the chain.
 
