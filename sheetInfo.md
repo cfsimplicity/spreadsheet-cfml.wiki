@@ -1,4 +1,4 @@
-Returns properties of an individual sheet within a workbook as a struct.
+Returns properties of the currently active, or specified sheet within a workbook as a struct.
 ```
 sheetInfo( workbook[, sheetNumber ] )
 ```
@@ -6,7 +6,7 @@ sheetInfo( workbook[, sheetNumber ] )
 - `workbook` _spreadsheet object_
 
 ## Optional arguments
-- `sheetNumber` _numeric default=1_
+- `sheetNumber` _numeric=_
 
 [Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes but ends the chain.
 
