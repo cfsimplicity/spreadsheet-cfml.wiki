@@ -35,14 +35,16 @@ readLargeFile( src [, format [, sheetNumber [, headerRow [, includeHeaderRow [, 
 
 [Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) No.
 
+See [Read()](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/read) for more details and examples.
+
 ## Notes
 
 * This method only works with _Lucee_. _It does **not** currently work with Adobe ColdFusion_.
 * Only XLSX (XML format) spreadsheet files can be read using this method. It cannot read binary XLS files.
 * This method cannot return a workbook object because many standard workbook features are not supported by the streaming reader.
 * Not all of the options of [Read()](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/read) are available. In particular you cannot specify the rows/columns to read. It will read the entire sheet.
+* [More information about the Streaming Reader](https://github.com/pjfanning/excel-streaming-reader) by pjfanning
 
-See [Read()](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/read) for more details and examples.
 
 ## Examples
 ### Read a large spreadsheet file into a query
