@@ -8,7 +8,7 @@ newDataValidation()
 - The object allows you to customize the error box which pops up when invalid values are entered.
 - The drop-down UI is optional.
 - DataValidations are created using a "builder" syntax (see examples below).
-- You can apply the validation object either by passing in the workbook to the `addToWorkbook` builder method, or by returning the new DataValidation object and passing it to the library's [addDataValidation()](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/addDataValidation) method.
+- You can apply the validation object either by passing in the workbook to the `addToWorkbook()` builder method, or by returning the new DataValidation object and passing it to the library's [addDataValidation()](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/addDataValidation) method.
 
 ## Examples
 ### Example 1: passing in allowed values
