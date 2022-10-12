@@ -1,4 +1,4 @@
-Adds a [dataValidation object](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/newDataValidation) to the a workbook's currently active sheet.
+Adds a [dataValidation object](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/newDataValidation) to a workbook's currently active sheet.
 ```
 addDataValidation( workbook, dataValidation )
 ```
