@@ -15,4 +15,5 @@ Other guides available:
 * [How to populate multiple sheets from separate queries](https://blog.simplicityweb.co.uk/102/lucee-spreadsheet-library-how-to-populate-multiple-sheets-from-separate-queries) (External blog post)
 * [Generating large spreadsheets more efficiently using SXSSF](https://blog.simplicityweb.co.uk/120/generating-large-spreadsheets-more-efficiently-using-sxssf) (External blog post)
 * [Reading large spreadsheets with Lucee](https://blog.simplicityweb.co.uk/130/reading-large-spreadsheets-with-lucee) (External blog post)
+* [Adding validation drop-downs to your spreadsheets with CFML](https://blog.simplicityweb.co.uk/131/adding-validation-drop-downs-to-your-spreadsheets-with-cfml) (External blog post)
 
