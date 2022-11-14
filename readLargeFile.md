@@ -4,11 +4,11 @@ Uses memory-efficient streaming to read a large XLSX spreadsheet file into one o
 * a HTML string;
 * a CSV string.
 ```
-readLargeFile( src [, format [, sheetName [, headerRow [, includeHeaderRow [, includeBlankRows [, includeHiddenColumns [, includeHiddenRows [, queryColumnNames  [, queryColumnTypes, [ `makeColumnNamesSafe [, password [, csvDelimiter [, streamingReaderOptions ] ] ] ] ] ] ] ] ] ] ] ] ] )
+readLargeFile( src [, format [, sheetName [, headerRow [, includeHeaderRow [, includeBlankRows [, includeHiddenColumns [, includeHiddenRows [, queryColumnNames  [, queryColumnTypes, [ `makeColumnNamesSafe [, password [, csvDelimiter [, streamingReaderOptions, [ returnVisibleValues ] ] ] ] ] ] ] ] ] ] ] ] ] ] )
 ```
 or
 ```
-readLargeFile( src [, format [, sheetNumber [, headerRow [, includeHeaderRow [, includeBlankRows [, includeHiddenColumns [, includeHiddenRows [, queryColumnNames  [, queryColumnTypes, [ `makeColumnNamesSafe [, password [, csvDelimiter [, streamingReaderOptions ] ] ] ] ] ] ] ] ] ] ] ] ] )
+readLargeFile( src [, format [, sheetNumber [, headerRow [, includeHeaderRow [, includeBlankRows [, includeHiddenColumns [, includeHiddenRows [, queryColumnNames  [, queryColumnTypes, [ `makeColumnNamesSafe [, password [, csvDelimiter [, streamingReaderOptions, [ returnVisibleValues ] ] ] ] ] ] ] ] ] ] ] ] ] ] )
 ```
 
 ## Required arguments
@@ -32,6 +32,7 @@ readLargeFile( src [, format [, sheetNumber [, headerRow [, includeHeaderRow [, 
 - `password` _string_: if supplied the file will be treated as encrypted and the password used to try and open it.
 - `csvDelimiter` _string default=","_: delimiter to use if reading the file into a CSV string.
 - `streamingReaderOptions` _struct_: the keys `bufferSize` (number of bytes to use) and `rowCacheSize` (number of rows to process at a time) can be used to tune how the streaming reader wrapper processes the file. The defaults are **1024** bytes and **10** rows.
+- `returnVisibleValues` _boolean default=false_: return values as they are visible/formatted in each cell rather than the "raw" values. This mostly affects numbers and dates, where you might for example wish to avoid scientific notation.
 
 [Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) No.
 
