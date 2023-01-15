@@ -17,7 +17,7 @@ Use of `lib-osgi.jar` in Lucee means that you do not need the `lib` or `javaLoad
 
 ## Adobe ColdFusion
 
-OSGi loading is not yet supported with Adobe ColdFusion, so if you are using that engine the jars are loaded using [JavaLoader](https://github.com/markmandel/JavaLoader) to ensure the correct versions are used.
+If you are using Adobe ColdFusion the jars are loaded using [JavaLoader](https://github.com/markmandel/JavaLoader) to ensure the correct versions are used.
 
 ### Avoiding JavaLoader by customising the contents of your Java Class Path
 
