@@ -9,7 +9,7 @@ setCellHyperLink( workbook, link, row, column[, cellValue[, type,[ format,[ tool
 - `column` _numeric_
 
 ## Optional arguments
-- `cellValue` _any_ value to set in the cell which will hyperlinked
+- `cellValue` _any_ value to set in the cell which will be hyperlinked
 - `type` _string default="URL"_: the type of hyperlink. Possible values: `URL`, `Email`, `File` (local file), `Document` (i.e. another part of the spreadsheet)
 - `format` _struct default=`{ color: "BLUE", underline: true }`_: See [formatting options](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/Formatting-options)
 - `tooltip` _string_: Text to appear when hovering over the hyperlink (NB: _XLSX only and may not be supported by all spreadsheet software_)
