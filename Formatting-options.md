@@ -1,6 +1,6 @@
 The methods `formatCell`, `formatCellRange`, `formatColumn`, `formatColumns`, `formatRow` and `formatRows` all take a `format` structure as an argument which can contain the keys and values below.
 
-(See also [createCellStyle()](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/createCellStyle) for more efficient format/style setting).
+Note that if you are applying the same format to multiple cells it is strongly recommended to first create the format as a `cellStyle` object using [createCellStyle()](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/createCellStyle) and then pass that as the `format` argument (or the `cellStyle` argument pre-version 3.8.0). See [createCellStyle()](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/createCellStyle) for more details.
 
 ***
 
