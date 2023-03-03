@@ -27,11 +27,11 @@ WriteDump( spreadsheet.getWorkbookCellStylesTotal( workbook ) );
 commonFormat = { font: "Georgia", fontsize: 9 }; 
 commonCellStyle = spreadsheet.createCellStyle( workbook, commonFormat );
 spreadsheet.addRows( workbook, [ "Frumpo", "McNugget" ] );
-spreadsheet.formatRow( workbook=workbook, row=1, cellStyle=commonCellStyle );
+spreadsheet.formatRow( workbook=workbook, format=commonCellStyle, row=1 );
 spreadsheet.createSheet( workbook );
 spreadsheet.setActiveSheetNumber( workbook, 2 );
 spreadsheet.addRows( workbook, [ "Emilia", "Tenterhook" ] );
-spreadsheet.formatRow( workbook=workbook, row=1, cellStyle=commonCellStyle );
+spreadsheet.formatRow( workbook=workbook, format=commonCellStyle, row=1 );
 // Now check the number of styles
 WriteDump( spreadsheet.getWorkbookCellStylesTotal( workbook ) ); // only 1 additional style is registered
 ```
