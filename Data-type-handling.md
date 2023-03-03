@@ -45,3 +45,12 @@ The `datatypes` argument is available to any method which allows data to be adde
 * `boolean`
 * `auto`
 
+## Hyperlinks
+
+From version 3.8.0 you can also use the following as `datatypes`:
+
+* url
+* email
+* file
+
+Values in the specified columns will be automatically converted to clickable hyperlinks.
