@@ -16,7 +16,7 @@ If you are applying the same format with more than one call of any of the format
 
 Use this method to convert your common format properties to a POI `CellStyle` object before passing it into the formatting methods.
 
-###Update: from version 3.8.1
+### Update: from version 3.8.1
 
 The library will now try to cache and re-use the `cellStyle` objects created from the format struct you pass in. For full control and best performance though, creating and passing your own `cellStyle` objects is still recommended.
 
