@@ -10,11 +10,15 @@ createCellStyle( workbook, format )
 
 ## Notes
 
-Each time you use [formatCell()](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/formatCell) or any of the formatting methods, POI "registers" a new `CellStyle` inside the spreadsheet workbook, even if the format is the same. There is a limit on the number of `CellStyles` that can be added: 4,000 styles for ".xls" spreadsheets, 64,000 for ".xlsx" workbooks.
+Each time you use [formatCell()](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/formatCell) or any of the formatting methods, POI "registers" a new `CellStyle` inside the spreadsheet workbook, even if the format is the same (although see update below). There is a limit on the number of `CellStyles` that can be added: 4,000 styles for ".xls" spreadsheets, 64,000 for ".xlsx" workbooks.
 
 If you are applying the same format with more than one call of any of the formatting functions within the same workbook, you should consider passing the format as a `CellStyle` object instead. This will mean only _one_ `CellStyle` is created within the workbook.
 
 Use this method to convert your common format properties to a POI `CellStyle` object before passing it into the formatting methods.
+
+###Update: from version 3.8.1
+
+The library will now try to cache and re-use the `cellStyle` objects created from the format struct you pass in. For full control and best performance though, creating and passing your own `cellStyle` objects is still recommended.
 
 ## Example
 
