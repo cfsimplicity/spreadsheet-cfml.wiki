@@ -13,7 +13,7 @@ newDataValidation()
 ## Examples
 ### Example 1: passing in allowed values
 ```
-wb = spreadsheet.newXls();
+wb = spreadsheet.new();
 spreadsheet.newDataValidation()
   .onCells( "A1:B1" )
   .withValues( [ "London", "Paris", "New York" ] )
@@ -21,7 +21,7 @@ spreadsheet.newDataValidation()
 ```
 ### Example 2: using values from other cells in the same sheet
 ```
-wb = spreadsheet.newXls();
+wb = spreadsheet.new();
 // the first column will contain the allowed values
 spreadsheet.addColumn( wb, [ "London", "Paris", "New York" ] );
 spreadsheet.newDataValidation()
@@ -31,7 +31,7 @@ spreadsheet.newDataValidation()
 ```
 ### Example 3: using values from other cells in a different sheet
 ```
-wb = spreadsheet.newXls();
+wb = spreadsheet.new();
 // create a sheet with the valid values in the first column
 spreadsheet.createSheet( wb, "cities" );
 spreadsheet.setActiveSheetNumber( wb, 2 );
@@ -46,7 +46,7 @@ spreadsheet.newDataValidation()
 ```
 ### Example 4: using a custom error message
 ```
-wb = spreadsheet.newXls();
+wb = spreadsheet.new();
 spreadsheet.newDataValidation()
   .onCells( "A1:B1" )
   .withValues( [ "London", "Paris", "New York" ] )
@@ -56,7 +56,7 @@ spreadsheet.newDataValidation()
 ```
 ### Example 5: omitting the drop-down UI
 ```
-wb = spreadsheet.newXls();
+wb = spreadsheet.new();
 spreadsheet.newDataValidation()
   .onCells( "A1:B1" )
   .withValues( [ "London", "Paris", "New York" ] )
