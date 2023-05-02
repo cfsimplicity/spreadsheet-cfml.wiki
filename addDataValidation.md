@@ -14,7 +14,7 @@ addDataValidation( workbook, dataValidation )
 ```
 dv = spreadsheet.newDataValidation()
   .onCells( "A1:B1" )
-  .withValues( [ "London", "New York", "Paris" );
+  .withValues( [ "London", "New York", "Paris" ] );
 wb = spreadsheet.newXls();
 spreadsheet.addDataValidation( wb, dv );
 ```
