@@ -55,6 +55,6 @@ Note that if you are applying the same format to multiple cells it a good idea t
 
 `textwrap` (boolean): whether the text should be wrapped
 
-`underline` (boolean OR string): Either true/false or one of the following: "none", "single, "double", "single accounting", "double accounting". The "accounting" types simply add a bit more space between the text and the underline in MS Excel.
+`underline` (boolean OR string): Either true/false or one of the following: "none", "single", "double", "single accounting", "double accounting". The "accounting" types simply add a bit more space between the text and the underline in MS Excel.
 
 `verticalalignment` (string): One of the [POI vertical alignment values](https://poi.apache.org/apidocs/org/apache/poi/ss/usermodel/VerticalAlignment.html)
