@@ -3,7 +3,7 @@ Returns a new dataValidation object to be applied to a workbook.
 newDataValidation()
 ```
 ## Notes
-- DataValidations allow you restrict the values which can be entered in specific cells, typically via a drop-down UI.
+- DataValidations allow you to restrict the values which can be entered in specific cells, typically via a drop-down UI.
 - The allowed values can be specified as an array, or can be pulled from existing cells in the same or a different sheet in the workbook.
 - The object allows you to customize the error box which pops up when invalid values are entered.
 - The drop-down UI is optional.
