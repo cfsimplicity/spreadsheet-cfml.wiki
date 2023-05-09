@@ -13,7 +13,7 @@ newConditionalFormatting()
 	* Possible `comparisonOperator`values are: `EQ`, `NEQ`, `GT`, `LT`, `GTE`, `LTE`, `BETWEEN` and `NOT BETWEEN`.
 	* with`BETWEEN` and `NOT BETWEEN`, you must specify the `valueOrFormula2` for the comparison.
 * `setFormat( required struct format )`: pass in a struct which specifies the format to be applied when the condition is met (see options below).
-* `onCells( required string cellRangeReference )`: specify which cells to apply the conditional formatting as a cell range reference, e.g. "A1" or "A1:B4". 
+* `onCells( required string cellRangeReference )`: specify which cells to apply the conditional formatting to as a cell range reference, e.g. "A1" or "A1:B4". 
 * `onSheetName( required string sheetName )`: By default the currently active sheet will be used, but you can specify a different sheet by passing the name.
 * `onSheetNumber( required numeric sheetNumber)`: By default the currently active sheet will be used, but you can specify a different sheet by passing the number.
 * `addToWorkbook( required workbook )`: applies the conditionalFormatting object to the specified workbook.
