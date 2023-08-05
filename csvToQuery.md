@@ -17,7 +17,7 @@ csvToQuery( csv, filepath[, firstRowIsHeader[, trim[, delimiter[, queryColumnNam
 [Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) No.
 
 ## Specifying query column types
-When you specify `query` as the format, by default _no column types_ are used because spreadsheets have no such concept (only _cells_ have types). If you wish to specify column types for the query you can use the optional `queryColumnTypes` argument in one of four ways:
+If you wish to specify column types for the query you can use the optional `queryColumnTypes` argument in one of four ways:
 
 1. Pass the _list_ of types you want in exactly the same way as you would with the CFML function [QueryNew()](https://cfdocs.org/querynew)
 2. Pass a _single_ type to apply to all columns. Normally you would specify `VARCHAR`.
