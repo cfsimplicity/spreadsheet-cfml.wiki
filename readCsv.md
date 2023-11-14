@@ -16,7 +16,9 @@ result = readCsv( filepath )
 ### Return value
 A struct with 2 keys:
 1. `columns`: array of header/column names (empty if none specified)
-2. `data`: array of row value arrays
+2. `data`: array of row value arrays\*
+
+(\* Note that, for performance reasons, each row value array is a native Java array rather than a CFML array.)
 
 ## Specifying predefined formats
 [Predefined Formats](https://commons.apache.org/proper/commons-csv/apidocs/org/apache/commons/csv/CSVFormat.html) are preset Commons CSV configuration combinations optimized for for different contexts, such as tab-delimited data. 
