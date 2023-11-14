@@ -19,7 +19,7 @@ A struct with 2 keys:
 2. `data`: array of row value arrays
 
 ## Specifying predefined formats
-[Predefined Formats](https://commons.apache.org/proper/commons-csv/apidocs/org/apache/commons/csv/CSVFormat.html#DEFAULT) are preset Commons CSV configuration combinations optimized for for different contexts, such as tab-delimited data. 
+[Predefined Formats](https://commons.apache.org/proper/commons-csv/apidocs/org/apache/commons/csv/CSVFormat.html) are preset Commons CSV configuration combinations optimized for for different contexts, such as tab-delimited data. 
 ```
 filepath = "c:/temp/myTabDelimited.csv";
 myArray = readCsv( filepath )
@@ -27,7 +27,7 @@ myArray = readCsv( filepath )
   .withPredefinedFormat( "TDF" )
   .execute();
 ```
-If not specified the DEFAULT predefined format will be used.
+If not specified the [DEFAULT predefined format](https://commons.apache.org/proper/commons-csv/apidocs/org/apache/commons/csv/CSVFormat.html#DEFAULT) will be used.
 ## Other configuration options
 ### withAllowMissingColumnNames( required boolean )
 Whether to allow missing column names in the header line. [Commons CSV documentation](https://commons.apache.org/proper/commons-csv/apidocs/org/apache/commons/csv/CSVFormat.Builder.html#setAllowMissingColumnNames-boolean-)
@@ -65,8 +65,25 @@ Sets whether to add a trailing delimiter. [Commons CSV documentation](https://co
 ### withTrim( required boolean )
 Sets whether to trim leading and trailing blanks. [Commons CSV documentation](https://commons.apache.org/proper/commons-csv/apidocs/org/apache/commons/csv/CSVFormat.Builder.html#setTrim-boolean-)
 
-## Filtering out rows
-[Details to come]
+## Filtering rows
+If you would like to exclude or only include certain rows in your CSV file from being processed you can supply a User Defined Function (UDF) which accepts the array of row values and returns true _if it should be included_. For example to skip any row that contains columns with the word "tobacco" in them:
+```
+var filter = function( rowValues ){
+  return !ArrayFindNoCase( rowValues, "tobacco" );
+};
+var actual = s.readCsv( tempCsvPath )
+  .intoAnArray()
+  .withRowFilter( filter )
+  .execute();
+```
+**Important**: Your function should avoid using "member functions" on the passed array of row values since it is a native Java array rather than a CFML array. For example instead of:
+```
+return !rowValues.FindNoCase( "tobacco" );
+```
+use
+```
+return !ArrayFindNoCase( rowValues, "tobacco" );
+```
 
 ## Passing a UDF/Closure to process rows
 [Details to come]
