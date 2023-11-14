@@ -1,6 +1,6 @@
 Reads a csv file and processes and/or returns the data.
 
-Performance-optimized for large files and offering a wide range of options available via the  [Apache Commons CSV library](https://commons.apache.org/proper/commons-csv/).
+Performance-optimized for large files and offering a range of options available via the  [Apache Commons CSV library](https://commons.apache.org/proper/commons-csv/).
 
 By default the method returns an object to which further optional calls can be chained before finally calling `execute()` to process the file and (if required) return the data.
 ```
