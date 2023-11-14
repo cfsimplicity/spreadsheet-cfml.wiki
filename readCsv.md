@@ -9,7 +9,7 @@ readCsv( filepath )[...optional configuration calls].execute();
 ## Reading a csv file into an array
 ```
 filepath = "c:/temp/my.csv";
-myArray = readCsv( filepath )
+result = readCsv( filepath )
   .intoAnArray()
   .execute();
 ```
