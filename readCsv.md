@@ -78,7 +78,7 @@ var actual = s.readCsv( tempCsvPath )
   .withRowFilter( filter )
   .execute();
 ```
-**Important**: Your function should avoid using "member functions" on the passed array of row values since it is a native Java array rather than a CFML array. For example instead of:
+**Important**: Because row values are native Java rather than a CFML arrays, your UDF should avoid using "member functions". For example instead of:
 ```
 return !rowValues.FindNoCase( "tobacco" );
 ```
