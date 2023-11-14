@@ -15,7 +15,7 @@ result = readCsv( filepath )
 ```
 ### Return value
 A struct with 2 keys:
-1. `columns`: array of column names (empty if none specified)
+1. `columns`: array of header/column names (empty if none specified)
 2. `data`: array of row value arrays
 
 ## Specifying predefined formats
