@@ -6,10 +6,12 @@ By default the method returns an object to which further optional calls can be c
 ```
 readCsv( filepath )[...optional configuration calls].execute();
 ```
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) No.
+
 ## Reading a csv file into an array
 ```
 filepath = "c:/temp/my.csv";
-result = readCsv( filepath )
+result = spreadsheet.readCsv( filepath )
   .intoAnArray()
   .execute();
 ```
@@ -25,7 +27,7 @@ A struct with 2 keys:
 [Predefined Formats](https://commons.apache.org/proper/commons-csv/apidocs/org/apache/commons/csv/CSVFormat.html) are preset Commons CSV configuration combinations optimized for for different contexts, such as tab-delimited data. 
 ```
 filepath = "c:/temp/myTabDelimited.csv";
-myArray = readCsv( filepath )
+myArray = spreadsheet.readCsv( filepath )
   .intoAnArray()
   .withPredefinedFormat( "TDF" )
   .execute();
@@ -40,7 +42,7 @@ Whether to flush on close. Default: `true`. [Commons CSV documentation](https://
 Sets the comment start marker to the specified character. [Commons CSV documentation](https://commons.apache.org/proper/commons-csv/apidocs/org/apache/commons/csv/CSVFormat.Builder.html#setCommentMarker-char-)
 ### withDelimiter( required string delimiter )
 Sets the delimiter character. [Commons CSV documentation](https://commons.apache.org/proper/commons-csv/apidocs/org/apache/commons/csv/CSVFormat.Builder.html#setDelimiter-char-)
-To set tab as the delimiter you can use any of the following values as parameters: `"#Chr( 9 )#", "\t", "tab", "TAB"`
+To set tab as the delimiter you can use any of the following values as parameters: `"#Chr( 9 )#"`, `"\t"`, `"tab"`, `"TAB"`
 ### withDuplicateHeaderMode( required string value )
 Sets the duplicate header names behavior. Possible values: "ALLOW_ALL", "ALLOW_EMPTY", "DISALLOW". [Commons CSV documentation](https://commons.apache.org/proper/commons-csv/apidocs/org/apache/commons/csv/DuplicateHeaderMode.html)
 ### withEscapeCharacter( required string character )
@@ -71,15 +73,15 @@ Sets whether to trim leading and trailing blanks. Default: `true`. [Commons CSV 
 ## Filtering rows
 If you would like to exclude or only include certain rows in your CSV file from being processed you can use `withRowFilter()` to supply a User Defined Function (UDF) which accepts the array of row values and returns true _if it should be included_. For example to skip any row that contains columns with the word "tobacco" in them:
 ```
-var filter = function( row ){
+filter = function( row ){
   return !ArrayFindNoCase( row, "tobacco" );
 };
-var actual = s.readCsv( tempCsvPath )
+result = spreadsheet.readCsv( filepath )
   .intoAnArray()
   .withRowFilter( filter )
   .execute();
 ```
-**Important**: Because row values are native Java rather than a CFML arrays, your UDF should avoid using "member functions". For example instead of:
+**Important**: As described above, rows are native Java rather than a CFML arrays so your UDF should avoid using "member functions". For example instead of:
 ```
 return !row.FindNoCase( "tobacco" );
 ```
@@ -87,6 +89,25 @@ use
 ```
 return !ArrayFindNoCase( row, "tobacco" );
 ```
-
 ## Passing a UDF/Closure to process rows
-[Details to come]
+Rather than return the CSV data into an array for subsequent processing, you may wish to process each row directly as it is read from the file. This is especially suited to very large files as it avoids the need to load the data into memory.
+
+You can do this by using `withRowProcessor()` to pass in a UDF which will be executed on each row and accepts the current row values and row number.
+```
+processor = function( row, rowNumber ){
+  //insert into DB or whatever
+}
+spreadsheet.readCsv( filepath )
+  .withRowProcessor( processor )
+  .execute();
+```
+You can perform row processing _and_ return the processed data if you wish.
+```
+processor = function( row, rowNumber ){
+  //insert into DB or whatever
+}
+result = spreadsheet.readCsv( filepath )
+  .intoAnArray()
+  .withRowProcessor( processor )
+  .execute();
+```
