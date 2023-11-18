@@ -2,6 +2,8 @@ Returns a CFML query object from CSV data (either a string or a file containing 
 ```
 csvToQuery( csv, filepath[, firstRowIsHeader[, trim[, delimiter[, queryColumnNames[, queryColumnTypes[, makeColumnNamesSafe ] ] ] ] ] ] )
 ```
+NOTE: If you are reading from a large CSV file you should consider using [readCsv()](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/readCsv) which is much less memory/CPU intensive.
+
 ## Required arguments
 - `csv` _string_: the data in CSV format **OR**
 - `filepath` _string_: full file system path of a file containing CSV data
