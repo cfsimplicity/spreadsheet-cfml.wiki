@@ -6,7 +6,9 @@ However if your CFML engine already uses older versions of any of these librarie
 
 To ensure this doesn't happen Lucee (from version 2.14.0 of the library) loads the jars using [OSGi](https://en.wikipedia.org/wiki/OSGi) from a specially provided "bundle" (`lib-osgi.jar`) which is included in the root.
 
-The OSGi bundle is automatically installed to Lucee the first time it runs and will appear in your server administrator's "Info -Bundle (jar)" list as **Lucee Spreadsheet Library Jars (luceeSpreadsheet)**
+The OSGi bundle is automatically installed to Lucee the first time it runs and will appear in your server administrator's "Info -Bundle (jar)" list as:
+
+_Spreadsheet CFML (spreadsheet-cfml)_
 
 The bundle can be uninstalled by calling the following method on the library:
 ```
