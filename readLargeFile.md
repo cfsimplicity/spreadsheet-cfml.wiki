@@ -27,7 +27,7 @@ readLargeFile( src [, format [, sheetNumber [, headerRow [, includeHeaderRow [, 
 - `includeHiddenColumns` _boolean default=true_: if set to false, columns formatted as "hidden" will not be included when reading into a query
 - `includeHiddenRows` _boolean default=true_: if set to false, rows formatted as "hidden" will not be included when reading into a query
 - `queryColumnNames` _string OR array_: a comma-delimited list or an array of the names to use for the query columns in the order the columns appear in the spreadsheet. Note that specifying `queryColumnNames` overrides the use of a `headerRow` for column names.
-- `queryColumnTypes` _string_ or _struct_: when reading a spreadsheet into a query, this allows you to specify the column types (see below for details).
+- `queryColumnTypes` _string_ or _struct_: when reading a spreadsheet into a query, this allows you to specify the column types.
 - `makeColumnNamesSafe ` _boolean default=false_: ensure that the CSV column names are safe for use in the resulting query (duplicate free and valid CFML variable names).
 - `password` _string_: if supplied the file will be treated as encrypted and the password used to try and open it.
 - `csvDelimiter` _string default=","_: delimiter to use if reading the file into a CSV string.
