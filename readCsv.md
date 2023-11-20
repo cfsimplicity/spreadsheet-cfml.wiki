@@ -16,10 +16,19 @@ result = spreadsheet.readCsv( filepath )
   .execute();
 ```
 ### Return value
-A struct with 2 keys:
+An ordered struct with 2 keys:
 1. `columns`: array of header/column names (empty if none specified)
 2. `data`: array of row value (native java) arrays
 
+The format of the struct makes it simple to convert the result to a query should you wish:
+```
+filepath = "c:/temp/my.csv";
+result = spreadsheet.readCsv( filepath )
+  .intoAnArray()
+  .withFirstRowIsHeader()
+  .execute();
+resultAsQuery = DeserializeJson( SerializeJson( result ), false );
+```
 ### Row values are JAVA arrays
 **Important**: For performance reasons, each row is returned as a _native Java array_ rather than a CFML array. This means that you may not be able to use "member functions" such as `row.Find( "string" )` or other CFML operations on them, depending on your engine. Generally speaking using standard CFML array functions should be ok, e.g. `ArrayFind( row, "string" )`.
 
