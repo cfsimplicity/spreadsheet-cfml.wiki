@@ -6,7 +6,7 @@ _Please note: the docs assume you are using the [latest release](https://github.
 
 Use the navigation links for documentation of public methods.
 
-## Other guides available:
+## Other guides available
 
 * [Formatting options](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/Formatting-options)
 * [Chaining method calls](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining)
