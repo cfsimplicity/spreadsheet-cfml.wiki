@@ -1,4 +1,4 @@
-# Spreadsheet-CFML Documentation
+# Spreadsheet CFML Documentation
 
 See the main ReadMe for [installation and basic usage](https://github.com/cfsimplicity/spreadsheet-cfml) instructions.
 
