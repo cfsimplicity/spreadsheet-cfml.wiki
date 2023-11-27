@@ -1,4 +1,6 @@
-**Deprecated**: from version 3.12.0 use [writeCsv()](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/writeCsv) which has many more options.Convert a query to a CSV string.
+**Deprecated**: from version 3.12.0 use [writeCsv()](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/writeCsv) which has many more options
+
+Convert a query to a CSV string.
 
 ```
 queryToCsv( query[, includeHeaderRow[, delimiter[, threads ] ] ] )
