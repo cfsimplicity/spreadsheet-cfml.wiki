@@ -9,6 +9,7 @@ newDataValidation()
 - The drop-down UI is optional.
 - DataValidations are created using a "builder" syntax (see examples below).
 - You can apply the validation object either by passing in the workbook to the `addToWorkbook()` builder method, or by returning the new DataValidation object and passing it to the library's [addDataValidation()](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/addDataValidation) method.
+- **New in version 4.0**: _Date_ and _integer range_ validations - specify minimum and maximum dates or integers (see examples 6 and 7 below).
 
 ## Examples
 ### Example 1: passing in allowed values
@@ -61,5 +62,27 @@ spreadsheet.newDataValidation()
   .onCells( "A1:B1" )
   .withValues( [ "London", "Paris", "New York" ] )
   .withNoDropdownArrow()
+  .addToWorkbook( wb );
+```
+### Example 6: limit input to a date range
+```
+wb = spreadsheet.new();
+spreadsheet.newDataValidation()
+  .onCells( "A1:B1" )
+  .withMinDate( CreateDate( 2020, 1, 1 ) )
+  .withMaxDate( CreateDate( 2020, 12, 31 ) )
+  .withErrorTitle( "Invalid date" )
+  .withErrorMessage( "Please enter a date in 2020" )
+  .addToWorkbook( wb );
+```
+### Example 7: limit input to an integer range
+```
+wb = spreadsheet.new();
+spreadsheet.newDataValidation()
+  .onCells( "A1:B1" )
+  .withMinInteger( 1 )
+  .withMaxInteger( 100 )
+  .withErrorTitle( "Invalid number" )
+  .withErrorMessage( "Please enter a whole number between 1 and 100" )
   .addToWorkbook( wb );
 ```
