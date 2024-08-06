@@ -9,7 +9,7 @@ setCellValue( workbook, value, row, column[, type ] )
 - `column` _numeric_
 
 ## Optional arguments
-- `type` _string_: force the value to be set as one of the following data types:
+- `datatype` _string_: force the value to be set as one of the following data types:
   - "blank"
   - "boolean"
   - "date"
