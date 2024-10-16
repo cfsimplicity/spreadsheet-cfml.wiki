@@ -8,7 +8,7 @@ readCsv( filepath )[...optional configuration calls].execute();
 ```
 [Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) No.
 
-## Reading a csv file into an array
+## Reading a csv file
 ```
 filepath = "c:/temp/my.csv";
 result = spreadsheet.readCsv( filepath )
@@ -36,7 +36,7 @@ resultAsQuery = DeserializeJson( SerializeJson( result ), false );
 [Predefined Formats](https://commons.apache.org/proper/commons-csv/apidocs/org/apache/commons/csv/CSVFormat.html) are preset Commons CSV configuration combinations optimized for for different contexts, such as tab-delimited data. 
 ```
 filepath = "c:/temp/myTabDelimited.csv";
-myArray = spreadsheet.readCsv( filepath )
+result = spreadsheet.readCsv( filepath )
   .intoAnArray()
   .withPredefinedFormat( "TDF" )
   .execute();
