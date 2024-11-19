@@ -13,7 +13,7 @@ read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetNumbe
 ```
 
 ## Required arguments
-- `src` _string_: full path to the file to read
+- `src` _string_: absolute path to the file to read
 
 ## Optional arguments
 - `format` _string_: "query", "html" or "csv". If omitted, returns a spreadsheet object.
