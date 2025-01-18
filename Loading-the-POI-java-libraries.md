@@ -54,3 +54,6 @@ or use the following method on an existing instance:
 ```
 spreadsheet.setLoadJavaClassesUsing( "dynamicPath" );
 ```
+### Notes
+1) this won't currently work with Adobe ColdFusion
+2) this is the default loading method for Boxlang (experimental support only)
