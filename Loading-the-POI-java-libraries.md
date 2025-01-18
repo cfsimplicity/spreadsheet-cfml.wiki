@@ -41,7 +41,7 @@ If JavaLoader is required for your environment and you already have a copy avail
 spreadsheet = New spreadsheetLibrary.spreadsheet( javaLoaderDotPath="myLibrary.javaloader.JavaLoader" );
 ```
 
-## Direct dynamic loading
+## Direct dynamic path loading
 
 _version 4.3.0+_
 
@@ -55,5 +55,5 @@ or use the following method on an existing instance:
 spreadsheet.setLoadJavaClassesUsing( "dynamicPath" );
 ```
 ### Notes
-1) this won't currently work with Adobe ColdFusion
-2) this is the default loading method for Boxlang (experimental support only)
+1) Dynamic path loading won't currently work with Adobe ColdFusion
+2) This is the default loading method for Boxlang (experimental support only)
