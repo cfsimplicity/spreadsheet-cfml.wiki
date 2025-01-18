@@ -40,3 +40,17 @@ If JavaLoader is required for your environment and you already have a copy avail
 ```
 spreadsheet = New spreadsheetLibrary.spreadsheet( javaLoaderDotPath="myLibrary.javaloader.JavaLoader" );
 ```
+
+## Direct dynamic loading
+
+_version 4.3.0+_
+
+Usually the default loading methods described above will work best. However if you want more control and are sure you won't run into "class clashes" you can bypass both Javaloader and OSGi and load the library jars directly from the `/lib` folder. Simply add the following init() argument to when instantiating the library:
+
+```
+spreadsheet = New spreadsheetLibrary.spreadsheet( loadJavaClassesUsing="dynamicPath" );
+```
+or use the following method on an existing instance:
+```
+spreadsheet.setLoadJavaClassesUsing( "dynamicPath" );
+```
