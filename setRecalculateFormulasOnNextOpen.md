@@ -10,6 +10,14 @@ setRecalculateFormulasOnNextOpen( workbook[, value ] )
 
 [Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
 
+## Example
+```
+spreadsheet = New spreadsheet();
+workbook = spreadsheet.new();
+spreadsheet.setCellValue( workbook , "72", 3, 4 ); /* set value of cell */
+spreadsheet.setRecalculateFormulasOnNextOpen( workbook , true );
+```
+
 ## Notes
 Spreadsheets generally cache the results of formulas for performance reasons. If you use the library to modify cell values referenced by formulas, the results may therefore not change.
 
