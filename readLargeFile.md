@@ -3,6 +3,8 @@ Uses memory-efficient streaming to read a large XLSX spreadsheet file into one o
 * a CFML query object;
 * a HTML string;
 * a CSV string.
+
+_To process a large XLSX file without reading it into a variable, see [processLargeFile()](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/processLargeFile)_
 ```
 readLargeFile( src [, format [, sheetName [, headerRow [, includeHeaderRow [, includeBlankRows [, includeHiddenColumns [, includeHiddenRows [, queryColumnNames  [, queryColumnTypes, [ `makeColumnNamesSafe [, password [, csvDelimiter [, streamingReaderOptions, [ returnVisibleValues ] ] ] ] ] ] ] ] ] ] ] ] ] ] )
 ```
