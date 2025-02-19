@@ -8,6 +8,8 @@ processLargeFile( filepath ).withRowProcessor( function )[...optional configurat
 ```
 [Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) No.
 
+_To read a large XLSX file into a query or CSV, see [readLargeFile()](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/readLargeFile)_
+
 ## Passing in a row processing function
 To specify how each row should be processed, write a function which accepts as its arguments: 1) the current row values as an array 2) the current row number.
 ```
