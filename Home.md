@@ -15,7 +15,7 @@ Use the navigation links for documentation of public methods.
 
 ## External blog posts
 * [Generating large spreadsheets more efficiently using SXSSF](https://blog.simplicityweb.co.uk/120/generating-large-spreadsheets-more-efficiently-using-sxssf)
-* [Reading large spreadsheets with Lucee](https://blog.simplicityweb.co.uk/130/reading-large-spreadsheets-with-lucee)
+* [Reading large spreadsheets with CFML](https://blog.simplicityweb.co.uk/130/reading-large-spreadsheets-with-cfml)
 * [Processing large spreadsheet files efficiently in CFML](https://blog.simplicityweb.co.uk/140/processing-large-spreadsheet-files-efficiently-in-cfml)
 * [Reading large CSV files with CFML](https://blog.simplicityweb.co.uk/138/reading-large-csv-files-with-cfml)
 * [Writing CSV with CFML](https://blog.simplicityweb.co.uk/139/writing-csv-with-cfml)
