@@ -1,0 +1,25 @@
+Hides the specified sheet from the UI.
+```
+hideSheet( workbook[, sheetName[, sheetNumber] ] )
+```
+## Required arguments
+- `workbook` _spreadsheet object_
+- `sheetName` _string_: the name of the sheet to hide
+OR
+- `sheetNumber` _numeric_: the number (1 based, not zero-based) of the sheet to hide
+
+[Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
+
+## Note
+* Your spreadsheet must have at least one visible sheet. In other words, this function will not work on the last visible sheet.
+
+## Example
+```
+spreadsheet = New spreadsheet.spreadsheet()
+data = [ [ "a", "b" ], [ "c", "d" ] ]
+workbook = spreadsheet.newXlsx( "SheetToHide" )
+spreadsheet.addRows( workbook, data )
+  .createSheet( workbook, "SheetToShow" )
+  .hideSheet( workbook, "SheetToHide" )
+  .write( workbook, path, true )
+```
