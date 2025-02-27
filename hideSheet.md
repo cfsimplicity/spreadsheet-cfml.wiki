@@ -17,6 +17,7 @@ OR
 ```
 spreadsheet = New spreadsheet.spreadsheet()
 data = [ [ "a", "b" ], [ "c", "d" ] ]
+path = ExpandPath( "test.xlsx" )
 workbook = spreadsheet.newXlsx( "SheetToHide" )
 spreadsheet.addRows( workbook, data )
   .createSheet( workbook, "SheetToShow" )
