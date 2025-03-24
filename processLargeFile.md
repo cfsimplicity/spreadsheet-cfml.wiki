@@ -13,7 +13,7 @@ _To read a large XLSX file into a query or CSV, see [readLargeFile()](https://gi
 ## Passing in a row processing function
 To specify how each row should be processed, write a function which accepts as its arguments: 1) the current row values as an array 2) the current row number.
 ```
-processor = function( row, rowNumber ){
+processor = function( array row, numeric rowNumber ){
   //insert row into a DB, or add to an array, or filter based on the row's values or its row number etc.
 }
 spreadsheet.processLargeFile( filepath )
