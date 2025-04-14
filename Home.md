@@ -9,6 +9,7 @@ Use the navigation links for documentation of public methods.
 ## Other guides available
 
 * [ColdFusion spreadsheet functionality support](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/ColdFusion-spreadsheet-functionality-support)
+* [Functions not available in ColdFusion](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Functions-not-available-in-ColdFusion)
 * [Formatting options](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/Formatting-options)
 * [Chaining method calls](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining)
 * [Data type handling](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/Data-type-handling)
