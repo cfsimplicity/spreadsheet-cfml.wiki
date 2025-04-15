@@ -18,5 +18,5 @@ rowData = [ "column1", "column2", "column3", "column4" ];
 spreadsheet
   .addRows( workbook, [ rowData, rowData, rowData, rowData ] );//add a 4x4 dataset
   .groupColumns( workbook, 2, 3 );// group columns 2-3
-  .collapseColumnGroup( workbook, 2 ); //the column group will now be collapsed: hidden but expandable in the UI
+  .collapseColumnGroup( workbook, 2 ); //the columns 2 and 3 will now be collapsed: hidden but expandable in the UI
 ```
