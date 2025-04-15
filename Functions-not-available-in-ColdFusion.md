@@ -25,6 +25,7 @@
 * [processLargeFile](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/processLargeFile)
 * [queryToCsv](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/queryToCsv)
 * [readLargeFile](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/readLargeFile)
+* [recalculateAllFormulas](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/recalculateAllFormulas)
 * [removeSheetNumber](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/removeSheetNumber)
 * [setDateFormats](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/setDateFormats)
 * [setDefaultWorkbookFormat](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/setDefaultWorkbookFormat)
