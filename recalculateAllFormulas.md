@@ -7,6 +7,10 @@ recalculateAllFormulas( workbook )
 
 [Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
 
+## Related
+
+[setRecalculateFormulasOnNextOpen](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/setRecalculateFormulasOnNextOpen), [getRecalculateFormulasOnNextOpen](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/getRecalculateFormulasOnNextOpen)
+
 ## Example
 ```
 spreadsheet = New spreadsheet();
