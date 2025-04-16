@@ -7,6 +7,7 @@ setRecalculateFormulasOnNextOpen( workbook[, value ] )
 
 ## Optional arguments
 - `value` _boolean default=true_
+- `sheetName` _string_: if specified, only formulas in that sheet will be flagged for recalculation
 
 [Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
 
