@@ -24,6 +24,7 @@ sheetInfo( workbook[, sheetNumber ] )
 * name (string)
 * numberOfMergedRegions (integer)
 * position (integer) _from version 4.1.0_
+* printOrientation _from version 4.7.0_
 * printsFitToPage (boolean)
 * printsGridlines (boolean)
 * printsHorizontallyCentered (boolean)
