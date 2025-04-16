@@ -6,11 +6,11 @@ Uses memory-efficient streaming to read a large XLSX spreadsheet file into one o
 
 _To process a large XLSX file without reading it into a variable, see [processLargeFile()](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/processLargeFile)_
 ```
-readLargeFile( src [, format [, sheetName [, headerRow [, includeHeaderRow [, includeBlankRows [, includeHiddenColumns [, includeHiddenRows [, queryColumnNames  [, queryColumnTypes, [ `makeColumnNamesSafe [, password [, csvDelimiter [, streamingReaderOptions, [ returnVisibleValues ] ] ] ] ] ] ] ] ] ] ] ] ] ] )
+readLargeFile( src [, format [, sheetName [, headerRow [, includeHeaderRow [, includeBlankRows [, includeHiddenColumns [, includeHiddenRows [, queryColumnNames  [, queryColumnTypes, [ `makeColumnNamesSafe [, password [, csvDelimiter [, streamingOptions, [ returnVisibleValues ] ] ] ] ] ] ] ] ] ] ] ] ] ] )
 ```
 or
 ```
-readLargeFile( src [, format [, sheetNumber [, headerRow [, includeHeaderRow [, includeBlankRows [, includeHiddenColumns [, includeHiddenRows [, queryColumnNames  [, queryColumnTypes, [ `makeColumnNamesSafe [, password [, csvDelimiter [, streamingReaderOptions, [ returnVisibleValues ] ] ] ] ] ] ] ] ] ] ] ] ] ] )
+readLargeFile( src [, format [, sheetNumber [, headerRow [, includeHeaderRow [, includeBlankRows [, includeHiddenColumns [, includeHiddenRows [, queryColumnNames  [, queryColumnTypes, [ `makeColumnNamesSafe [, password [, csvDelimiter [, streamingOptions, [ returnVisibleValues ] ] ] ] ] ] ] ] ] ] ] ] ] ] )
 ```
 
 ## Required arguments
@@ -33,7 +33,7 @@ readLargeFile( src [, format [, sheetNumber [, headerRow [, includeHeaderRow [, 
 - `makeColumnNamesSafe ` _boolean default=false_: ensure that the CSV column names are safe for use in the resulting query (duplicate free and valid CFML variable names).
 - `password` _string_: if supplied the file will be treated as encrypted and the password used to try and open it.
 - `csvDelimiter` _string default=","_: delimiter to use if reading the file into a CSV string.
-- `streamingReaderOptions` _struct_: the keys `bufferSize` (number of bytes to use) and `rowCacheSize` (number of rows to process at a time) can be used to tune how the streaming reader wrapper processes the file. The defaults are **1024** bytes and **10** rows.
+- `streamingOptions` _struct_: the keys `bufferSize` (number of bytes to use) and `rowCacheSize` (number of rows to process at a time) can be used to tune how the streaming reader wrapper processes the file. The defaults are **1024** bytes and **10** rows.
 - `returnVisibleValues` _boolean default=false_: return values as they are visible/formatted in each cell rather than the "raw" values. This mostly affects numbers and dates, where you might for example wish to avoid scientific notation.
 
 [Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) No.
@@ -60,5 +60,5 @@ myQuery = spreadsheet.readLargeFile( src=filepath );
 spreadsheet = New spreadsheet();
 filepath = ExpandPath( "large.xlsx" );
 streamingOptions = { bufferSize: 2048, rowCacheSize: 20 };
-myQuery = spreadsheet.readLargeFile( src=filepath, streamingReaderOptions=streamingOptions  );
+myQuery = spreadsheet.readLargeFile( src=filepath, streamingOptions=streamingOptions  );
 ```
