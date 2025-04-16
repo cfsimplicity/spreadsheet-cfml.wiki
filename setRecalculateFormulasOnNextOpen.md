@@ -11,6 +11,12 @@ setRecalculateFormulasOnNextOpen( workbook[, value ] )
 
 [Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
 
+## Note: Recalculating formulas can take time so deferring the operation aviods additional processing. However, if you need to recalculate formulas immediately, use [recalculateAllFormulas](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/recalculateAllFormulas).
+
+## Related
+
+[getRecalculateFormulasOnNextOpen](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/getRecalculateFormulasOnNextOpen), [recalculateAllFormulas](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/recalculateAllFormulas), [setReturnCachedFormulaValues](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/setReturnCachedFormulaValues)
+
 ## Example
 ```
 spreadsheet = New spreadsheet();
