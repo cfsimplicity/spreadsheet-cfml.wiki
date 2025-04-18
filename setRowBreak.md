@@ -9,6 +9,10 @@ setRowBreak( workbook, row )
 
 [Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
 
+## Related
+
+[removeColumnBreak](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/removeColumnBreak)
+
 ## Examples
 ```
 spreadsheet = New spreadsheet();
