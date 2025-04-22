@@ -86,6 +86,8 @@ Below is a list of ColdFusion spreadsheet functions with the corresponding libra
 * [SpreadsheetWrite](https://helpx.adobe.com/coldfusion/cfml-reference/coldfusion-functions/functions-s/spreadsheetwrite.html) -> [write](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/write)
 * [StreamingSpreadsheetCleanup](https://helpx.adobe.com/coldfusion/cfml-reference/coldfusion-functions/functions-s/streamingspreadsheetcleanup.html) (added 2025) -> [cleanUpStreamingXml](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/cleanUpStreamingXml)
 * [StreamingSpreadsheetNew](https://helpx.adobe.com/coldfusion/cfml-reference/coldfusion-functions/functions-s/streamingspreadsheetnew.html) (added 2025) -> [newStreamingXlsx](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/newStreamingXlsx)
+* [StreamingSpreadsheetRead](https://helpx.adobe.com/coldfusion/cfml-reference/coldfusion-functions/functions-s/streamingspreadsheetread.html) (added 2025) -> [readLargeFile](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/readLargeFile)
+* [StreamingSpreadsheetProcess](https://helpx.adobe.com/coldfusion/cfml-reference/coldfusion-functions/functions-s/streamingspreadsheetprocess.html) (added 2025) -> [processLargeFile](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/processLargeFile)
 
 ## Support for `<cfspreadsheet action="read">`
 
