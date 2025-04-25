@@ -32,7 +32,7 @@ resultAsQuery = DeserializeJson( SerializeJson( result ), false );
 ### Row values are JAVA arrays by default
 **Important**: For performance reasons, each row is returned or processed as a _native Java array_ rather than a CFML array. This means that you may not be able to use "member functions" such as `row.Find( "string" )` or other CFML operations on them, depending on your engine. Generally speaking using standard CFML array functions should be ok, e.g. `ArrayFind( row, "string" )`.
 
-If you prefer to to work with CFML arrays you can do so as follows:
+If you prefer to to work with CFML arrays you can override the default as follows:
 ```
 filepath = "c:/temp/my.csv";
 result = spreadsheet.readCsv( filepath )
