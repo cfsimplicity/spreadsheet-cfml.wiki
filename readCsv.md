@@ -18,7 +18,7 @@ result = spreadsheet.readCsv( filepath )
 ### Return value
 An ordered struct with 2 keys:
 1. `columns`: array of header/column names (empty if none specified)
-2. `data`: array of row value (native java) arrays
+2. `data`: array of row value arrays (native _java arrays_ by default - see below)
 
 The format of the struct makes it simple to convert the result to a query should you wish:
 ```
@@ -29,8 +29,18 @@ result = spreadsheet.readCsv( filepath )
   .execute();
 resultAsQuery = DeserializeJson( SerializeJson( result ), false );
 ```
-### Row values are JAVA arrays
-**Important**: For performance reasons, each row is returned as a _native Java array_ rather than a CFML array. This means that you may not be able to use "member functions" such as `row.Find( "string" )` or other CFML operations on them, depending on your engine. Generally speaking using standard CFML array functions should be ok, e.g. `ArrayFind( row, "string" )`.
+### Row values are JAVA arrays by default
+**Important**: For performance reasons, each row is returned or processed as a _native Java array_ rather than a CFML array. This means that you may not be able to use "member functions" such as `row.Find( "string" )` or other CFML operations on them, depending on your engine. Generally speaking using standard CFML array functions should be ok, e.g. `ArrayFind( row, "string" )`.
+
+If you prefer to to work with CFML arrays you can do so as follows:
+```
+filepath = "c:/temp/my.csv";
+result = spreadsheet.readCsv( filepath )
+  .intoAnArray()
+  .processRowsAsJavaArrays( false )
+  .execute();
+```
+Note that this may affect performance.
 
 ## Specifying predefined formats
 [Predefined Formats](https://commons.apache.org/proper/commons-csv/apidocs/org/apache/commons/csv/CSVFormat.html) are preset Commons CSV configuration combinations optimized for for different contexts, such as tab-delimited data. 
@@ -90,7 +100,7 @@ result = spreadsheet.readCsv( filepath )
   .withRowFilter( filter )
   .execute();
 ```
-**Important**: As described above, rows are native Java rather than a CFML arrays so your UDF should avoid using "member functions". For example instead of:
+**Important**: As described above, by default rows are native Java rather than a CFML arrays so your UDF should avoid using "member functions". For example instead of:
 ```
 return !row.FindNoCase( "tobacco" );
 ```
@@ -98,25 +108,39 @@ use
 ```
 return !ArrayFindNoCase( row, "tobacco" );
 ```
+### Accessing columns headers
+If your CSV has headers and you have specified this in your call, the array of headers/columns will be passed as a second argument to your UDF. For example:
+```
+filter = function( row, columns ){
+  // return a boolean
+};
+result = spreadsheet.readCsv( filepath )
+  .intoAnArray()
+  .withFirstRowIsHeader()
+  .withRowFilter( filter )
+  .execute();
+```
 ## Passing a UDF/Closure to process rows
 Rather than return the CSV data into an array for subsequent processing, you may wish to process each row directly as it is read from the file. This is especially suited to very large files as it avoids the need to load the data into memory.
 
-You can do this by using `withRowProcessor()` to pass in a UDF which will be executed on each row and accepts the current row values and row number.
+You can do this by using `withRowProcessor()` to pass in a UDF which will be executed on each row and accepts the current row values, the current row number and the array of headers/columns if they are defined.
 ```
-processor = function( row, rowNumber ){
+processor = function( row, rowNumber, columns ){
   //insert into DB or whatever
 }
 spreadsheet.readCsv( filepath )
   .withRowProcessor( processor )
+  .withFirstRowIsHeader()
   .execute();
 ```
 You can perform row processing _and_ return the processed data if you wish.
 ```
-processor = function( row, rowNumber ){
+processor = function( row, rowNumber, columns ){
   //insert into DB or whatever
 }
 result = spreadsheet.readCsv( filepath )
   .intoAnArray()
+  .withFirstRowIsHeader()
   .withRowProcessor( processor )
   .execute();
 ```
