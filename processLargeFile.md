@@ -11,10 +11,13 @@ processLargeFile( filepath ).withRowProcessor( function )[...optional configurat
 _To read a large XLSX file into a query or CSV, see [readLargeFile()](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/readLargeFile)_
 
 ## Passing in a row processing function
-To specify how each row should be processed, write a function which accepts as its arguments: 1) the current row values as an array 2) the current row number.
+To specify how each row should be processed, write a function which accepts as its arguments:
+1. the current row values as an array
+2. the current row number
+3. the array of columns/headers if present
 ```
-processor = function( array row, numeric rowNumber ){
-  //insert row into a DB, or add to an array, or filter based on the row's values or its row number etc.
+processor = function( array row, numeric rowNumber, array columns ){
+  //insert row into a DB, or add to an array, or filter based on the row's values or its row number, etc.
 }
 spreadsheet.processLargeFile( filepath )
   .withRowProcessor( processor )
