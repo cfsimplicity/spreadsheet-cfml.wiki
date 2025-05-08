@@ -8,6 +8,7 @@ Use the navigation links for documentation of public methods.
 
 ## Other guides available
 
+* [Global configuration options](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Global-configuration-options)
 * [ColdFusion spreadsheet functionality support](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/ColdFusion-spreadsheet-functionality-support)
 * [Functions not available in ColdFusion](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Functions-not-available-in-ColdFusion)
 * [Formatting options](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/Formatting-options)
