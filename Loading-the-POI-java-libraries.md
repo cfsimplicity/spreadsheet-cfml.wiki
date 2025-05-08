@@ -21,38 +21,44 @@ Use of `lib-osgi.jar` in Lucee means that you do not need the `lib` or `javaLoad
 
 If you are using Adobe ColdFusion the jars are loaded using [JavaLoader](https://github.com/markmandel/JavaLoader) to ensure the correct versions are used.
 
-### Avoiding JavaLoader by customising the contents of your Java Class Path
-
-If you are using ColdFusion and would prefer not to use JavaLoader (perhaps for security reasons) you have the option of doing this as long as you are happy to customise your engine's installation to avoid version clashes. You will need to:
-
-1. Remove the existing POI and other jars from your engine's core java class path.
-2. Ensure the jars in the `/lib` folder of the Spreadsheet Library are added to your engine's java class path.
-3. Pass the following parameter to the Spreadsheet Library's `init()` method:
-
-```
-spreadsheet = New spreadsheetLibrary.spreadsheet( requiresJavaLoader=false );
-```
-
 ### Using an existing copy of JavaLoader
 
-If JavaLoader is required for your environment and you already have a copy available on your server, you can configure the library to use that instead of the bundled version. Simply specify the dot path of the `JavaLoader.cfc` component as the `javaLoaderDotPath` init argument. For example:
+If you already have a copy available on your server, you can configure the library to use that instead of the bundled version. Simply specify the dot path of the `JavaLoader.cfc` component:
 
 ```
 spreadsheet = New spreadsheetLibrary.spreadsheet( javaLoaderDotPath="myLibrary.javaloader.JavaLoader" );
 ```
-
-## Direct dynamic path loading
-
-_version 4.3.0+_
-
-Usually the default loading methods described above will work best. However if you want more control and are sure you won't run into "class clashes" you can bypass both Javaloader and OSGi and load the library jars directly from the `/lib` folder. Simply add the following init() argument to when instantiating the library:
-
+or
 ```
-spreadsheet = New spreadsheetLibrary.spreadsheet( loadJavaClassesUsing="dynamicPath" );
+spreadsheet = New spreadsheetLibrary.spreadsheet().setJavaLoaderDotPath( "myLibrary.javaloader.JavaLoader" );
 ```
-or use the following method on an existing instance:
+
+## Loading using javaSettings
+
+Usually the default loading methods described above will work best. However if you want more control and are sure you won't run into "class clashes" you can bypass both Javaloader and OSGi and load the library jars directly from the `/lib` folder using [javaSettings](https://helpx.adobe.com/coldfusion/developing-applications/using-web-elements-and-external-objects/integrating-jee-and-java-elements-in-cfml-applications/enhanced-java-integration-in-coldfusion.html) in your `Application.cfc`, for example:
 ```
-spreadsheet.setLoadJavaClassesUsing( "dynamicPath" );
+this.javaSettings = {
+  loadPaths = [ ".\spreadsheetCFML\lib\" ]
+}
+```
+Then instantiate the library as follows:
+```
+spreadsheet = New spreadsheetCFML.Spreadsheet( loadJavaClassesUsing="javaSettings" );
+```
+or alternatively:
+```
+spreadsheet = New spreadsheetCFML.Spreadsheet().setLoadJavaClassesUsing( "javaSettings" );
+```
+
+## Dynamic path loading
+
+Lucee also supports specifying jar paths in `CreateObject()` without the need for `javaSettings`. To enable this use:
+```
+spreadsheet = New spreadsheetCFML.Spreadsheet( loadJavaClassesUsing="dynamicPath" );
+```
+or
+```
+spreadsheet = New spreadsheetCFML.Spreadsheet().setLoadJavaClassesUsing( "dynamicPath" );
 ```
 ### Notes
 1) Dynamic path loading won't currently work with Adobe ColdFusion
