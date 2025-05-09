@@ -1,4 +1,4 @@
-The following optinons allow you to override the default behaviour of a new or existing library instance.
+The following options allow you to override the default behaviour of a new or existing library instance.
 
 ## dateFormats
 
