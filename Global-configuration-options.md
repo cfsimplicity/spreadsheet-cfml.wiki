@@ -28,7 +28,7 @@ See [Loading the POI java libraries](https://github.com/cfsimplicity/spreadsheet
 
 Choose how you would like to load the supporting POI and other java libraries.
 
-See [Loading the POI java libraries](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Loading-the-POI-java-libraries)
+See [setLoadJavaClassesUsing](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/setLoadJavaClassesUsing)
 
 ## returnCachedFormulaValues
 
