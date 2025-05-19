@@ -2,7 +2,9 @@ Reads a spreadsheet file into one of the following:
 
 * a spreadsheet object;
 * a CFML query object;
-* a HTML string;
+* a CFML array (inside a struct which also has any columns/headers, see below);
+* a CFML array of structs;
+* an HTML string;
 * a CSV string.
 ```
 read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetName [, includeHeaderRow [, includeBlankRows [, fillMergedCellsWithVisibleValue [, includeHiddenColumns [, includeHiddenRows  [, includeRichTextFormatting [, password [, csvDelimiter [, queryColumnTypes, [ makeColumnNamesSafe, [ returnVisibleValues ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] )
@@ -16,7 +18,12 @@ read( src [, format [, columns [, columnNames [, headerRow [, rows [, sheetNumbe
 - `src` _string_: absolute path to the file to read
 
 ## Optional arguments
-- `format` _string_: "query", "html" or "csv". If omitted, returns a spreadsheet object.
+- `format` _string_: "query", "array", "arrayOfStructs", "html" or "csv". If omitted, returns a spreadsheet object.
+  - "query" returns a CFML query object.
+  - "array" (from 5.1.0) returns an _ordered struct_ with 2 keys: 
+    1. `columns`: array of header/column names (empty if none specified);
+    2. `data`: array of the row arrays.
+  - "arrayOfStructs" (from 5.1.0) returns an array of row structs. If columns/headers are specified they will be used as the keys, otherwise key names will be generated in the form `columnN`.
   - "html" returns the sheet data as a string containing a set of HTML table rows/columns, including the `<thead>`/`<tbody>` tags, but excluding the `<table>` start/end tags.
   - "csv" returns the sheet data as a CSV string with values delimited by commas and qualified by double-quotes. Rows are separated by new lines (CRLF).
 - `columns` _string_: specify the columns you want to read as a comma-delimited list of ranges. Each value can be either a single number, a range of numbers with a hyphen, e.g. "1,2-5", or an open-ended range, e.g. "2-" (meaning all starting from 2).
@@ -54,20 +61,44 @@ When you specify `query` as the format, by default _no column types_ are used be
 4. Pass a _struct_ which maps each column name to the desired type. Use the column name as the key and the type as the value (see example below). The names/values don't have to be in the same order as they appear in the sheet. Note that you _must_ also either specify the `headerRow` in which to find the column names, or supply the `columnNames` argument (see above). If a header/column is not found in the struct its type will default to `VARCHAR`.
 
 ## Related
-[readLargeFile](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/readLargeFile), [processLargeFile](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/processLargeFile)
+[readLargeFile](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/readLargeFile), [processLargeFile](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/processLargeFile), [readCSV](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/readCsv)
 
 ## Examples
-### Read a spreadsheet file into a query
-```
-spreadsheet = New spreadsheet();
-filepath = ExpandPath( "report.xls" );
-myQuery = spreadsheet.read( src=filepath, format="query" );
-```
 ### Read a spreadsheet file into a spreadsheet object
 ```
-spreadsheet = New spreadsheet();
+spreadsheet = New spreadsheetCFML.Spreadsheet();
 filepath = ExpandPath( "report.xls" );
 mySpreadSheetObject = spreadsheet.read( filepath );
+```
+### Read a spreadsheet file into an array and loop over the results
+```
+spreadsheet = New spreadsheetCFML.Spreadsheet();
+columns = [ "firstname", "lastname", "email" ];
+data = [ [ "Frumpo", "McNugget", "frumpo@mcnugget.com" ] ];
+filepath = ExpandPath( "customers.xlsx" );
+// create a spreadsheet file to read
+workbook = spreadsheet.newXlsx();
+spreadsheet.addRow( workbook, columns )
+  .addRows( workbook, data )
+  .write( workbook, filepath, true );
+// read the file
+result = spreadsheet.read( src=filepath, format="array", headerRow=1 );
+// pull out the emails
+emails = [];
+result.data.Each( function( rowData ){
+  var row = {};
+  result.columns.Each( function( column, index ){
+    row[ column ] = rowData[ index ];
+  })
+  emails.Append( row.email );
+});
+WriteDump( emails );
+```
+### Read a spreadsheet file into a query
+```
+spreadsheet = New spreadsheetCFML.Spreadsheet();
+filepath = ExpandPath( "report.xlsx" );
+myQuery = spreadsheet.read( src=filepath, format="query" );
 ```
 ### Read a spreadsheet file into a query and specify the column types as a struct
 ```
