@@ -28,16 +28,16 @@ You can override the defaults by
 ## Example 1: set formats on initialization
 ```
 USDateFormat = { DATE: "mm/dd/yyyy" }
-spreadsheet = New spreadsheet-cfml.Spreadsheet( dateFormats=USDateFormat )
+spreadsheet = New spreadsheetCFML.Spreadsheet( dateFormats=USDateFormat )
 ```
 ## Example 2: set the formats on an existing instance
 ```
 USDateFormat = { DATE: "mm/dd/yyyy" }
-spreadsheet = New spreadsheet-cfml.Spreadsheet()
+spreadsheet = New spreadsheetCFML.Spreadsheet()
 spreadsheet.setDateFormats( USDateFormat )
 ```
 ## Example 3: another option
 ```
 USDateFormat = { DATE: "mm/dd/yyyy" }
-spreadsheet = New spreadsheet-cfml.Spreadsheet().setDateFormats( USDateFormat )
+spreadsheet = New spreadsheetCFML.Spreadsheet().setDateFormats( USDateFormat )
 ```
