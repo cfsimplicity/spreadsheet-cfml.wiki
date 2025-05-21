@@ -26,7 +26,6 @@ addColumn( workbook, data [, startRow [, startColumn [, insert [, delimiter [, a
 
 ## Example
 ```
-spreadsheet = New spreadsheet-cfml.Spreadsheet()
 workbook = spreadsheet.new()
 spreadsheet.addColumn( workbook, "a,b" )
 // If your data contains commas, use a different delimiter
