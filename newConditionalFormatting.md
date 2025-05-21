@@ -40,41 +40,47 @@ Note: the options available for conditional formatting are more limited than [th
  - `foregroundFillColor` (string): See `fontColor` for possible values, although the options may be more limited.
  - `fillPattern` (string): One of the [POI fill patterns](https://poi.apache.org/apidocs/dev/org/apache/poi/ss/usermodel/PatternFormatting.html)
 
+## Related
+[addConditionalFormatting()](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/addConditionalFormatting)
+
 ## Examples
 ### Example 1: Apply a format to cells when the cell value meets a condition
 ```
-wb = spreadsheet.newXlsx();
+spreadsheet = New spreadsheet-cfml.Spreadsheet()
+wb = spreadsheet.newXlsx()
 spreadsheet.newConditionalFormatting()
   .onCells( "A1:A10" )
   .whenCellValueIs( "LT", 0 )
   .setFormat( { backgroundFillColor: "RED", bold: true } )
-  .addToWorkbook( wb );
+  .addToWorkbook( wb )
 // set A1 to 1, the format is unchanged
-spreadsheet.setCellValue( wb, 1, 1, 1 );
+spreadsheet.setCellValue( wb, 1, 1, 1 )
 // set A2 to -1, it goes red/bold
-spreadsheet.setCellValue( wb, -1, 2, 1 );
+spreadsheet.setCellValue( wb, -1, 2, 1 )
 ```
 ### Example 2: Apply a format to cells when a custom formula is true
 ```
-wb = spreadsheet.newXlsx();
+spreadsheet = New spreadsheet-cfml.Spreadsheet()
+wb = spreadsheet.newXlsx()
 spreadsheet.newConditionalFormatting()
   .onCells( "A1:B1" )
   .when( "$A1<0" )
   .setFormat( { backgroundFillColor: "RED", bold: true } )
-  .addToWorkbook( wb );
+  .addToWorkbook( wb )
 // set B1 as a label
-spreadsheet.setCellValue( wb, "Warning label", 1, 2 ); 
+spreadsheet.setCellValue( wb, "Warning label", 1, 2 );
 // set A1 to 1, the format is unchanged
-spreadsheet.setCellValue( wb, 1, 1, 1 );
+spreadsheet.setCellValue( wb, 1, 1, 1 )
 // set A1 to -1, both A1 and B1 go red/bold
-spreadsheet.setCellValue( wb, -1, 1, 1 );
+spreadsheet.setCellValue( wb, -1, 1, 1 )
 ```
 ### Example 3: Use with a chainable workbook
 ```
+spreadsheet = New spreadsheet-cfml.Spreadsheet()
 formatting = spreadsheet.newConditionalFormatting()
   .onCells( "A1:B1" )
   .when( "$A1<0" )
-  .setFormat( { backgroundFillColor: "RED", bold: true } );
-chainable = spreadsheet.newChainable( "xlsx" ).addConditionalFormatting( formatting );
+  .setFormat( { backgroundFillColor: "RED", bold: true } )
+chainable = spreadsheet.newChainable( "xlsx" ).addConditionalFormatting( formatting )
 );
 ```
