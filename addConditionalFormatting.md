@@ -15,7 +15,6 @@ addConditionalFormatting( workbook, conditionalFormatting )
 
 ## Examples
 ```
-spreadsheet = New spreadsheet-cfml.Spreadsheet()
 formatting = spreadsheet.newConditionalFormatting()
   .onCells( "A1:B1" )
   .whenCellValueIs( "GT", 100 )
