@@ -24,11 +24,11 @@ addColumn( workbook, data [, startRow [, startColumn [, insert [, delimiter [, a
 
 [Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
 
-## Examples
+## Example
 ```
-spreadsheet = New spreadsheet();
-workbook = spreadsheet.new();
-spreadsheet.addColumn( workbook,"a,b" );
+spreadsheet = New spreadsheet-cfml.Spreadsheet()
+workbook = spreadsheet.new()
+spreadsheet.addColumn( workbook, "a,b" )
 // If your data contains commas, use a different delimiter
-spreadsheet.addColumn( workbook=workbook,data="Champion, the wonder horse|Bagpuss",delimiter="|" );
+spreadsheet.addColumn( workbook=workbook, data="Champion, the wonder horse|Bagpuss", delimiter="|" )
 ```
