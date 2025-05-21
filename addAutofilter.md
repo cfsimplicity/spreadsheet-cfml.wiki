@@ -21,7 +21,7 @@ addAutofilter( workbook[, cellRange, row ] )
 
 ## Examples
 ```
-data = QueryNew( "First,Last","VarChar,VarChar",[ [ "Susi","Sorglos" ],[ "Frumpo","McNugget" ] ] )
+data = QueryNew( "First,Last", "VarChar,VarChar", [ [ "Susi","Sorglos" ], [ "Frumpo","McNugget" ] ] )
 spreadsheet = New spreadsheet-cfml.Spreadsheet()
 workbook = spreadsheet.workbookFromQuery( data )
 spreadsheet.addAutofilter( workbook ) //apply to all columns in the first row
