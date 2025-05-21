@@ -18,7 +18,7 @@ An additional mask is used to output datetime values from the `read()` method in
 
 NB: _Do not confuse `DATETIME` and `TIMESTAMP`._ In general you should override the `TIMESTAMP` mask.
 
-## Customize masks via `init()`
+## Overriding the defaults
 
 You can override the defaults by
 
