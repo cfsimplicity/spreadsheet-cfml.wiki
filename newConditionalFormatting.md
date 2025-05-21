@@ -46,7 +46,6 @@ Note: the options available for conditional formatting are more limited than [th
 ## Examples
 ### Example 1: Apply a format to cells when the cell value meets a condition
 ```
-spreadsheet = New spreadsheet-cfml.Spreadsheet()
 wb = spreadsheet.newXlsx()
 spreadsheet.newConditionalFormatting()
   .onCells( "A1:A10" )
@@ -60,7 +59,6 @@ spreadsheet.setCellValue( wb, -1, 2, 1 )
 ```
 ### Example 2: Apply a format to cells when a custom formula is true
 ```
-spreadsheet = New spreadsheet-cfml.Spreadsheet()
 wb = spreadsheet.newXlsx()
 spreadsheet.newConditionalFormatting()
   .onCells( "A1:B1" )
@@ -76,7 +74,6 @@ spreadsheet.setCellValue( wb, -1, 1, 1 )
 ```
 ### Example 3: Use with a chainable workbook
 ```
-spreadsheet = New spreadsheet-cfml.Spreadsheet()
 formatting = spreadsheet.newConditionalFormatting()
   .onCells( "A1:B1" )
   .when( "$A1<0" )
