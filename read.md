@@ -100,7 +100,7 @@ WriteDump( result )
 
 ### Read a spreadsheet file into a query and specify the column types as a struct
 ```
-data = [ [ 1, 1.1, "text", _CreateTime( 1, 0, 0 ) ] ]
+data = [ [ 1, 1.1, "text", CreateTime( 1, 0, 0 ) ] ]
 columns = "integer,double,string column,time"
 columnTypes = { "string": "VARCHAR", "integer": "INTEGER", "time": "TIME", "double": "DOUBLE" }
 result = spreadsheet.read( src=filepath, format="query", columnTypes=columnTypes, columnNames=columns )
