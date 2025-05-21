@@ -5,8 +5,7 @@ setDateFormats( dateFormats )
 ## Required arguments
 - `dateFormats` _struct_: including one or more of the following keys: `DATE`, `TIME`, `TIMESTAMP`, `DATETIME`.
 
-## Notes
-
+## Default masks
 The following international date masks are used by default to read and write cell values formatted as dates:
 
 * DATE = `yyyy-mm-dd`
@@ -19,9 +18,16 @@ An additional mask is used to output datetime values from the `read()` method in
 
 NB: _Do not confuse `DATETIME` and `TIMESTAMP`._ In general you should override the `TIMESTAMP` mask.
 
-## Example
+## Customize masks via `init()`
+
+You can override the defaults by
+
+1. passing in a struct including the value(s) to be overridden when instantiating the Spreadsheet component OR
+2. using the `setDateFormats()` method on an existing instance
+
+## Example 1: set formats on initialization
 ```
-spreadsheet = New spreadsheet();
-USDateFormat = { DATE: "mm/dd/yyyy" };
+spreadsheet = New spreadsheet-cfml.Spreadsheet();
+
 spreadsheet.setDateFormats( USDateFormat );
 ```
