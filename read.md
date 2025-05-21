@@ -102,6 +102,7 @@ myQuery = spreadsheet.read( src=filepath, format="query" )
 ```
 ### Read a spreadsheet file into a query and specify the column types as a struct
 ```
+spreadsheet = New spreadsheet-cfml.Spreadsheet()
 columnTypes = { "text column": "VARCHAR", dates: "DATE", times: "TIME" }
 query = spreadsheet.read( src=filepath, format="query", queryColumnTypes=columnTypes, headerRow=1 )
 ```
