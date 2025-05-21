@@ -64,45 +64,44 @@ When you specify `query` as the format, by default _no column types_ are used be
 [readLargeFile](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/readLargeFile), [processLargeFile](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/processLargeFile), [readCSV](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/readCsv)
 
 ## Examples
-### Read a spreadsheet file into a spreadsheet object
+### Read a spreadsheet file into a spreadsheet workbook object
 ```
-spreadsheet = New spreadsheet-cfml.Spreadsheet()
 filepath = ExpandPath( "report.xls" )
-mySpreadSheetObject = spreadsheet.read( filepath )
+workbook = spreadsheet.read( filepath )
 ```
-### Read a spreadsheet file into an array and loop over the results
+### Read a spreadsheet file into an array
 ```
-spreadsheet = New spreadsheet-cfml.Spreadsheet()
 columns = [ "firstname", "lastname", "email" ]
-data = [ [ "Frumpo", "McNugget", "frumpo@mcnugget.com" ] ]
+data = [ [ "Frumpo", "McNugget", "frumpo@mcnugget.com" ], [ "Susi", "Sorglos", "susi@sorglos.com" ] ]
 filepath = ExpandPath( "customers.xlsx" )
 // create a spreadsheet file to read
-workbook = spreadsheet.newXlsx()
-spreadsheet.addRow( workbook, columns )
-  .addRows( workbook, data )
-  .write( workbook, filepath, true )
+spreadsheet.newChainable( "xlsx" )
+  .addRow( columns )
+  .addRows( data )
+  .write( filepath, true )
 // read the file
 result = spreadsheet.read( src=filepath, format="array", headerRow=1 )
-// pull out the emails
-emails = []
-result.data.Each( function( rowData ){
-  var row = {}
-  result.columns.Each( function( column, index ){
-    row[ column ] = rowData[ index ]
-  })
-  emails.Append( row.email )
-});
-WriteDump( emails )
+WriteDump( result )
 ```
+![Screenshot 2025-05-21 at 14-55-16 ](https://github.com/user-attachments/assets/c3ebe208-5ddd-48c2-8c08-877003093902)
+
 ### Read a spreadsheet file into a query
 ```
-spreadsheet = New spreadsheet-cfml.Spreadsheet()
-filepath = ExpandPath( "report.xlsx" )
-myQuery = spreadsheet.read( src=filepath, format="query" )
+result = spreadsheet.read( src=filepath, format="query" )
+WriteDump( result )
 ```
+![Screenshot 2025-05-21 at 14-58-13 ](https://github.com/user-attachments/assets/e9d0fc7f-3c9b-48f3-b5d2-b6725ce1db38)
+### Read a spreadsheet file in to an array of structs
+```
+result = spreadsheet.read( src=filepath, format="arrayOfStructs", headerRow=1 )
+WriteDump( result )
+```
+![Screenshot 2025-05-21 at 15-00-32 ](https://github.com/user-attachments/assets/6e6edee5-3c31-4cfa-bdae-2794e465ea5e)
+
 ### Read a spreadsheet file into a query and specify the column types as a struct
 ```
-spreadsheet = New spreadsheet-cfml.Spreadsheet()
-columnTypes = { "text column": "VARCHAR", dates: "DATE", times: "TIME" }
-query = spreadsheet.read( src=filepath, format="query", queryColumnTypes=columnTypes, headerRow=1 )
+data = [ [ 1, 1.1, "text", _CreateTime( 1, 0, 0 ) ] ]
+columns = "integer,double,string column,time"
+columnTypes = { "string": "VARCHAR", "integer": "INTEGER", "time": "TIME", "double": "DOUBLE" }
+result = spreadsheet.read( src=filepath, format="query", columnTypes=columnTypes, columnNames=columns )
 ```
