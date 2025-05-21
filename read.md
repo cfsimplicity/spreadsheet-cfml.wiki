@@ -66,42 +66,42 @@ When you specify `query` as the format, by default _no column types_ are used be
 ## Examples
 ### Read a spreadsheet file into a spreadsheet object
 ```
-spreadsheet = New spreadsheetCFML.Spreadsheet();
-filepath = ExpandPath( "report.xls" );
-mySpreadSheetObject = spreadsheet.read( filepath );
+spreadsheet = New spreadsheet-cfml.Spreadsheet()
+filepath = ExpandPath( "report.xls" )
+mySpreadSheetObject = spreadsheet.read( filepath )
 ```
 ### Read a spreadsheet file into an array and loop over the results
 ```
-spreadsheet = New spreadsheetCFML.Spreadsheet();
-columns = [ "firstname", "lastname", "email" ];
-data = [ [ "Frumpo", "McNugget", "frumpo@mcnugget.com" ] ];
-filepath = ExpandPath( "customers.xlsx" );
+spreadsheet = New spreadsheet-cfml.Spreadsheet()
+columns = [ "firstname", "lastname", "email" ]
+data = [ [ "Frumpo", "McNugget", "frumpo@mcnugget.com" ] ]
+filepath = ExpandPath( "customers.xlsx" )
 // create a spreadsheet file to read
-workbook = spreadsheet.newXlsx();
+workbook = spreadsheet.newXlsx()
 spreadsheet.addRow( workbook, columns )
   .addRows( workbook, data )
-  .write( workbook, filepath, true );
+  .write( workbook, filepath, true )
 // read the file
-result = spreadsheet.read( src=filepath, format="array", headerRow=1 );
+result = spreadsheet.read( src=filepath, format="array", headerRow=1 )
 // pull out the emails
-emails = [];
+emails = []
 result.data.Each( function( rowData ){
-  var row = {};
+  var row = {}
   result.columns.Each( function( column, index ){
-    row[ column ] = rowData[ index ];
+    row[ column ] = rowData[ index ]
   })
-  emails.Append( row.email );
+  emails.Append( row.email )
 });
-WriteDump( emails );
+WriteDump( emails )
 ```
 ### Read a spreadsheet file into a query
 ```
-spreadsheet = New spreadsheetCFML.Spreadsheet();
-filepath = ExpandPath( "report.xlsx" );
-myQuery = spreadsheet.read( src=filepath, format="query" );
+spreadsheet = New spreadsheet-cfml.Spreadsheet()
+filepath = ExpandPath( "report.xlsx" )
+myQuery = spreadsheet.read( src=filepath, format="query" )
 ```
 ### Read a spreadsheet file into a query and specify the column types as a struct
 ```
-columnTypes = { "text column": "VARCHAR", dates: "DATE", times: "TIME" };
-query = spreadsheet.read( src=filepath, format="query", queryColumnTypes=columnTypes, headerRow=1 );
+columnTypes = { "text column": "VARCHAR", dates: "DATE", times: "TIME" }
+query = spreadsheet.read( src=filepath, format="query", queryColumnTypes=columnTypes, headerRow=1 )
 ```
