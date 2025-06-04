@@ -61,5 +61,5 @@ or
 spreadsheet = New spreadsheetCFML.Spreadsheet().setLoadJavaClassesUsing( "dynamicPath" );
 ```
 ### Notes
-1) Dynamic path loading won't currently work with Adobe ColdFusion
+1) Dynamic path loading is only supported in Adobe ColdFusion version 2025 and above.
 2) This is the default loading method for Boxlang (experimental support only)
