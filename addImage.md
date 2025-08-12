@@ -11,8 +11,8 @@ OR
 AND
  - `imageType` _string_: Possible values: "dib", "emf, "jpeg", "jpg", "pict", "png", "wmf"
 - `anchor` _string_: Where to place the image expressed as a list of either 4 or 8 numbers:
- - [startRow],[startColumn],[endRow],[endColumn]
- - [startXPosition],[startYPosition],[endXPosition],[endYPosition],[startRow],[startColumn],[endRow],[endColumn]
+  - [startRow],[startColumn],[endRow],[endColumn]
+  - [startXPosition],[startYPosition],[endXPosition],[endYPosition],[startRow],[startColumn],[endRow],[endColumn]
 
 [Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes.
 
