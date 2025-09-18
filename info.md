@@ -1,9 +1,12 @@
 Returns properties of a spreadsheet as a struct.
 ```
-info( workbookOrPath )
+info( workbookOrPath[, password] )
 ```
 ## Required arguments
 - a workbook object or the full path to a spreadsheet file
+
+## Optional arguments
+- `password` _string_: if supplied and the first argument is a file path, the file will be treated as encrypted and the password used to try and open it.
 
 [Chainable?](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Chaining) Yes but ends the chain.
 
