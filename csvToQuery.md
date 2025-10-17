@@ -26,6 +26,9 @@ If you wish to specify column types for the query you can use the optional `quer
 3. Specify `auto` to have the types auto-detected from the values in each spreadsheet column. If they are all one type, that will be used. If they are mixed, `VARCHAR` will be used. Blank cells are ignored. Note that auto-detection only supports the following types: `VARCHAR`, `DOUBLE` (numeric values) and `TIMESTAMP` (date or datetime values). Any other types will be set to `VARCHAR`. Be aware also that this option has a _performance overhead_ which may be significant on large sheets.
 4. Pass a _struct_ which maps each column name to the desired type. Use the column name as they key and the type as the value (see example below). The names/values don't have to be in the same order as they appear in the sheet. Note that you _must_ also either set `firstRowIsHeader` to true, or supply the `queryColumnNames` argument (see above). If a header/column is not found in the struct its type will default to `VARCHAR`.
 
+## Related
+[text](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/queryToCsv), [readCsv()](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/readCsv), [writeCsv()](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/writeCsv)
+
 ## Example
 ```
 spreadsheet = New spreadsheet();
