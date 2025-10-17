@@ -27,7 +27,7 @@ If you wish to specify column types for the query you can use the optional `quer
 4. Pass a _struct_ which maps each column name to the desired type. Use the column name as they key and the type as the value (see example below). The names/values don't have to be in the same order as they appear in the sheet. Note that you _must_ also either set `firstRowIsHeader` to true, or supply the `queryColumnNames` argument (see above). If a header/column is not found in the struct its type will default to `VARCHAR`.
 
 ## Related
-[text](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/queryToCsv), [readCsv()](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/readCsv), [writeCsv()](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/writeCsv)
+[queryToCsv()](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/queryToCsv), [readCsv()](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/readCsv), [writeCsv()](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/writeCsv)
 
 ## Example
 ```
