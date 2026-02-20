@@ -1,12 +1,10 @@
-# Spreadsheet CFML Documentation
-
 See the main ReadMe for [installation and basic usage](https://github.com/cfsimplicity/spreadsheet-cfml) instructions.
 
 _Please note: the docs assume you are using the [latest release](https://github.com/cfsimplicity/lucee-spreadsheet/releases/latest)._
 
 Use the navigation links for documentation of public methods.
 
-## Other guides available
+# Other guides available
 
 * [Global configuration options](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Global-configuration-options)
 * [ColdFusion spreadsheet functionality support](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/ColdFusion-spreadsheet-functionality-support)
@@ -17,7 +15,7 @@ Use the navigation links for documentation of public methods.
 * [Loading the POI java libraries](https://github.com/cfsimplicity/lucee-spreadsheet/wiki/Loading-the-POI-java-libraries)
 * [Null support](https://github.com/cfsimplicity/spreadsheet-cfml/wiki/Null-support)
 
-## External blog posts
+# External blog posts
 * [Generating large spreadsheets more efficiently using SXSSF](https://blog.simplicityweb.co.uk/120/generating-large-spreadsheets-more-efficiently-using-sxssf)
 * [Reading large spreadsheets with CFML](https://blog.simplicityweb.co.uk/130/reading-large-spreadsheets-with-cfml)
 * [Processing large spreadsheet files efficiently in CFML](https://blog.simplicityweb.co.uk/140/processing-large-spreadsheet-files-efficiently-in-cfml)
